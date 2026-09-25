@@ -1,4 +1,4 @@
-README for Apocalypse by EpicLust
+ README for Apocalypse by EpicLust
 Welcome to Apocalypse, an immersive visual novel created by EpicLust using the Ren’Py engine. Set in a post-apocalyptic world, this game puts you in the role of a young, muscular hero who survived a nuclear catastrophe. Your mission is to build a harem, develop your skills, complete missions, and explore the dangerous lands around you. The ultimate goal is to avenge your family by overthrowing the tyrannical President-for-Life Trumpf. The future of humanity rests in your hands!
 
 Table of Contents
