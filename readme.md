@@ -10,6 +10,7 @@ Table of Contents
 6.  Credits
 7.  Troubleshooting
 8.  Disclaimer
+9.  iOS with eSign
 
 Game Overview
 Apocalypse is a visual novel with RPG elements, where your choices shape the story and determine your relationships with various characters. As the protagonist, you’ll navigate a dystopian world filled with danger, humor, and romance. Key features include:
@@ -86,4 +87,38 @@ For additional help, consult the included hints guide or walkthroughs available 
 Disclaimer
 Apocalypse is an adult game intended for players aged 18 and above. It contains explicit content, including sexual themes, violence, and mature humor. Player discretion is advised. The game is a work of fiction, and any resemblance to real persons or events is purely coincidental.
 
-Thank you for playing Apocalypse by EpicLust. We hope you enjoy your journey through this post-apocalyptic world! 
+Thank you for playing Apocalypse by EpicLust. We hope you enjoy your journey through this post-apocalyptic world!
+
+iOS with eSign
+The iPhone build is an unsigned IPA. eSign downloads it, signs it with your certificate, and installs it. Finished IPAs are attached to GitHub Releases.
+
+Pictures inside the IPA are scaled down so the file stays under GitHub's 2 GB release limit. The game files in this repository stay at full size. On an iPhone the scenes are still about as wide as the screen.
+
+Run a build
+A build starts when you push to main, when you push a tag that starts with v, or when you start it yourself. Pushes that only change this readme or the docs folder do not start one.
+
+To start it yourself: on GitHub open Actions, open "Build Ren'Py iOS App", and choose Run workflow.
+
+The job runs on a Mac. When it finishes, open the Releases page. The release name looks like Apocalypse 1.0.12, and the file is Apocalypse.ipa.
+
+The workflow signs in with the token GitHub Actions already provides. If creating the release fails with a permissions error, open Settings, then Actions, then General, and set Workflow permissions to "Read and write permissions".
+
+Add the source in eSign
+After the first successful build, add this source in eSign once:
+
+https://raw.githubusercontent.com/crazyp83/apocalypse/main/docs/esign.json
+
+1. Open eSign and go to the App Store tab.
+2. Tap App Source, then the + button.
+3. Paste the address above and add it.
+4. Download Apocalypse from that source.
+5. Open the app under Unsigned.
+6. Choose Signature, select your certificate and profile, and install after signing.
+7. The build's bundle id is com.crazyp83.apocalypse. If your certificate only allows a different id, change the bundle id on the signature screen before you sign.
+
+You can also download Apocalypse.ipa from the GitHub Release in Safari and share the file into eSign. Use that if the download from the source stops early. GitHub's download link redirects, and some eSign versions handle that redirect better from Safari.
+
+The phone needs a few gigabytes free. The app is landscape and needs iOS 13 or later. It will not open until eSign has signed it.
+
+What to check on a phone
+Confirm the source loads, the download finishes, and the signed app reaches the main menu with its pictures and saves. This game was written in Ren'Py 7.2, and the iPhone build uses Ren'Py 8.3.7. If a script from that older version does not run, Ren'Py shows an error screen. A screenshot of that screen shows what to fix. 
