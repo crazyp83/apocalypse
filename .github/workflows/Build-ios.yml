@@ -96,8 +96,13 @@ jobs:
             cp game/gui/window_icon.png ios-icon.png
           fi
           rm -rf "$GITHUB_WORKSPACE/ios"
-          "$SDK/renpy.sh" launcher ios_create "$GITHUB_WORKSPACE" "$GITHUB_WORKSPACE/ios"
-          "$SDK/renpy.sh" launcher ios_populate "$GITHUB_WORKSPACE" "$GITHUB_WORKSPACE/ios"
+          # Ren'Py 8 treats the first argument as the base directory. "launcher" is the
+          # SDK's launcher project, so this has to run with the SDK as the working directory.
+          (
+            cd "$SDK"
+            ./renpy.sh launcher ios_create "$GITHUB_WORKSPACE" "$GITHUB_WORKSPACE/ios"
+            ./renpy.sh launcher ios_populate "$GITHUB_WORKSPACE" "$GITHUB_WORKSPACE/ios"
+          )
           find "$GITHUB_WORKSPACE/ios" -maxdepth 2 -name '*.xcodeproj' -print
 
       - name: Build an unsigned device app
