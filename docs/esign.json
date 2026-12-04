@@ -8,14 +8,14 @@
       "bundleIdentifier": "com.crazyp83.apocalypse",
       "developerName": "EpicLust",
       "subtitle": "Visual novel for iPhone, signed in eSign",
-      "version": "1.0",
+      "version": "1.0.16",
       "versionDate": "2026-12-04",
-      "versionDescription": "The first iOS build replaces this entry with the real IPA size and download link.",
+      "versionDescription": "Build 16. Sign this IPA in eSign with your own certificate, then install it.",
       "localizedDescription": "Apocalypse for iPhone. Download the IPA from this source, sign it in eSign with your own certificate, and install it. The app is landscape and needs iOS 13 or later.",
-      "downloadURL": "https://github.com/crazyp83/apocalypse/releases/latest/download/Apocalypse.ipa",
+      "downloadURL": "https://github.com/crazyp83/apocalypse/releases/download/ios-1.0.16/Apocalypse.ipa",
       "iconURL": "https://raw.githubusercontent.com/crazyp83/apocalypse/main/ios-icon.png",
       "tintColor": "6b2d3c",
-      "size": 0
+      "size": 1898200463
     }
   ]
 }
