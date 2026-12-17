@@ -275,7 +275,7 @@ play channel2 "Sounds/boymoan02.mp3"
 hide danablowfast
 show danablowslow
 call screen danablowslow01
-screen danablowslow01:
+screen danablowslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -293,7 +293,7 @@ mc "Aaah, those sucking lips, and that tongue piercing, OOOOH!"
 hide danablowslow
 show danablowfast
 call screen danablowfast01
-screen danablowfast01:
+screen danablowfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -556,7 +556,7 @@ hide kimfbi08
 show kimfbianim
 with fastdissolve
 call screen kimfbianim01
-screen kimfbianim01:
+screen kimfbianim01():
     modal True
     imagebutton:
         focus_mask True
@@ -574,7 +574,7 @@ scene fbibackground02 blurred
 show kimfbianim
 with dissolve
 call screen kimfbianim02
-screen kimfbianim02:
+screen kimfbianim02():
     modal True
     imagebutton:
         focus_mask True
@@ -826,7 +826,7 @@ hide kimfbi08
 show kimfbianim
 with fastdissolve
 call screen kimfbianim03
-screen kimfbianim03:
+screen kimfbianim03():
     modal True
     imagebutton:
         focus_mask True
@@ -843,7 +843,7 @@ scene fbibackground02 blurred
 show kimfbianim
 with dissolve
 call screen kimfbianim04
-screen kimfbianim04:
+screen kimfbianim04():
     modal True
     imagebutton:
         focus_mask True

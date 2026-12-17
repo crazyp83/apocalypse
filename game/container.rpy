@@ -29,7 +29,7 @@ label ContainerBase:
 hide screen mcstats
 hide screen calendar
 call screen container
-screen container:
+screen container():
     modal True
     imagebutton:
         focus_mask True
@@ -553,7 +553,7 @@ if derekplan01 and lustkr >= 2:
     scene containerkristatits
     show kristaballs    
     call screen kristaballsscreen01
-    screen kristaballsscreen01:
+    screen kristaballsscreen01():
         modal True
         imagebutton:
             focus_mask True
@@ -573,7 +573,7 @@ if derekplan01 and lustkr >= 2:
     scene containerkristatits blurred
     show kristatitsslow
     call screen kristatitsslow01
-    screen kristatitsslow01:
+    screen kristatitsslow01():
         modal True
         imagebutton:
             focus_mask True
@@ -598,7 +598,7 @@ if derekplan01 and lustkr >= 2:
     scene containerkristatitspov blurred
     show kristatitspovslow
     call screen kristatitspovslow01
-    screen kristatitspovslow01:
+    screen kristatitspovslow01():
         modal True
         imagebutton:
             focus_mask True
@@ -626,7 +626,7 @@ if derekplan01 and lustkr >= 2:
     scene containerkristatits blurred
     show kristatitsfast
     call screen kristatitsfast01
-    screen kristatitsfast01:
+    screen kristatitsfast01():
         modal True
         imagebutton:
             focus_mask True
@@ -654,7 +654,7 @@ if derekplan01 and lustkr >= 2:
     scene containerkristatitspov blurred
     show kristatitspovfast
     call screen kristatitspovfast01
-    screen kristatitspovfast01:
+    screen kristatitspovfast01():
         modal True
         imagebutton:
             focus_mask True
@@ -1294,7 +1294,7 @@ label KristaFuck:
     scene containerkristatits
     show kristaballs    
     call screen kristaballsscreen01b
-    screen kristaballsscreen01b:
+    screen kristaballsscreen01b():
         modal True
         imagebutton:
             focus_mask True
@@ -1323,7 +1323,7 @@ label KristaFuck:
     scene container02 blurred
     show kristasexslow
     call screen kristaslow01
-    screen kristaslow01:
+    screen kristaslow01():
         modal True
         imagebutton:
             focus_mask True
@@ -1345,7 +1345,7 @@ label KristaFuck:
     scene containerkristafront blurred
     show kristafrontslow
     call screen kristafrontslow01
-    screen kristafrontslow01:
+    screen kristafrontslow01():
         modal True
         imagebutton:
             focus_mask True
@@ -1370,7 +1370,7 @@ label KristaFuck:
     scene container02 blurred
     show kristasexfast
     call screen kristafast01
-    screen kristafast01:
+    screen kristafast01():
         modal True
         imagebutton:
             focus_mask True
@@ -1395,7 +1395,7 @@ label KristaFuck:
     scene containerkristafront blurred
     show kristafrontfast
     call screen kristafrontfast01
-    screen kristafrontfast01:
+    screen kristafrontfast01():
         modal True
         imagebutton:
             focus_mask True

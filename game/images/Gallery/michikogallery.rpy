@@ -1,6 +1,6 @@
 label MichikoGallery:
 call screen gallerymichiko
-screen gallerymichiko:
+screen gallerymichiko():
     add "Gallery/michikogallery.jpg"
     imagebutton:
         focus_mask True
@@ -254,7 +254,7 @@ label MichikoFootjobSlowx:
 show michikofootjobslow
 hide michikofootjobfast
 call screen michikofootjobslow01x
-screen michikofootjobslow01x:
+screen michikofootjobslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -273,7 +273,7 @@ window hide
 hide michikofootjobslow
 show michikofootjobfast
 call screen michikofootjobfast01x
-screen michikofootjobfast01x:
+screen michikofootjobfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -390,7 +390,7 @@ label MichikoPraiseSlowx:
 hide michikopraisefast
 show michikopraiseslow
 call screen michikopraiseslow01x
-screen michikopraiseslow01x:
+screen michikopraiseslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -408,7 +408,7 @@ mc "Go faster Michiko, shove my fat cock all the way down your throat!"
 hide michikopraiseslow
 show michikopraisefast
 call screen michikopraisefast01x
-screen michikopraisefast01x:
+screen michikopraisefast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -464,7 +464,7 @@ label MichikoPoundSlowx:
 hide michikopoundfast
 show michikopoundslow
 call screen michikopoundslow01x
-screen michikopoundslow01x:
+screen michikopoundslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -482,7 +482,7 @@ mi "I'm getting POUNDED by your MONSTER ROD! But I want it EVEN HARDER!"
 hide michikopoundslow
 show michikopoundfast
 call screen michikopoundfast01x
-screen michikopoundfast01x:
+screen michikopoundfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -530,7 +530,7 @@ label MichikoPoundSlow02x:
 hide michikorefuckfast
 show michikorefuckslow
 call screen michikopoundslow02x
-screen michikopoundslow02x:
+screen michikopoundslow02x():
     modal True
     imagebutton:
         focus_mask True
@@ -548,7 +548,7 @@ mi "FUCK! Your cock is so MASSIVE! Give it to me [name], really POUND IT!"
 hide michikorefuckslow
 show michikorefuckfast
 call screen michikopoundfast02x
-screen michikopoundfast02x:
+screen michikopoundfast02x():
     modal True
     imagebutton:
         focus_mask True
@@ -594,7 +594,7 @@ label MichikoTitSlowx:
 hide michikotitfast
 show michikotitslow
 call screen michikotitslow01x
-screen michikotitslow01x:
+screen michikotitslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -612,7 +612,7 @@ mi "Go on, slide it even FASTER between my firm mammaries!"
 hide michikotitslow
 show michikotitfast
 call screen michikotitfast01x
-screen michikotitfast01x:
+screen michikotitfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -672,7 +672,7 @@ hide michikofeetpovfast
 scene bedroom19 blurred
 show michikofeetslow
 call screen michikofeetslow01x
-screen michikofeetslow01x:
+screen michikofeetslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -697,7 +697,7 @@ hide michikofeetpovfast
 scene bedroom14 blurred
 show michikofeetpovslow
 call screen michikofeetpovslow01x
-screen michikofeetpovslow01x:
+screen michikofeetpovslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -722,7 +722,7 @@ hide michikofeetpovslow
 scene bedroom14 blurred
 show michikofeetpovfast
 call screen michikofeetpovfast01x
-screen michikofeetpovfast01x:
+screen michikofeetpovfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -747,7 +747,7 @@ hide michikofeetpovfast
 scene bedroom19 blurred
 show michikofeetfast
 call screen michikofeetfast01x
-screen michikofeetfast01x:
+screen michikofeetfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -816,7 +816,7 @@ hide michikopregnantscenefast
 scene bedroom13 blurred
 show michikopregnantslow
 call screen michikopregnantslow01x
-screen michikopregnantslow01x:
+screen michikopregnantslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -841,7 +841,7 @@ hide michikopregnantscenefast
 scene bedroom41 blurred
 show michikopregnantsceneslow
 call screen michikopregnantsceneslow01x
-screen michikopregnantsceneslow01x:
+screen michikopregnantsceneslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -866,7 +866,7 @@ hide michikopregnantscenefast
 scene bedroom13 blurred
 show michikopregnantfast
 call screen michikopregnantfast01x
-screen michikopregnantfast01x:
+screen michikopregnantfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -891,7 +891,7 @@ hide michikopregnantsceneslow
 scene bedroom41 blurred
 show michikopregnantscenefast
 call screen michikopregnantscenefast01x
-screen michikopregnantscenefast01x:
+screen michikopregnantscenefast01x():
     modal True
     imagebutton:
         focus_mask True

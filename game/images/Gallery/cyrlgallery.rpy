@@ -1,6 +1,6 @@
 label CyrlGallery:
 call screen gallerycyrl
-screen gallerycyrl:
+screen gallerycyrl():
     add "Gallery/cyrlgallery.jpg"
     imagebutton:
         focus_mask True
@@ -173,7 +173,7 @@ label CyrlFootSlow01x:
 hide cyrlfootfast
 show cyrlfootslow
 call screen cyrlfootslow01x
-screen cyrlfootslow01x:
+screen cyrlfootslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -192,7 +192,7 @@ cy "And I'll do it even FASTER!"
 hide cyrlfootslow
 show cyrlfootfast
 call screen cyrlfootfast01x
-screen cyrlfootfast01x:
+screen cyrlfootfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -251,7 +251,7 @@ label CyrlRideSlow01x:
 hide cyrlridefast
 show cyrlrideslow
 call screen cyrlrideslow01x
-screen cyrlrideslow01x:
+screen cyrlrideslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -269,7 +269,7 @@ cy "Activating faster hip movement."
 hide cyrlrideslow
 show cyrlridefast
 call screen cyrlridefast01x
-screen cyrlridefast01x:
+screen cyrlridefast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -318,7 +318,7 @@ label CyrlTitsSlow01x:
 hide cyrltitfast
 show cyrltitslow
 call screen cyrltitslow01x
-screen cyrltitslow01x:
+screen cyrltitslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -336,7 +336,7 @@ cy "Activating faster body movement."
 hide cyrltitslow
 show cyrltitfast
 call screen cyrltitfast01x
-screen cyrltitfast01x:
+screen cyrltitfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -475,7 +475,7 @@ label CyrlFootSlow02x:
 hide cyrlfootfast
 show cyrlfootslow
 call screen cyrlfootslow02x
-screen cyrlfootslow02x:
+screen cyrlfootslow02x():
     modal True
     imagebutton:
         focus_mask True
@@ -494,7 +494,7 @@ cy "And I'll do it even FASTER!"
 hide cyrlfootslow
 show cyrlfootfast
 call screen cyrlfootfast02x
-screen cyrlfootfast02x:
+screen cyrlfootfast02x():
     modal True
     imagebutton:
         focus_mask True
@@ -553,7 +553,7 @@ label CyrlRideBigSlow02x:
 hide cyrlridefastbig
 show cyrlrideslowbig
 call screen cyrlrideslowbig02x
-screen cyrlrideslowbig02x:
+screen cyrlrideslowbig02x():
     modal True
     imagebutton:
         focus_mask True
@@ -571,7 +571,7 @@ cy "Activating faster hip movement."
 hide cyrlrideslowbig
 show cyrlridefastbig
 call screen cyrlridefastbig02x
-screen cyrlridefastbig02x:
+screen cyrlridefastbig02x():
     modal True
     imagebutton:
         focus_mask True
@@ -620,7 +620,7 @@ label CyrlTitsBigSlow02x:
 hide cyrltitfastbig
 show cyrltitslowbig
 call screen cyrltitslowbig01x
-screen cyrltitslowbig01x:
+screen cyrltitslowbig01x():
     modal True
     imagebutton:
         focus_mask True
@@ -638,7 +638,7 @@ cy "Activating faster body movement."
 hide cyrltitslowbig
 show cyrltitfastbig
 call screen cyrltitfastbig01x
-screen cyrltitfastbig01x:
+screen cyrltitfastbig01x():
     modal True
     imagebutton:
         focus_mask True

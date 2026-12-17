@@ -377,7 +377,7 @@ label WidowBJslower:
 hide widowbjfast
 show widowbjslow
 call screen widowbjslow
-screen widowbjslow:
+screen widowbjslow():
     modal True
     imagebutton:
         focus_mask True
@@ -394,7 +394,7 @@ label WidowBJfaster:
 hide widowbjslow
 show widowbjfast
 call screen widowbjfast
-screen widowbjfast:
+screen widowbjfast():
     modal True
     imagebutton:
         focus_mask True
@@ -446,7 +446,7 @@ play music "Sounds/massive.mp3"
 hide widowfuckfast
 show widowfuckslow
 call screen widowfuckslow
-screen widowfuckslow:
+screen widowfuckslow():
     modal True
     imagebutton:
         focus_mask True
@@ -463,7 +463,7 @@ label WidowFuckFast:
 hide widowfuckslow
 show widowfuckfast
 call screen widowfuckfast
-screen widowfuckfast:
+screen widowfuckfast():
     modal True
     imagebutton:
         focus_mask True
@@ -624,7 +624,7 @@ play music "Sounds/scarlettpound.mp3"
 hide widowpoundfast
 show widowpoundslow
 call screen scarlettpoundslow
-screen scarlettpoundslow:
+screen scarlettpoundslow():
     modal True
     imagebutton:
         focus_mask True
@@ -641,7 +641,7 @@ label ScarlettPoundFast:
 hide widowpoundslow
 show widowpoundfast
 call screen scarlettpoundfast
-screen scarlettpoundfast:
+screen scarlettpoundfast():
     modal True
     imagebutton:
         focus_mask True
@@ -686,7 +686,7 @@ play music "Sounds/scarlettpound.mp3"
 hide scarlettfuckfast
 show scarlettfuckslow
 call screen scarlettfuckslow
-screen scarlettfuckslow:
+screen scarlettfuckslow():
     modal True
     imagebutton:
         focus_mask True
@@ -703,7 +703,7 @@ label ScarlettFuckFast:
 hide scarlettfuckslow
 show scarlettfuckfast
 call screen scarlettfuckfast
-screen scarlettfuckfast:
+screen scarlettfuckfast():
     modal True
     imagebutton:
         focus_mask True
@@ -760,7 +760,7 @@ scene scarlettblowbackground with dissolve
 hide scarlettblowfast
 show scarlettblowslow
 call screen scarlettblowslow
-screen scarlettblowslow:
+screen scarlettblowslow():
     modal True
     imagebutton:
         focus_mask True
@@ -777,7 +777,7 @@ label ScarlettBlowFast:
 hide scarlettblowslow
 show scarlettblowfast
 call screen scarlettblowfast
-screen scarlettblowfast:
+screen scarlettblowfast():
     modal True
     imagebutton:
         focus_mask True
@@ -901,7 +901,7 @@ label WidownancyHJSlow:
 hide widownancyhjfast
 show widownancyhjslow
 call screen widownancyhjslow01
-screen widownancyhjslow01:
+screen widownancyhjslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -919,7 +919,7 @@ hide widownancyhjslow
 show widownancyhjfast
 mc "Yes, FASTER!"
 call screen widownancyhjfast01
-screen widownancyhjfast01:
+screen widownancyhjfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -1071,7 +1071,7 @@ hide widownancyfuckcslow
 hide widownancyfuckdslow
 show widownancyfuckaslow
 call screen widownancyfuckaslow01
-screen widownancyfuckaslow01:
+screen widownancyfuckaslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -1103,7 +1103,7 @@ hide widownancyfuckcslow
 hide widownancyfuckdslow
 show widownancyfuckafast
 call screen widownancyfuckafast01
-screen widownancyfuckafast01:
+screen widownancyfuckafast01():
     modal True
     imagebutton:
         focus_mask True
@@ -1136,7 +1136,7 @@ show widownancyfuckcslow
 hide widownancyfuckdslow
 hide widownancyfuckafast
 call screen widownancyfuckcslow01
-screen widownancyfuckcslow01:
+screen widownancyfuckcslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -1168,7 +1168,7 @@ hide widownancyfuckcslow
 hide widownancyfuckdslow
 hide widownancyfuckafast
 call screen widownancyfuckcfast01
-screen widownancyfuckcfast01:
+screen widownancyfuckcfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -1201,7 +1201,7 @@ hide widownancyfuckdslow
 hide widownancyfuckafast
 show widownancyfuckbslow
 call screen widownancyfuckbslow01
-screen widownancyfuckbslow01:
+screen widownancyfuckbslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -1233,7 +1233,7 @@ hide widownancyfuckafast
 hide widownancyfuckbslow
 show widownancyfuckbfast
 call screen widownancyfuckbfast01
-screen widownancyfuckbfast01:
+screen widownancyfuckbfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -1265,7 +1265,7 @@ hide widownancyfuckafast
 hide widownancyfuckbfast
 show widownancyfuckdslow
 call screen widownancyfuckdslow01
-screen widownancyfuckdslow01:
+screen widownancyfuckdslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -1297,7 +1297,7 @@ hide widownancyfuckafast
 hide widownancyfuckbslow
 show widownancyfuckdfast
 call screen widownancyfuckdfast01
-screen widownancyfuckdfast01:
+screen widownancyfuckdfast01():
     modal True
     imagebutton:
         focus_mask True

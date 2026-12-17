@@ -191,7 +191,7 @@ if (dshootwhroll >= 14 and not diceroll == 1) or diceroll == 6:
             if withwi and whwidow_health >= 0.1:
                 wi "Then you're good to go! Run inside, while the Black Widow keeps any other guard that might come at bay!"
             play sound "Sounds/gun.mp3"
-            hide whitehousemcshoot
+            hide whitehouse02mcshoot
             show whitehousemcrun
             with dissolve
             mc "YEE-HAW!"
@@ -222,7 +222,7 @@ if (dshootwhroll >= 14 and not diceroll == 1) or diceroll == 6:
                 if laststanding:
                     mc "Now is the time to make a run for it!"
                 play sound "Sounds/gun.mp3"
-                hide whitehousemcshoot
+                hide whitehouse02mcshoot
                 show whitehousemcrun
                 with dissolve
                 mc "YEE-HAW!"
@@ -256,7 +256,7 @@ if withpe and whguard01_health <= 0.09 and whpenny_health >= 0.1:
             pe "Road Warriors are the best shooters, and now she's out for GOOD!"
             pe "So you're good to go! Run inside, while I keep any other guard that might come at bay!"
             play sound "Sounds/gun.mp3"
-            hide whitehousemcshoot
+            hide whitehouse02mcshoot
             show whitehousemcrun
             with dissolve
             mc "YEE-HAW!"
@@ -285,7 +285,7 @@ if withpe and whguard01_health >= 0.1 and whpenny_health >= 0.1:
             if whguard02_health <= 0.09:
                 pe "So you're good to go! Run inside, while I keep any other guard that might come at bay!"
                 play sound "Sounds/gun.mp3"
-                hide whitehousemcshoot
+                hide whitehouse02mcshoot
                 show whitehousemcrun
                 with dissolve
                 mc "YEE-HAW!"
@@ -316,7 +316,7 @@ if withbe and whguard01_health <= 0.09 and whbella_health >= 0.1:
             be "The Phallus Lord guided my bullet and now she's out for GOOD!"
             be "So you're good to go! Run inside, while I keep any other guard that might come at bay!"
             play sound "Sounds/gun.mp3"
-            hide whitehousemcshoot
+            hide whitehouse02mcshoot
             show whitehousemcrun
             with dissolve
             mc "YEE-HAW!"
@@ -345,7 +345,7 @@ if withbe and whguard01_health >= 0.1  and whbella_health >= 0.1:
             if whguard02_health <= 0.09:
                 be "So you're good to go! Run inside, while I keep any other guard that might come at bay!"
                 play sound "Sounds/gun.mp3"
-                hide whitehousemcshoot
+                hide whitehouse02mcshoot
                 show whitehousemcrun
                 with dissolve
                 mc "YEE-HAW!"
@@ -379,7 +379,7 @@ if withwi and whguard01_health <= 0.09 and whwidow_health >= 0.1 and whguard02_h
             with dissolve
             wi "Once again, the Black Widow to the rescue! You're good to go! Run inside, while I keep any other guard that might come at bay!"
             play sound "Sounds/gun.mp3"
-            hide whitehousemcshoot
+            hide whitehouse02mcshoot
             show whitehousemcrun
             with dissolve
             mc "YEE-HAW!"
@@ -412,7 +412,7 @@ if withwi and whguard01_health >= 0.1 and whwidow_health >= 0.1:
             if whguard02_health <= 0.09:
                 wi "So you're good to go! Run inside, while I keep any other guard that might come at bay!"
                 play sound "Sounds/gun.mp3"
-                hide whitehousemcshoot
+                hide whitehouse02mcshoot
                 show whitehousemcrun
                 with dissolve
                 mc "YEE-HAW!"
@@ -692,7 +692,7 @@ if whguard01out == False and whguard01_health >= 0.1:
             mc "Let's take cover and reload..."
             jump WhiteHouseRound           
         if whmc_health <= 0.09:
-            scene whitehousemcinjured with dissolve
+            scene whitehousemcinjured01 with dissolve
             be "I'm out [name]! I've been shot too badly..."
             menu:
                 "Continue fighting alone":
@@ -796,7 +796,7 @@ play channel2 "Sounds/boymoan.mp3"
 scene whitehouseentrance blurred
 show kimwankslow
 call screen kimhandjobslow
-screen kimhandjobslow:
+screen kimhandjobslow():
     modal True
     imagebutton:
         focus_mask True
@@ -811,7 +811,7 @@ kg "DO NOT MOCK OUR BELOVED CULT LEADER!"
 hide kimwankslow
 show kimwankfast
 call screen kimhandjobfast
-screen kimhandjobfast:
+screen kimhandjobfast():
     modal True
     imagebutton:
         focus_mask True
@@ -876,7 +876,7 @@ play channel2 "Sounds/panting.mp3"
 scene whitehouseentrance blurred
 show kimfuckslow
 call screen kimfuckslow
-screen kimfuckslow:
+screen kimfuckslow():
     modal True
     imagebutton:
         focus_mask True
@@ -891,7 +891,7 @@ kg "WE'LL SEE ABOUT THAT!"
 hide kimfuckslow
 show kimfuckfast
 call screen kimfuckfast
-screen kimfuckfast:
+screen kimfuckfast():
     modal True
     imagebutton:
         focus_mask True
@@ -1547,7 +1547,7 @@ label MelaniaHouseSlow:
 hide melaniawhdoggyfast
 show melaniawhdoggyslow
 call screen melaniawhfuckslow01
-screen melaniawhfuckslow01:
+screen melaniawhfuckslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -1575,7 +1575,7 @@ if melaniadeep == False:
 hide melaniawhdoggyslow
 show melaniawhdoggyfast
 call screen melaniawhfuckfast01
-screen melaniawhfuckfast01:
+screen melaniawhfuckfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -1657,7 +1657,7 @@ label IvankaHouseSlow:
 scene whdoggyivankabackground blurred
 show ivankawhfuckslow
 call screen ivankawhfuckslow01
-screen ivankawhfuckslow01:
+screen ivankawhfuckslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -1690,7 +1690,7 @@ if ivankadeep == False:
 scene whdoggyivankabackground
 show ivankawhfuckfast
 call screen ivankawhfuckfast01
-screen ivankawhfuckfast01:
+screen ivankawhfuckfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -1717,7 +1717,7 @@ label IvankaHouseTopSlow:
 scene whdoggyivankatopbackground
 show ivankatopwhfuckslow
 call screen ivankawhfucktopslow01
-screen ivankawhfucktopslow01:
+screen ivankawhfucktopslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -1750,7 +1750,7 @@ if ivankadeep == False:
 scene whdoggyivankatopbackground
 show ivankatopwhfuckfast
 call screen ivankawhfucktopfast01
-screen ivankawhfucktopfast01:
+screen ivankawhfucktopfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -2257,7 +2257,7 @@ if mctotal <= trumpftotal:
     stop music
     tr "Hey LOSER! I bet you're into findom, aren't you? Then go check that page, totally legit website, and give ALL YOUR MONEY to that guy to help make NEW AMERICA GREAT AGAIN!"
     call screen endcredits03
-    screen endcredits03:
+    screen endcredits03():
         modal True
         imagebutton idle "v10/epiclustpatreon.png" hover "v10/epiclustpatreon.png" xpos 1600 ypos 50 focus_mask True action OpenURL("https://www.patreon.com/epiclust")
         imagebutton idle "v10/epiclustpatreonnext.png" hover "v10/epiclustpatreonnext.png" xpos 1600 ypos 800 focus_mask True action Return
@@ -2344,7 +2344,7 @@ if mctotal <= trumpftotal:
     window hide
     play music "v10/thisistheend.mp3"
     show screen endcredit01
-    screen endcredit01:
+    screen endcredit01():
         imagebutton idle "v10/epiclustpatreon.png" hover "v10/epiclustpatreon.png" xpos 1600 ypos 50 focus_mask True action OpenURL("https://www.patreon.com/epiclust")
     show endcredits at left:
         yalign 1.0
@@ -2368,7 +2368,7 @@ show mcwin03
 with fastdissolve
 mc "So just click right THERE!..."
 call screen endcredits
-screen endcredits:
+screen endcredits():
     modal True
     imagebutton idle "v10/epiclustpatreon.png" hover "v10/epiclustpatreon.png" xpos 1500 ypos 300 focus_mask True action OpenURL("https://www.patreon.com/epiclust")
     imagebutton idle "v10/epiclustpatreonnext.png" hover "v10/epiclustpatreonnext.png" xpos 1500 ypos 900 focus_mask True action Return
@@ -2390,7 +2390,7 @@ label MelaniaIvankaBlowSlow:
 hide melaniaivankablowfast
 show melaniaivankablowslow
 call screen melaniaivankablowslow01
-screen melaniaivankablowslow01:
+screen melaniaivankablowslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -2409,7 +2409,7 @@ show melaniaivankablowfast
 mc "You're getting my juices going, girls..."
 me "We'll make them go FASTER then!"
 call screen melaniaivankablowfast01
-screen melaniaivankablowfast01:
+screen melaniaivankablowfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -2464,7 +2464,7 @@ hide melaniaivankablowcum04
 
 label EndFuck01:
 show screen endall
-screen endall:
+screen endall():
     imagebutton idle "v10/endall.png" hover "v10/endall.png" xpos 1800 ypos 20 focus_mask True action Jump ("FutureGameEnd") 
 $ endstart = True
 
@@ -4160,7 +4160,7 @@ show captainmilf at farright02
 with dissolve
 window hide
 show screen endcredit02
-screen endcredit02:
+screen endcredit02():
     imagebutton idle "v10/epiclustpatreon.png" hover "v10/epiclustpatreon.png" xpos 1550 ypos 50 focus_mask True action OpenURL("https://www.patreon.com/epiclust")
 show endcredits at left:
     yalign 1.5

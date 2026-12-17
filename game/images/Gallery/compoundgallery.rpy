@@ -1,6 +1,6 @@
 label CompoundGallery:
 call screen gallerycompound
-screen gallerycompound:
+screen gallerycompound():
     add "Gallery/compoundgallery.jpg"
     imagebutton:
         focus_mask True
@@ -145,7 +145,7 @@ screen gallerycompound:
 
 label CompoundGalleryb:
 call screen gallerycompoundb
-screen gallerycompoundb:
+screen gallerycompoundb():
     add "Gallery/compoundgallery.jpg"
     imagebutton:
         focus_mask True
@@ -252,7 +252,7 @@ label MCWankSlowx:
 hide mcwank01fast
 show mcwank01slow
 call screen mcwank01slowx
-screen mcwank01slowx:
+screen mcwank01slowx():
     modal True
     imagebutton:
         focus_mask True
@@ -269,7 +269,7 @@ label MCWankFastx:
 hide mcwank01slow
 show mcwank01fast
 call screen mcwank01fastx
-screen mcwank01fastx:
+screen mcwank01fastx():
     modal True
     imagebutton:
         focus_mask True
@@ -420,7 +420,7 @@ label MCBarbaraWankSlowx:
 hide mcbarbarawank01fast
 show mcbarbarawank01slow
 call screen mcbarbarawankslowx
-screen mcbarbarawankslowx:
+screen mcbarbarawankslowx():
     modal True
     imagebutton:
         focus_mask True
@@ -438,7 +438,7 @@ jo "Jerk it faster Barbara, I think it's on the verge of EXPLODING!"
 hide mcbarbarawank01slow
 show mcbarbarawank01fast
 call screen mcbarbarawankfastx
-screen mcbarbarawankfastx:
+screen mcbarbarawankfastx():
     modal True
     imagebutton:
         focus_mask True
@@ -537,7 +537,7 @@ label Prison01Slowerx:
 play music "Sounds/womansex01.mp3"
 show prisonfuckmovie01slow
 call screen prison01slowx
-screen prison01slowx:
+screen prison01slowx():
     modal True
     imagebutton:
         focus_mask True
@@ -554,7 +554,7 @@ label Prison01Fasterx:
 hide prisonfuckmovie01slow
 show prisonfuckmovie01fast
 call screen prison01fastx
-screen prison01fastx:
+screen prison01fastx():
     modal True
     imagebutton:
         focus_mask True
@@ -604,7 +604,7 @@ play music "Sounds/womansex01.mp3"
 hide prisonanalfast
 show prisonanalslow
 call screen prisonanal01slowx
-screen prisonanal01slowx:
+screen prisonanal01slowx():
     modal True
     imagebutton:
         focus_mask True
@@ -621,7 +621,7 @@ label PrisonAnal01Fasterx:
 hide prisonanalslow
 show prisonanalfast
 call screen prisonanal01fastx
-screen prisonanal01fastx:
+screen prisonanal01fastx():
     modal True
     imagebutton:
         focus_mask True
@@ -859,7 +859,7 @@ hide aylacryptfast
 show aylacryptslow
 ty "The power of Jizz compels you. The power of Jizz compels you!"
 call screen aylafootslow01z
-screen aylafootslow01z:
+screen aylafootslow01z():
     modal True
     imagebutton:
         focus_mask True
@@ -877,7 +877,7 @@ hide aylacryptslow
 show aylacryptfast
 ty "I'll increase the tempo now and raise my voice too. THE POWER OF JIZZ COMPELS YOU. THE POWER OF JIZZ COMPELS YOU!"
 call screen aylafootfast01z
-screen aylafootfast01z:
+screen aylafootfast01z():
     modal True
     imagebutton:
         focus_mask True
@@ -1014,7 +1014,7 @@ label FrancineSex01x:
 hide francinesex02
 show francinesex01
 call screen francinesex01x
-screen francinesex01x:
+screen francinesex01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1032,7 +1032,7 @@ fr "Plus vite!"
 hide francinesex01
 show francinesex02
 call screen francinesex02x
-screen francinesex02x:
+screen francinesex02x():
     modal True
     imagebutton:
         focus_mask True
@@ -1121,7 +1121,7 @@ hide mcbigger01
 hide francineblue04
 show mcfrancinesex01
 call screen mcfrancinesex01x
-screen mcfrancinesex01x:
+screen mcfrancinesex01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1135,7 +1135,7 @@ fr "Je veux ton ENORME cock dans ma pussy chatte!"
 hide mcfrancinesex01
 show mcfrancinesex02
 call screen mcfrancinesex02x
-screen mcfrancinesex02x:
+screen mcfrancinesex02x():
     modal True
     imagebutton:
         focus_mask True
@@ -1330,7 +1330,7 @@ label MCKinkySlowx:
 hide mckinky01fast
 show mckinky01slow
 call screen mckinkyslowx
-screen mckinkyslowx:
+screen mckinkyslowx():
     modal True
     imagebutton:
         focus_mask True
@@ -1348,7 +1348,7 @@ jo "Go on, jerk it faster for me!"
 hide mckinky01slow
 show mckinky01fast
 call screen mckinkyfastx
-screen mckinkyfastx:
+screen mckinkyfastx():
     modal True
     imagebutton:
         focus_mask True

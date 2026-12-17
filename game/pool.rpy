@@ -7,7 +7,7 @@ $ loc = "pool"
 $ seenpool = True
 label Pool01:    
 call screen pool01
-screen pool01:
+screen pool01():
     modal True    
     imagebutton:
         focus_mask True
@@ -400,7 +400,7 @@ label NancyPoolSlow:
 hide nancypoolfast
 show nancypoolslow
 call screen nancypoolslow01
-screen nancypoolslow01:
+screen nancypoolslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -420,7 +420,7 @@ play music "Sounds/womansex02.mp3"
 hide nancypoolslow
 show nancypoolfast
 call screen nancypoolfast01
-screen nancypoolfast01:
+screen nancypoolfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -887,8 +887,6 @@ if poolgw >= 1:
     jump GwenPool01
 if poolgw  >= 2:
     jump GwenPool02
-if poolgw  >= 3:
-    jump GwenPool03
     
 label GwenPool04:
 scene gwenpoolpregnant01
@@ -1066,8 +1064,6 @@ if poolba == 1:
     jump BarbaraPool01
 if poolba >= 2:
     jump BarbaraPool02
-if poolba >= 3:
-    jump BarbaraPool03
 
 label GwenPool02:
 "This scene has not been implement yet... Go for a swim instead."

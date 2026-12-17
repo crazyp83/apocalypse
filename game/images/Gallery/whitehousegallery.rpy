@@ -1,7 +1,7 @@
 label WhiteHouseGallery:
 stop music
 call screen gallerywhitehouse
-screen gallerywhitehouse:
+screen gallerywhitehouse():
     add "v10/whitehousegallery.jpg"
     imagebutton:
         focus_mask True
@@ -108,7 +108,7 @@ play channel2 "Sounds/boymoan.mp3"
 scene whitehouseentrance blurred
 show kimwankslow
 call screen kimhandjobslowx
-screen kimhandjobslowx:
+screen kimhandjobslowx():
     modal True
     imagebutton:
         focus_mask True
@@ -123,7 +123,7 @@ kg "DO NOT MOCK OUR BELOVED CULT LEADER!"
 hide kimwankslow
 show kimwankfast
 call screen kimhandjobfastx
-screen kimhandjobfastx:
+screen kimhandjobfastx():
     modal True
     imagebutton:
         focus_mask True
@@ -189,7 +189,7 @@ scene whitehouseentrance blurred
 label KimFuckSlowx:
 show kimfuckslow
 call screen kimfuckslowx
-screen kimfuckslowx:
+screen kimfuckslowx():
     modal True
     imagebutton:
         focus_mask True
@@ -204,7 +204,7 @@ kg "WE'LL SEE ABOUT THAT!"
 hide kimfuckslow
 show kimfuckfast
 call screen kimfuckfastx
-screen kimfuckfastx:
+screen kimfuckfastx():
     modal True
     imagebutton:
         focus_mask True
@@ -317,7 +317,7 @@ label MelaniaHouseSlowx:
 hide melaniawhdoggyfast
 show melaniawhdoggyslow
 call screen melaniawhfuckslow01x
-screen melaniawhfuckslow01x:
+screen melaniawhfuckslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -345,7 +345,7 @@ if melaniadeepx == False:
 hide melaniawhdoggyslow
 show melaniawhdoggyfast
 call screen melaniawhfuckfast01x
-screen melaniawhfuckfast01x:
+screen melaniawhfuckfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -427,7 +427,7 @@ label IvankaHouseSlowx:
 scene whdoggyivankabackground blurred
 show ivankawhfuckslow
 call screen ivankawhfuckslow01x
-screen ivankawhfuckslow01x:
+screen ivankawhfuckslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -460,7 +460,7 @@ if ivankadeepx == False:
 scene whdoggyivankabackground
 show ivankawhfuckfast
 call screen ivankawhfuckfast01x
-screen ivankawhfuckfast01x:
+screen ivankawhfuckfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -487,7 +487,7 @@ label IvankaHouseTopSlowx:
 scene whdoggyivankatopbackground
 show ivankatopwhfuckslow
 call screen ivankawhfucktopslow01x
-screen ivankawhfucktopslow01x:
+screen ivankawhfucktopslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -520,7 +520,7 @@ if ivankadeepx == False:
 scene whdoggyivankatopbackground
 show ivankatopwhfuckfast
 call screen ivankawhfucktopfast01x
-screen ivankawhfucktopfast01x:
+screen ivankawhfucktopfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -617,7 +617,7 @@ show mcwin03
 with fastdissolve
 mc "So just click right THERE!..."
 call screen endcredits
-screen endcredits:
+screen endcredits():
     modal True
     imagebutton idle "v10/epiclustpatreon.png" hover "v10/epiclustpatreon.png" xpos 1500 ypos 300 focus_mask True action OpenURL("https://www.patreon.com/epiclust")
     imagebutton idle "v10/epiclustpatreonnext.png" hover "v10/epiclustpatreonnext.png" xpos 1500 ypos 900 focus_mask True action Return
@@ -639,7 +639,7 @@ label MelaniaIvankaBlowSlowx:
 hide melaniaivankablowfast
 show melaniaivankablowslow
 call screen melaniaivankablowslow01x
-screen melaniaivankablowslow01x:
+screen melaniaivankablowslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -658,7 +658,7 @@ show melaniaivankablowfast
 mc "You're getting my juices going, girls..."
 me "We'll make them go FASTER then!"
 call screen melaniaivankablowfast01x
-screen melaniaivankablowfast01x:
+screen melaniaivankablowfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -715,7 +715,7 @@ label WhitehouseGallery04:
 stop music
 play music "v10/ohyeah.mp3"
 show screen endallx
-screen endallx:
+screen endallx():
     imagebutton idle "v10/endall.png" hover "v10/endall.png" xpos 1800 ypos 20 focus_mask True action Jump ("WhiteHouseGallery") 
 $ endstartx = True
 label EndFuckx:

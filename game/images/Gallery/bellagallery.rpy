@@ -1,6 +1,6 @@
 label BellaGallery:
 call screen gallerybella
-screen gallerybella:
+screen gallerybella():
     add "Gallery/bellagallery.jpg"
     imagebutton:
         focus_mask True
@@ -263,7 +263,7 @@ label BellaLegSlowx:
 hide bellalegfast
 show bellalegslow
 call screen bellalegslow01x
-screen bellalegslow01x:
+screen bellalegslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -281,7 +281,7 @@ be "It feels like a mall ride... On your HORSECOCK instead of a poney!"
 hide bellalegslow
 show bellalegfast
 call screen bellalegfast01x
-screen bellalegfast01x:
+screen bellalegfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -436,7 +436,7 @@ play channel2 "Sounds/wank.mp3"
 label BellaBlowSlowx:
 scene bellablowslow
 call screen bellablowslow01x
-screen bellablowslow01x:
+screen bellablowslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -453,7 +453,7 @@ label BellaBlowFastx:
 mc "That throat is just sssoo DEEP and WARM! Need to pummel it FASTER!"
 scene bellablowfast
 call screen bellablowfast01x
-screen bellablowfast01x:
+screen bellablowfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -543,8 +543,8 @@ play music "Sounds/womansex02.mp3"
 label BellaSexSlowx:
 hide bellasexfast
 show bellasexslow
-call screen bellasexslow01x
-screen bellasexslow0x1:
+call screen bellasexslow0x1
+screen bellasexslow0x1():
     modal True
     imagebutton:
         focus_mask True
@@ -563,7 +563,7 @@ be "Then pound it FASTER, that should ease its GRIP!"
 hide bellasexslow
 show bellasexfast
 call screen bellasexfast01x
-screen bellasexfast01x:
+screen bellasexfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -630,7 +630,7 @@ scene bedroom37 blurred
 show bellarideslow
 with fastdissolve
 call screen bellarideslow01x
-screen bellarideslow01x:
+screen bellarideslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -653,7 +653,7 @@ scene bedroom37 blurred
 show bellaridefast
 with fastdissolve
 call screen bellaridefast01x
-screen bellaridefast01x:
+screen bellaridefast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -676,7 +676,7 @@ scene bedroom08 blurred
 show bellaridepovslow
 with fastdissolve
 call screen bellaridepovslow01x
-screen bellaridepovslow01x:
+screen bellaridepovslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -699,7 +699,7 @@ scene bedroom08 blurred
 show bellaridepovfast
 with fastdissolve
 call screen bellaridepovfast01x
-screen bellaridepovfast01x:
+screen bellaridepovfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -772,7 +772,7 @@ play music "Sounds/wank.mp3"
 label BellaRubSlowx:
 scene bellarubslow with fastdissolve
 call screen bellarubslow01x
-screen bellarubslow01x:
+screen bellarubslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -790,7 +790,7 @@ be "You like it when I rub my pussy on your fuckstick like that, don't you [name
 mc "Y... yeah, please do it FASTER now!"
 scene bellarubfast with fastdissolve
 call screen bellarubfast01x
-screen bellarubfast01x:
+screen bellarubfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -831,7 +831,7 @@ label BellaFootSlowx:
 play music "Sounds/wank.mp3"
 show bellafootslow with fastdissolve
 call screen bellafootslow01x
-screen bellafootslow01x:
+screen bellafootslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -849,7 +849,7 @@ be "Look at all that filthy prespunk dribbling from your cumhole... It makes you
 mc "AAAH, your feet are so good on my shaft...."
 show bellafootfast with fastdissolve
 call screen bellafootfast01x
-screen bellafootfast01x:
+screen bellafootfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -909,7 +909,7 @@ play music "Sounds/fucksound.mp3"
 label BellaAnalSlowx:
 scene bellaanalslow
 call screen bellaanalslow01x
-screen bellaanalslow01x:
+screen bellaanalslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -931,7 +931,7 @@ label BellaAnalFastx:
 be "Pound me HARDER and FASTER, plough the sin out of my ass!"
 scene bellaanalfast
 call screen bellaanalfast01x
-screen bellaanalfast01x:
+screen bellaanalfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -952,7 +952,7 @@ screen bellaanalfast01x:
 label BellaAnalSideSlowx:
 scene bellaanalsideslow
 call screen bellaanalsideslow01x
-screen bellaanalsideslow01x:
+screen bellaanalsideslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -974,7 +974,7 @@ label BellaAnalSideFastx:
 be "Pound me HARDER and FASTER, plough the sin out of my ass!"
 scene bellaanalsidefast
 call screen bellaanalsidefast01x
-screen bellaanalsidefast01x:
+screen bellaanalsidefast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1021,4 +1021,3 @@ be "Oooh..."
 scene bellabed with dissolve
 be "I've recovered. Barely. And I'm ready for you, STUD!"
 jump BellaFuckChoicex
-jump BellaGallery

@@ -1,6 +1,6 @@
 label TipsMenu:
 call screen tipsmenu
-screen tipsmenu:
+screen tipsmenu():
     modal True
     imagebutton:
         focus_mask True

@@ -3,9 +3,9 @@ show screen calendar
 show screen mcstats
 $ loc = "medbay"
 $ period = 3
-image medbay03 blurred = im.Blur("medbay/medbay03.jpg", 1.5)
-image medbay04 blurred = im.Blur("medbay/medbay04.jpg", 1.5)
-image medbay05 blurred = im.Blur("medbay/medbay05.jpg", 1.5)
+image medbay03 blurred = Transform("medbay/medbay03.jpg", blur=1.5)
+image medbay04 blurred = Transform("medbay/medbay04.jpg", blur=1.5)
+image medbay05 blurred = Transform("medbay/medbay05.jpg", blur=1.5)
 
 if mcinjuredvirus:
     scene medbay03
@@ -459,7 +459,7 @@ scene medbay07 blurred
 show rachelblow
 with dissolve
 call screen rachelblow01
-screen rachelblow01:
+screen rachelblow01():
     modal True
     imagebutton:
         focus_mask True
@@ -513,7 +513,7 @@ show rachelbutt
 with dissolve
 play sound "Sounds/fucksound.mp3"
 call screen rachelbutt01
-screen rachelbutt01:
+screen rachelbutt01():
     modal True
     imagebutton:
         focus_mask True
@@ -559,7 +559,7 @@ hide rachelwank00
 play sound "Sounds/wank.mp3"
 show rachelwank
 call screen rachelwank01
-screen rachelwank01:
+screen rachelwank01():
     modal True
     imagebutton:
         focus_mask True
@@ -628,7 +628,7 @@ hide racheltits00
 show racheltits
 play music "Sounds/wank.mp3"
 call screen racheltit01
-screen racheltit01:
+screen racheltit01():
     modal True
     imagebutton:
         focus_mask True
@@ -704,7 +704,7 @@ play music "Sounds/slap.mp3"
 pause .25
 show nextidle
 call screen rachelslap
-screen rachelslap:
+screen rachelslap():
     add rachelslap at center
     modal True
     button:

@@ -1,6 +1,6 @@
 label GwenGallery:
 call screen gallerygwen
-screen gallerygwen:
+screen gallerygwen():
     add "Gallery/gwengallery.jpg"
     imagebutton:
         focus_mask True
@@ -270,7 +270,7 @@ de "It certainly is going to re-arrange your insides..."
 mc "FUCK... PUSSY..."
 scene science10 with dissolve
 call screen sciencefuck01y
-screen sciencefuck01y:
+screen sciencefuck01y():
     add sciencefuck01
     modal True
     button:
@@ -394,7 +394,7 @@ play music "Sounds/debrasex.mp3"
 scene gwendebrabackground blurred
 show gwendebrasexslow
 call screen gwendebrasexslowy
-screen gwendebrasexslowy:
+screen gwendebrasexslowy():
     modal True
     imagebutton:
         focus_mask True
@@ -413,7 +413,7 @@ show gwendebrasexfast
 de "Get the fucking antidote [name], I can't take much more of that pounding!"
 mc "I'm looking for it Professor..."
 call screen gwendebrasexfasty
-screen gwendebrasexfasty:
+screen gwendebrasexfasty():
     modal True
     imagebutton:
         focus_mask True
@@ -565,7 +565,7 @@ label GwenHandjobSlowx:
 show stripgwenhandjobslow
 hide stripgwenhandjobfast
 call screen gwenhandjobslowx
-screen gwenhandjobslowx:
+screen gwenhandjobslowx():
     modal True
     imagebutton:
         focus_mask True
@@ -585,7 +585,7 @@ window hide
 hide stripgwenhandjobslow
 show stripgwenhandjobfast
 call screen gwenhandjobfastx
-screen gwenhandjobfastx:
+screen gwenhandjobfastx():
     modal True
     imagebutton:
         focus_mask True
@@ -770,7 +770,7 @@ show gwenwiggle
 with dissolve
 play music "Sounds/stripmusic.mp3"
 call screen gwenwigx
-screen gwenwigx:
+screen gwenwigx():
     modal True
     imagebutton:
         focus_mask True
@@ -922,7 +922,7 @@ label GwenBlowSlowx:
 hide gwenblowfast
 show gwenblowslow
 call screen gwenblowslow01x
-screen gwenblowslow01x:
+screen gwenblowslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -940,7 +940,7 @@ mc "Oh God, take me right to the edge now, Gwen!"
 hide gwenblowslow
 show gwenblowfast
 call screen gwenblowfast01x
-screen gwenblowfast01x:
+screen gwenblowfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1002,7 +1002,7 @@ scene bedroom46
 hide gwenupfast
 show gwenupslow
 call screen gwenupslow01x
-screen gwenupslow01x:
+screen gwenupslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1026,7 +1026,7 @@ scene bedroom46
 hide gwenupslow
 show gwenupfast
 call screen gwenupfast01x
-screen gwenupfast01x:
+screen gwenupfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1049,7 +1049,7 @@ scene bedroom47
 hide gwenuppovfast
 show gwenuppovslow
 call screen gwenuppovslow01x
-screen gwenuppovslow01x:
+screen gwenuppovslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1073,7 +1073,7 @@ scene bedroom47
 hide gwenuppovslow
 show gwenuppovfast
 call screen gwenuppovfast01x
-screen gwenuppovfast01x:
+screen gwenuppovfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1142,7 +1142,7 @@ hide gwenwallanalfast
 hide gwenwallanalslow
 show gwenwallpussyslow
 call screen gwenwallpussyslow01x
-screen gwenwallpussyslow01x:
+screen gwenwallpussyslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1169,7 +1169,7 @@ hide gwenwallanalfast
 hide gwenwallpussyslow
 show gwenwallanalslow
 call screen gwenwallanalslow01x
-screen gwenwallanalslow01x:
+screen gwenwallanalslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1193,7 +1193,7 @@ hide gwenwallanalslow
 hide gwenwallpussyslow
 show gwenwallpussyfast
 call screen gwenwallpussyfast01x
-screen gwenwallpussyfast01x:
+screen gwenwallpussyfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1217,7 +1217,7 @@ hide gwenwallanalslow
 hide gwenwallpussyslow
 show gwenwallanalfast
 call screen gwenwallanalfast01x
-screen gwenwallanalfast01x:
+screen gwenwallanalfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1247,7 +1247,7 @@ hide gwenwallanalfast
 hide gwenwallanalslow
 hide gwenwallpussyslow
 call screen gwenwallpussycumslow01x
-screen gwenwallpussycumslow01x:
+screen gwenwallpussycumslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1277,7 +1277,7 @@ hide gwenwallanalfast
 hide gwenwallanalslow
 hide gwenwallpussyslow
 call screen gwenwallanalcumslow01x
-screen gwenwallanalcumslow01x:
+screen gwenwallanalcumslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1305,7 +1305,7 @@ hide gwenwallanalfast
 hide gwenwallanalslow
 hide gwenwallpussyslow
 call screen gwenwallpussycumfast01x
-screen gwenwallpussycumfast01x:
+screen gwenwallpussycumfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1333,7 +1333,7 @@ hide gwenwallanalfast
 hide gwenwallanalslow
 hide gwenwallpussyslow
 call screen gwenwallanalcumfast01x
-screen gwenwallanalcumfast01x:
+screen gwenwallanalcumfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1496,7 +1496,7 @@ label GwenSideSlowx:
 hide gwensidefast
 show gwensideslow
 call screen gwensideslow01x
-screen gwensideslow01x:
+screen gwensideslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1514,7 +1514,7 @@ gw "GRAB me FASTER! I want to be GRABBED so BAD!"
 hide gwensideslow
 show gwensidefast
 call screen gwensidefast01x
-screen gwensidefast01x:
+screen gwensidefast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1589,7 +1589,7 @@ hide gwenimpregnatepovfast
 scene bedroom12
 show gwenimpregnateslow
 call screen gwenimpregnateslow01x
-screen gwenimpregnateslow01x:
+screen gwenimpregnateslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1614,7 +1614,7 @@ hide gwenimpregnatepovfast
 scene bedroom14 blurred
 show gwenimpregnatepovslow
 call screen gwenimpregnatepovslow01x
-screen gwenimpregnatepovslow01x:
+screen gwenimpregnatepovslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1639,7 +1639,7 @@ hide gwenimpregnatepovfast
 scene bedroom12
 show gwenimpregnatefast
 call screen gwenimpregnatefast01x
-screen gwenimpregnatefast01x:
+screen gwenimpregnatefast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1664,7 +1664,7 @@ hide gwenimpregnatepovslow
 scene bedroom14 blurred
 show gwenimpregnatepovfast
 call screen gwenimpregnatepovfast01x
-screen gwenimpregnatepovfast01x:
+screen gwenimpregnatepovfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1902,7 +1902,7 @@ label AmyGwenFuckSlowx:
 hide amygwenfuckfast
 show amygwenfuckslow
 call screen amygwenfuckslow01x
-screen amygwenfuckslow01x:
+screen amygwenfuckslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1921,7 +1921,7 @@ gw "Oh Lord! It's just so THICK!"
 hide amygwenfuckslow
 show amygwenfuckfast
 call screen amygwenfuckfast01x
-screen amygwenfuckfast01x:
+screen amygwenfuckfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1979,7 +1979,7 @@ label AmyGwenRideSlowx:
 hide amygwenridefast
 show amygwenrideslow
 call screen amygwenrideslow01x
-screen amygwenrideslow01x:
+screen amygwenrideslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1998,7 +1998,7 @@ am "To make him ERUPT and COVER our bodies in THICK SPUNK!"
 hide amygwenrideslow
 show amygwenridefast
 call screen amygwenridefast01x
-screen amygwenridefast01x:
+screen amygwenridefast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -2069,7 +2069,7 @@ scene bedroom43
 hide amygwenanalfast
 show amygwenanalslow
 call screen amygwenanalslow01x
-screen amygwenanalslow01x:
+screen amygwenanalslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -2093,7 +2093,7 @@ scene bedroom43
 hide amygwenanalslow
 show amygwenanalfast
 call screen amygwenanalfast01x
-screen amygwenanalfast01x:
+screen amygwenanalfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -2116,7 +2116,7 @@ scene bedroom44
 hide amygwenanalbfast
 show amygwenanalbslow
 call screen amygwenanalslow01bx
-screen amygwenanalslow01bx:
+screen amygwenanalslow01bx():
     modal True
     imagebutton:
         focus_mask True
@@ -2139,7 +2139,7 @@ scene bedroom44
 hide amygwenanalbslow
 show amygwenanalbfast
 call screen amygwenanalfast01bx
-screen amygwenanalfast01bx:
+screen amygwenanalfast01bx():
     modal True
     imagebutton:
         focus_mask True
@@ -2218,7 +2218,7 @@ label AmyGwenFistSlowx:
 hide amygwenfistfast
 show amygwenfistslow
 call screen amygwenfistslow01x
-screen amygwenfistslow01x:
+screen amygwenfistslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -2236,7 +2236,7 @@ gw "Your fist is almost as THICK as [name]'s MONSTERCOCK!!! Fist me FASTER, plea
 hide amygwenfistslow
 show amygwenfistfast
 call screen amygwenfistfast01x
-screen amygwenfistfast01x:
+screen amygwenfistfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -2296,7 +2296,7 @@ hide gwenwallanalfast
 hide gwenwallanalslow
 show gwenwallpussyslow
 call screen amygwenwallpussyslow01x
-screen amygwenwallpussyslow01x:
+screen amygwenwallpussyslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -2323,7 +2323,7 @@ hide gwenwallanalfast
 hide gwenwallpussyslow
 show gwenwallanalslow
 call screen amygwenwallanalslow01x
-screen amygwenwallanalslow01x:
+screen amygwenwallanalslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -2347,7 +2347,7 @@ hide gwenwallanalslow
 hide gwenwallpussyslow
 show gwenwallpussyfast
 call screen amygwenwallpussyfast01x
-screen amygwenwallpussyfast01x:
+screen amygwenwallpussyfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -2371,7 +2371,7 @@ hide gwenwallanalslow
 hide gwenwallpussyslow
 show gwenwallanalfast
 call screen amygwenwallanalfast01x
-screen amygwenwallanalfast01x:
+screen amygwenwallanalfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -2401,7 +2401,7 @@ hide gwenwallanalfast
 hide gwenwallanalslow
 hide gwenwallpussyslow
 call screen amygwenwallpussycumslow01x
-screen amygwenwallpussycumslow01x:
+screen amygwenwallpussycumslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -2431,7 +2431,7 @@ hide gwenwallanalfast
 hide gwenwallanalslow
 hide gwenwallpussyslow
 call screen amygwenwallanalcumslow01x
-screen amygwenwallanalcumslow01x:
+screen amygwenwallanalcumslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -2459,7 +2459,7 @@ hide gwenwallanalfast
 hide gwenwallanalslow
 hide gwenwallpussyslow
 call screen amygwenwallpussycumfast01x
-screen amygwenwallpussycumfast01x:
+screen amygwenwallpussycumfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -2487,7 +2487,7 @@ hide gwenwallanalfast
 hide gwenwallanalslow
 hide gwenwallpussyslow
 call screen amygwenwallanalcumfast01x
-screen amygwenwallanalcumfast01x:
+screen amygwenwallanalcumfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -2659,7 +2659,7 @@ hide amycockfast
 scene bedroom17 blurred
 show amymissionaryslow
 call screen amygwenpoundslow01x
-screen amygwenpoundslow01x:
+screen amygwenpoundslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -2684,7 +2684,7 @@ hide amycockfast
 scene bedroom03b blurred
 show amycockslow
 call screen amygwencockslow01x
-screen amygwencockslow01x:
+screen amygwencockslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -2709,7 +2709,7 @@ hide amycockfast
 scene bedroom17 blurred
 show amymissionaryfast
 call screen amygwenpoundfast01x
-screen amygwenpoundfast01x:
+screen amygwenpoundfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -2734,7 +2734,7 @@ hide amycockslow
 scene bedroom03b blurred
 show amycockfast
 call screen amygwencockfast01x
-screen amygwencockfast01x:
+screen amygwencockfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -2788,7 +2788,7 @@ label AmyGwenSideSlowx:
 hide amysidefast
 show amysideslow
 call screen amygwensideslow01x
-screen amygwensideslow01x:
+screen amygwensideslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -2807,7 +2807,7 @@ am "AAAh, you're such a fucking BEAST, [name]! Do it, fuck me harder and faster!
 hide amysideslow
 show amysidefast
 call screen amygwensidefast01x
-screen amygwensidefast01x:
+screen amygwensidefast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -2847,4 +2847,3 @@ jump AmyGwenFuckChoicex
     
     
 
-jump GwenGallery

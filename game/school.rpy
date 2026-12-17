@@ -16,7 +16,7 @@ if weekschool >= 2:
 label School01:
 if angiereunited == False:
     call screen class01
-    screen class01:
+    screen class01():
         modal True    
         imagebutton:
             focus_mask True
@@ -52,7 +52,7 @@ if angiereunited == False:
 
 if angiereunited:
     call screen class01b
-    screen class01b:
+    screen class01b():
         modal True    
         if schoolmust == False:
             imagebutton:
@@ -335,7 +335,7 @@ play music "Sounds/barbarasex.mp3"
 scene barbarasexbackground
 show nextidle
 call screen barbarasex
-screen barbarasex:
+screen barbarasex():
     add barbarasex at center
     modal True
     button:
@@ -526,7 +526,7 @@ label FrancineSex01:
 hide francinesex02
 show francinesex01
 call screen francinesex01
-screen francinesex01:
+screen francinesex01():
     modal True
     imagebutton:
         focus_mask True
@@ -544,7 +544,7 @@ fr "Plus vite!"
 hide francinesex01
 show francinesex02
 call screen francinesex02
-screen francinesex02:
+screen francinesex02():
     modal True
     imagebutton:
         focus_mask True
@@ -676,7 +676,7 @@ hide mcbigger01
 hide francineblue04
 show mcfrancinesex01
 call screen mcfrancinesex01
-screen mcfrancinesex01:
+screen mcfrancinesex01():
     modal True
     imagebutton:
         focus_mask True
@@ -690,7 +690,7 @@ fr "Je veux ton ENORME cock dans ma pussy chatte!"
 hide mcfrancinesex01
 show mcfrancinesex02
 call screen mcfrancinesex02
-screen mcfrancinesex02:
+screen mcfrancinesex02():
     modal True
     imagebutton:
         focus_mask True

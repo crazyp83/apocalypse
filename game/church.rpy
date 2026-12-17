@@ -41,8 +41,7 @@ window hide
 call PlusChurch
 jump LeaveChurch
 
-call screen church01c
-screen church01c:
+screen church01c():
     modal True        
     imagebutton:
         focus_mask True
@@ -90,7 +89,7 @@ show church01crossidle
 mc "Looks very quiet this morning..."
 label ChurchMorningb:
 call screen churchmorning01
-screen churchmorning01:
+screen churchmorning01():
     add "Church/church01c.jpg"
     modal True    
     imagebutton:
@@ -143,7 +142,7 @@ stop music
 label Church01b:
 scene church01b
 call screen church01b
-screen church01b:
+screen church01b():
     modal True        
     imagebutton:
         focus_mask True
@@ -415,7 +414,7 @@ menu:
                 mc "Ah, finally, I'm alone inside the crypt... Let's look for that redemption box then, can't be that hard to find..."
                 mc "I probably don't have that much time until Father Tyrone comes back, so I guess I'll have to snoop around. Just like in that silly game Battle of the Bulges."
                 call screen cryptsnoop
-                screen cryptsnoop:
+                screen cryptsnoop():
                     add "church/crypt03.jpg"
                     modal True
                     default time_leftc = 6.0
@@ -732,7 +731,7 @@ menu:
         $ period += 1
         if stonepiece06 == False and missionge:
             call screen churchstone
-            screen churchstone:
+            screen churchstone():
                 imagebutton:
                     focus_mask True
                     idle "Icons/exitidle.png"
@@ -1170,7 +1169,7 @@ if persistent.tipson:
     pause
     hide church01tip
 call screen churchnight
-screen churchnight:
+screen churchnight():
     imagebutton:
         focus_mask True
         idle "Icons/exitidle.png"
@@ -1324,7 +1323,7 @@ if persistent.tipson:
     pause
     hide church01tip
 call screen churchnight02
-screen churchnight02:
+screen churchnight02():
     imagebutton:
         focus_mask True
         idle "Icons/exitidle.png"
@@ -1429,7 +1428,7 @@ hide aylacryptfast
 show aylacryptslow
 ty "The power of Jizz compels you. The power of Jizz compels you!"
 call screen aylacryptslow01
-screen aylacryptslow01:
+screen aylacryptslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -1447,7 +1446,7 @@ hide aylacryptslow
 show aylacryptfast
 ty "I'll increase the tempo now and raise my voice too. THE POWER OF JIZZ COMPELS YOU. THE POWER OF JIZZ COMPELS YOU!"
 call screen aylacryptfast01
-screen aylacryptfast01:
+screen aylacryptfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -1496,7 +1495,7 @@ label ChurchNight03:
 scene churchnight01 with dissolve
 mc "It's spookily quiet. Again."
 call screen churchnight03
-screen churchnight03:
+screen churchnight03():
     imagebutton:
         focus_mask True
         idle "Icons/exitidle.png"

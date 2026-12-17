@@ -130,7 +130,7 @@ label MichikoPraiseSlow:
 hide michikopraisefast
 show michikopraiseslow
 call screen michikopraiseslow01
-screen michikopraiseslow01:
+screen michikopraiseslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -148,7 +148,7 @@ mc "Go faster Michiko, shove my fat cock all the way down your throat!"
 hide michikopraiseslow
 show michikopraisefast
 call screen michikopraisefast01
-screen michikopraisefast01:
+screen michikopraisefast01():
     modal True
     imagebutton:
         focus_mask True
@@ -204,7 +204,7 @@ label MichikoPoundSlow:
 hide michikopoundfast
 show michikopoundslow
 call screen michikopoundslow01
-screen michikopoundslow01:
+screen michikopoundslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -222,7 +222,7 @@ mi "I'm getting POUNDED by your MONSTER ROD! But I want it EVEN HARDER!"
 hide michikopoundslow
 show michikopoundfast
 call screen michikopoundfast01
-screen michikopoundfast01:
+screen michikopoundfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -270,7 +270,7 @@ label MichikoPoundSlow02:
 hide michikorefuckfast
 show michikorefuckslow
 call screen michikopoundslow02
-screen michikopoundslow02:
+screen michikopoundslow02():
     modal True
     imagebutton:
         focus_mask True
@@ -288,7 +288,7 @@ mi "FUCK! Your cock is so MASSIVE! Give it to me [name], really POUND IT!"
 hide michikorefuckslow
 show michikorefuckfast
 call screen michikopoundfast02
-screen michikopoundfast02:
+screen michikopoundfast02():
     modal True
     imagebutton:
         focus_mask True
@@ -334,7 +334,7 @@ label MichikoTitSlow:
 hide michikotitfast
 show michikotitslow
 call screen michikotitslow01
-screen michikotitslow01:
+screen michikotitslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -352,7 +352,7 @@ mi "Go on, slide it even FASTER between my firm mammaries!"
 hide michikotitslow
 show michikotitfast
 call screen michikotitfast01
-screen michikotitfast01:
+screen michikotitfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -412,7 +412,7 @@ hide michikofeetpovfast
 scene bedroom19 blurred
 show michikofeetslow
 call screen michikofeetslow01
-screen michikofeetslow01:
+screen michikofeetslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -437,7 +437,7 @@ hide michikofeetpovfast
 scene bedroom14 blurred
 show michikofeetpovslow
 call screen michikofeetpovslow01
-screen michikofeetpovslow01:
+screen michikofeetpovslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -462,7 +462,7 @@ hide michikofeetpovslow
 scene bedroom14 blurred
 show michikofeetpovfast
 call screen michikofeetpovfast01
-screen michikofeetpovfast01:
+screen michikofeetpovfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -487,7 +487,7 @@ hide michikofeetpovfast
 scene bedroom19 blurred
 show michikofeetfast
 call screen michikofeetfast01
-screen michikofeetfast01:
+screen michikofeetfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -556,7 +556,7 @@ hide michikopregnantscenefast
 scene bedroom13 blurred
 show michikopregnantslow
 call screen michikopregnantslow01
-screen michikopregnantslow01:
+screen michikopregnantslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -581,7 +581,7 @@ hide michikopregnantscenefast
 scene bedroom41 blurred
 show michikopregnantsceneslow
 call screen michikopregnantsceneslow01
-screen michikopregnantsceneslow01:
+screen michikopregnantsceneslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -606,7 +606,7 @@ hide michikopregnantscenefast
 scene bedroom13 blurred
 show michikopregnantfast
 call screen michikopregnantfast01
-screen michikopregnantfast01:
+screen michikopregnantfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -631,7 +631,7 @@ hide michikopregnantsceneslow
 scene bedroom41 blurred
 show michikopregnantscenefast
 call screen michikopregnantscenefast01
-screen michikopregnantscenefast01:
+screen michikopregnantscenefast01():
     modal True
     imagebutton:
         focus_mask True

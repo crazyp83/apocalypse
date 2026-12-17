@@ -4,7 +4,7 @@ hide screen mcstats
 hide screen injury
 hide screen calendar
 call screen gallerymain
-screen gallerymain:
+screen gallerymain():
     modal True
     add "Gallery/maingallery.jpg"
     if renpy.seen_image("whitehouse01"):

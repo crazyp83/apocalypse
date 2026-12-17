@@ -58,7 +58,7 @@ scene bedroom02 blurred
 show gwenwiggle
 with dissolve
 call screen gwenwig
-screen gwenwig:
+screen gwenwig():
     modal True
     imagebutton:
         focus_mask True
@@ -217,7 +217,7 @@ label GwenBlowSlow:
 hide gwenblowfast
 show gwenblowslow
 call screen gwenblowslow01
-screen gwenblowslow01:
+screen gwenblowslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -235,7 +235,7 @@ mc "Oh God, take me right to the edge now, Gwen!"
 hide gwenblowslow
 show gwenblowfast
 call screen gwenblowfast01
-screen gwenblowfast01:
+screen gwenblowfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -297,7 +297,7 @@ scene bedroom46
 hide gwenupfast
 show gwenupslow
 call screen gwenupslow01
-screen gwenupslow01:
+screen gwenupslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -321,7 +321,7 @@ scene bedroom46
 hide gwenupslow
 show gwenupfast
 call screen gwenupfast01
-screen gwenupfast01:
+screen gwenupfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -344,7 +344,7 @@ scene bedroom47
 hide gwenuppovfast
 show gwenuppovslow
 call screen gwenuppovslow01
-screen gwenuppovslow01:
+screen gwenuppovslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -368,7 +368,7 @@ scene bedroom47
 hide gwenuppovslow
 show gwenuppovfast
 call screen gwenuppovfast01
-screen gwenuppovfast01:
+screen gwenuppovfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -437,7 +437,7 @@ hide gwenwallanalfast
 hide gwenwallanalslow
 show gwenwallpussyslow
 call screen gwenwallpussyslow01
-screen gwenwallpussyslow01:
+screen gwenwallpussyslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -464,7 +464,7 @@ hide gwenwallanalfast
 hide gwenwallpussyslow
 show gwenwallanalslow
 call screen gwenwallanalslow01
-screen gwenwallanalslow01:
+screen gwenwallanalslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -488,7 +488,7 @@ hide gwenwallanalslow
 hide gwenwallpussyslow
 show gwenwallpussyfast
 call screen gwenwallpussyfast01
-screen gwenwallpussyfast01:
+screen gwenwallpussyfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -512,7 +512,7 @@ hide gwenwallanalslow
 hide gwenwallpussyslow
 show gwenwallanalfast
 call screen gwenwallanalfast01
-screen gwenwallanalfast01:
+screen gwenwallanalfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -542,7 +542,7 @@ hide gwenwallanalfast
 hide gwenwallanalslow
 hide gwenwallpussyslow
 call screen gwenwallpussycumslow01
-screen gwenwallpussycumslow01:
+screen gwenwallpussycumslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -572,7 +572,7 @@ hide gwenwallanalfast
 hide gwenwallanalslow
 hide gwenwallpussyslow
 call screen gwenwallanalcumslow01
-screen gwenwallanalcumslow01:
+screen gwenwallanalcumslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -600,7 +600,7 @@ hide gwenwallanalfast
 hide gwenwallanalslow
 hide gwenwallpussyslow
 call screen gwenwallpussycumfast01
-screen gwenwallpussycumfast01:
+screen gwenwallpussycumfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -628,7 +628,7 @@ hide gwenwallanalfast
 hide gwenwallanalslow
 hide gwenwallpussyslow
 call screen gwenwallanalcumfast01
-screen gwenwallanalcumfast01:
+screen gwenwallanalcumfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -801,7 +801,7 @@ label GwenSideSlow:
 hide gwensidefast
 show gwensideslow
 call screen gwensideslow01
-screen gwensideslow01:
+screen gwensideslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -819,7 +819,7 @@ gw "GRAB me FASTER! I want to be GRABBED so BAD!"
 hide gwensideslow
 show gwensidefast
 call screen gwensidefast01
-screen gwensidefast01:
+screen gwensidefast01():
     modal True
     imagebutton:
         focus_mask True
@@ -894,7 +894,7 @@ hide gwenimpregnatepovfast
 scene bedroom12
 show gwenimpregnateslow
 call screen gwenimpregnateslow01
-screen gwenimpregnateslow01:
+screen gwenimpregnateslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -919,7 +919,7 @@ hide gwenimpregnatepovfast
 scene bedroom14 blurred
 show gwenimpregnatepovslow
 call screen gwenimpregnatepovslow01
-screen gwenimpregnatepovslow01:
+screen gwenimpregnatepovslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -944,7 +944,7 @@ hide gwenimpregnatepovfast
 scene bedroom12
 show gwenimpregnatefast
 call screen gwenimpregnatefast01
-screen gwenimpregnatefast01:
+screen gwenimpregnatefast01():
     modal True
     imagebutton:
         focus_mask True
@@ -969,7 +969,7 @@ hide gwenimpregnatepovslow
 scene bedroom14 blurred
 show gwenimpregnatepovfast
 call screen gwenimpregnatepovfast01
-screen gwenimpregnatepovfast01:
+screen gwenimpregnatepovfast01():
     modal True
     imagebutton:
         focus_mask True

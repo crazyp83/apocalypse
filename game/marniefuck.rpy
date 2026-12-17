@@ -97,7 +97,7 @@ mc "Uh.. ggg..."
 label MarnieFemdomStick:
 show marniefemdomstick
 call screen marniefemdomstick01
-screen marniefemdomstick01:
+screen marniefemdomstick01():
     modal True
     imagebutton:
         focus_mask True
@@ -228,7 +228,7 @@ label MarnieMaledomSlow:
 hide marniemaledomblowfast
 show marniemaledomblowslow
 call screen marniemaledomblowslow01
-screen marniemaledomblowslow01:
+screen marniemaledomblowslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -246,7 +246,7 @@ mc "Do it faster, suck it DEEP!"
 hide marniemaledomblowslow
 show marniemaledomblowfast
 call screen marniebedroomfuckfast01
-screen marniebedroomfuckfast01:
+screen marniebedroomfuckfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -333,7 +333,7 @@ hide marniefemdomfast
 scene bedroom17
 show marniefemdomslow
 call screen marniefemdomslow01
-screen marniefemdomslow01:
+screen marniefemdomslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -361,7 +361,7 @@ if marnietoldfast == False:
     ma "That's a good slave cock you got there, I'm gonna need to ride it FASTER!"
     $ marnietoldfast = True
 call screen marniefemdomfast01
-screen marniefemdomfast01:
+screen marniefemdomfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -386,7 +386,7 @@ hide marniefemdomfast
 scene bedroom18
 show marniefemdompovslow
 call screen marniefemdompovslow01
-screen marniefemdompovslow01:
+screen marniefemdompovslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -414,7 +414,7 @@ hide marniefemdomfast
 scene bedroom18
 show marniefemdompovfast
 call screen marniefemdompovfast01
-screen marniefemdompovfast01:
+screen marniefemdompovfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -491,7 +491,7 @@ label MarnieTitfuckSlow:
 hide marnietitfuckfast
 show marnietitfuckslow
 call screen marnietitfuckslow01
-screen marnietitfuckslow01:
+screen marnietitfuckslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -510,7 +510,7 @@ ma "But you haven't cum yet, I need to go even FASTER then!"
 hide marnietitfuckslow
 show marnietitfuckfast
 call screen marnietitfuckfast01
-screen marnietitfuckfast01:
+screen marnietitfuckfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -562,7 +562,7 @@ scene bedroom34 blurred
 label MarnieHandjobSlow:
 show marniehandjobslow
 call screen marniehandjobslow01
-screen marniehandjobslow01:
+screen marniehandjobslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -581,7 +581,7 @@ ma "Do you now? Mmmh, let me wank that fat shaft FASTER then!"
 hide marniehandjobslow
 show marniehandjobfast
 call screen marniehandjobfast01
-screen marniehandjobfast01:
+screen marniehandjobfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -681,7 +681,7 @@ hide marnieanalpovslow
 scene bedroom16 blurred
 show marnieanalslow
 call screen marnieanalslow01
-screen marnieanalslow01:
+screen marnieanalslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -706,7 +706,7 @@ hide marnieanalpovslow
 scene bedroom16 blurred
 show marnieanalfast
 call screen marnieanalfast01
-screen marnieanalfast01:
+screen marnieanalfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -731,7 +731,7 @@ hide marnieanalpovfast
 scene bedroom18 blurred
 show marnieanalpovslow
 call screen marnieanalpovslow01
-screen marnieanalpovslow01:
+screen marnieanalpovslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -756,7 +756,7 @@ hide marnieanalpovslow
 scene bedroom18 blurred
 show marnieanalpovfast
 call screen marnieanalpovfast01
-screen marnieanalpovfast01:
+screen marnieanalpovfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -829,7 +829,7 @@ hide marniemaledompovslow
 scene bedroom18
 show marniemaledomslow
 call screen marniemaledomslow01
-screen marniemaledomslow01:
+screen marniemaledomslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -854,7 +854,7 @@ hide marniemaledompovslow
 scene bedroom18
 show marniemaledomfast
 call screen marniemaledomfast01
-screen marniemaledomfast01:
+screen marniemaledomfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -879,7 +879,7 @@ hide marniemaledompovfast
 scene bedroom14 blurred
 show marniemaledompovslow
 call screen marniemaledompovslow01
-screen marniemaledompovslow01:
+screen marniemaledompovslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -904,7 +904,7 @@ hide marniemaledompovslow
 scene bedroom14 blurred
 show marniemaledompovfast
 call screen marniemaledompovfast01
-screen marniemaledompovfast01:
+screen marniemaledompovfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -947,7 +947,7 @@ label MarnieMaledomPostSlow:
 hide marniemaledompostfast
 show marniemaledompostslow
 call screen marniemaledompostslow01
-screen marniemaledompostslow01:
+screen marniemaledompostslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -965,7 +965,7 @@ ma "Use my pussy as your cum-filled cock sleeve, pound it as fast as you wish!"
 hide marniemaledompostslow
 show marniemaledompostfast
 call screen marniemaledompostfast01
-screen marniemaledompostfast01:
+screen marniemaledompostfast01():
     modal True
     imagebutton:
         focus_mask True

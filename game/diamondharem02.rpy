@@ -22,7 +22,7 @@ label SukyuBlowSlow:
 hide sukyublowfast
 show sukyublowslow
 call screen sukyublowhugeslow01
-screen sukyublowhugeslow01:
+screen sukyublowhugeslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -40,7 +40,7 @@ mc "Your lips are so warm... And that finger in my ass, you're a real PRO, OOOH!
 hide sukyublowslow
 show sukyublowfast
 call screen sukyublowhugefast01
-screen sukyublowhugefast01:
+screen sukyublowhugefast01():
     modal True
     imagebutton:
         focus_mask True
@@ -88,7 +88,7 @@ label SukStandSlow:
 hide sukstandfast
 show sukstandslow
 call screen sukstandhugeslow01
-screen sukstandhugeslow01:
+screen sukstandhugeslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -106,7 +106,7 @@ sy "Pound me HARDER and FASTER, I know you can do it, just pound the shit out of
 hide sukstandslow
 show sukstandfast
 call screen sukstandhugefast01
-screen sukstandhugefast01:
+screen sukstandhugefast01():
     modal True
     imagebutton:
         focus_mask True
@@ -173,7 +173,7 @@ label SukyuDPSlow:
 hide sukyudpfast
 show sukyudpslow
 call screen sukyudphugeslow01
-screen sukyudphugeslow01:
+screen sukyudphugeslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -191,7 +191,7 @@ mc "Let's kick it up a notch, shall we?"
 hide sukyudpslow
 show sukyudpfast
 call screen sukyudphugefast01
-screen sukyudphugefast01:
+screen sukyudphugefast01():
     modal True
     imagebutton:
         focus_mask True
@@ -270,7 +270,7 @@ label HeatherBlowSlow:
 hide heatherblowfast
 show heatherblowslow
 call screen heatherblowhugeslow01
-screen heatherblowhugeslow01:
+screen heatherblowhugeslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -288,7 +288,7 @@ mc "Your lips are so warm... And that finger in my ass, you're a real PRO, OOOH!
 hide heatherblowslow
 show heatherblowfast
 call screen heatherblowhugefast01
-screen heatherblowhugefast01:
+screen heatherblowhugefast01():
     modal True
     imagebutton:
         focus_mask True
@@ -336,7 +336,7 @@ label HeatherStandSlow:
 hide heatherstandfast
 show heatherstandslow
 call screen heatherstandhugeslow01
-screen heatherstandhugeslow01:
+screen heatherstandhugeslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -354,7 +354,7 @@ he "Pound me HARDER and FASTER, I know you can do it, just pound the shit out of
 hide heatherstandslow
 show heatherstandfast
 call screen heatherstandhugefast01
-screen heatherstandhugefast01:
+screen heatherstandhugefast01():
     modal True
     imagebutton:
         focus_mask True
@@ -422,7 +422,7 @@ label HeatherDPSlow:
 hide heatherdpfast
 show heatherdpslow
 call screen heatherdphugeslow01
-screen heatherdphugeslow01:
+screen heatherdphugeslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -440,7 +440,7 @@ mc "Let's kick it up a notch, shall we?"
 hide heatherdpslow
 show heatherdpfast
 call screen heatherdphugefast01
-screen heatherdphugefast01:
+screen heatherdphugefast01():
     modal True
     imagebutton:
         focus_mask True

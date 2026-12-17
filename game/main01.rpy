@@ -475,7 +475,7 @@ if period == 5:
 
 if period == 2 and explored == False and (not (day == 6 or day == 7)):
     call screen mustexplore
-    screen mustexplore:
+    screen mustexplore():
         modal True
         imagebutton:
             focus_mask True
@@ -487,7 +487,7 @@ if period == 1 and day == 4 and weekschool == 0:
     mc "Oh, oh, looks like I've been skipping school this week, I need to go there pronto..."
     $ schoolmust = True
     call screen mustclassa
-    screen mustclassa:
+    screen mustclassa():
         modal True
         imagebutton:
             focus_mask True
@@ -498,7 +498,7 @@ if period == 1 and day == 5 and weekschool <= 1:
     mc "Oh, oh, looks like I've been skipping school this week, I need to go there pronto..."
     $ schoolmust = True
     call screen mustclassb
-    screen mustclassb:
+    screen mustclassb():
         modal True
         imagebutton:
             focus_mask True
@@ -514,7 +514,7 @@ if period == 3 and (michikodateon or michikodateontomorrow):
     jump MichikoDate
 
 call screen mainchoice
-screen mainchoice:
+screen mainchoice():
     modal True    
     if period <= 3:
         imagebutton:
@@ -1807,7 +1807,7 @@ jump CindyInventory02
 label CindyInventory02:
 show inventoryinterface at left
 call screen cindyinventory02
-screen cindyinventory02:
+screen cindyinventory02():
     modal True
     imagebutton:
         focus_mask True
@@ -1977,7 +1977,7 @@ jump JoeInventory02
 label JoeInventory02:
 show inventoryinterface at left
 call screen joeinventory02
-screen joeinventory02:
+screen joeinventory02():
     modal True
     imagebutton:
         focus_mask True

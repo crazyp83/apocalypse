@@ -18,7 +18,7 @@ mc "This place is pretty bustling. With random blacked female Genesis 8 figures.
 label DesertTown02:
 scene townentrance
 call screen town01
-screen town01:
+screen town01():
     modal True
     imagebutton:
         focus_mask True
@@ -53,7 +53,7 @@ jump BackHex25
 label GoLeft:
 scene desertstreetleft
 call screen townleft
-screen townleft:
+screen townleft():
     modal True
     imagebutton:
         focus_mask True
@@ -76,7 +76,7 @@ label GoRight:
 stop music
 scene desertstreetright
 call screen townright
-screen townright:
+screen townright():
     modal True
     imagebutton:
         focus_mask True
@@ -329,7 +329,7 @@ play music "Sounds/wank.mp3"
 hide hammamhandjobfast
 show hammamhandjobslow
 call screen hammamhandjobslow
-screen hammamhandjobslow:
+screen hammamhandjobslow():
     modal True
     imagebutton:
         focus_mask True
@@ -347,7 +347,7 @@ hide hammamhandjobslow
 show hammamhandjobfast
 mc "Yes, faster! AAAHH!"
 call screen hammamhandjobfast
-screen hammamhandjobfast:
+screen hammamhandjobfast():
     modal True
     imagebutton:
         focus_mask True
@@ -474,7 +474,7 @@ play music "Sounds/fucksound.mp3"
 hide hammamfuckfast
 show hammamfuckslow
 call screen hammamfuckslow
-screen hammamfuckslow:
+screen hammamfuckslow():
     modal True
     imagebutton:
         focus_mask True
@@ -491,7 +491,7 @@ label HammamFuckFast:
 hide hammamfuckslow
 show hammamfuckfast
 call screen hammamfuckfast
-screen hammamfuckfast:
+screen hammamfuckfast():
     modal True
     imagebutton:
         focus_mask True
@@ -631,7 +631,7 @@ label TattooHandJobSlow:
 hide tattoohandjobfast
 show tattoohandjobslow
 call screen tattoohandjobslow
-screen tattoohandjobslow:
+screen tattoohandjobslow():
     modal True
     imagebutton:
         focus_mask True
@@ -648,7 +648,7 @@ label TattooHandJobFast:
 hide tattoohandjobslow
 show tattoohandjobfast
 call screen tattoohandjobfast
-screen tattoohandjobfast:
+screen tattoohandjobfast():
     modal True
     imagebutton:
         focus_mask True
@@ -767,7 +767,7 @@ if stonepiece08 and missionge and boughtmom:
     show cageempty
     
 call screen market01a
-screen market01a:
+screen market01a():
     modal True
     if boughtmom == False:
         imagebutton:
@@ -1322,7 +1322,7 @@ menu:
         scene stripclubentrance02
         show zaradance01
         call screen zaradancebouncer
-        screen zaradancebouncer:
+        screen zaradancebouncer():
             modal True
             imagebutton:
                 focus_mask True
@@ -1432,7 +1432,7 @@ label StripClub01b:
 hide screen mcstats
 hide screen calendar
 call screen stripclub
-screen stripclub:
+screen stripclub():
     if (choseheather == False and heatherquestdone == False) or d2stripperchoice == 1:
         add "deserttown/stripclub01.jpg"
     if choseheather or d2stripperchoice == 2:
@@ -1548,7 +1548,7 @@ $ d3rollsball=renpy.random.randint(1,3)
 if d3rollsball == 1:
     play sound "Sounds/plop.mp3"
     call screen strippercatch01
-    screen strippercatch01:
+    screen strippercatch01():
         modal True
         default time_left = 0.6
 
@@ -1583,7 +1583,7 @@ if d3rollsball == 1:
 if d3rollsball == 2:
     play sound "Sounds/plop.mp3"
     call screen strippercatch02
-    screen strippercatch02:
+    screen strippercatch02():
         modal True
         default time_left = 0.6
         
@@ -1618,7 +1618,7 @@ if d3rollsball == 2:
 if d3rollsball == 3:
     play sound "Sounds/plop.mp3"
     call screen strippercatch03
-    screen strippercatch03:
+    screen strippercatch03():
         modal True
         default time_left = 0.6
 
@@ -1723,7 +1723,7 @@ label StripperFuckSlow:
 hide stripperfuckfast
 show stripperfuckslow
 call screen stripperfuckslow01
-screen stripperfuckslow01:
+screen stripperfuckslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -1743,7 +1743,7 @@ if warriornickname:
 hide stripperfuckslow
 show stripperfuckfast
 call screen stripperfuckfast01
-screen stripperfuckfast01:
+screen stripperfuckfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -1948,7 +1948,7 @@ label LeatherFuckSlow:
 hide leatherfuckfast
 show leatherfuckslow
 call screen leatherfuckslow01
-screen leatherfuckslow01:
+screen leatherfuckslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -1968,7 +1968,7 @@ he "Ooh, yeah, it's so good DEEP in my pussy like that. Fuck me FASTER, show the
 hide leatherfuckslow
 show leatherfuckfast
 call screen leatherfuckfast01
-screen leatherfuckfast01:
+screen leatherfuckfast01():
     modal True
     imagebutton:
         focus_mask True

@@ -4,7 +4,7 @@ show screen mcstats
 show screen calendar
 $ loc = "command"
 call screen command
-screen command:
+screen command():
     add "Command/command01.jpg"
     modal True    
     imagebutton:
@@ -659,7 +659,7 @@ if prisonerescaped == False:
 stop music
 play music "Sounds/waterdrip.mp3"
 call screen steam01
-screen steam01:
+screen steam01():
     modal True
     if prisonerescaped == False:
         imagebutton:
@@ -839,7 +839,7 @@ label Prison01Slower:
 play music "Sounds/barbarasex.mp3"
 show prisonfuckmovie01slow
 call screen prison01slow
-screen prison01slow:
+screen prison01slow():
     modal True
     imagebutton:
         focus_mask True
@@ -856,7 +856,7 @@ label Prison01Faster:
 hide prisonfuckmovie01slow
 show prisonfuckmovie01fast
 call screen prison01fast
-screen prison01fast:
+screen prison01fast():
     modal True
     imagebutton:
         focus_mask True
@@ -960,7 +960,7 @@ play music "Sounds/womansex01.mp3"
 hide prisonanalfast
 show prisonanalslow
 call screen prisonanal01slow
-screen prisonanal01slow:
+screen prisonanal01slow():
     modal True
     imagebutton:
         focus_mask True
@@ -977,7 +977,7 @@ label PrisonAnal01Faster:
 hide prisonanalslow
 show prisonanalfast
 call screen prisonanal01fast
-screen prisonanal01fast:
+screen prisonanal01fast():
     modal True
     imagebutton:
         focus_mask True
@@ -1040,7 +1040,7 @@ play music "Sounds/womansex01.mp3"
 hide prisonfuckmovie01fast
 show prisonfuckmovie01slow
 call screen prison02slow
-screen prison02slow:
+screen prison02slow():
     modal True
     imagebutton:
         focus_mask True
@@ -1057,7 +1057,7 @@ label Prison02Faster:
 hide prisonfuckmovie01slow
 show prisonfuckmovie01fast
 call screen prison02fast
-screen prison02fast:
+screen prison02fast():
     modal True
     imagebutton:
         focus_mask True
@@ -1158,7 +1158,7 @@ play music "Sounds/womansex01.mp3"
 hide prisonanalfast
 show prisonanalslow
 call screen prisonanal02slow
-screen prisonanal02slow:
+screen prisonanal02slow():
     modal True
     imagebutton:
         focus_mask True
@@ -1176,7 +1176,7 @@ hide prisonanalslow
 show prisonanalfast
 pr "No, it's too fast, I... I'm gonna faint..."
 call screen prisonanal02fast
-screen prisonanal02fast:
+screen prisonanal02fast():
     modal True
     imagebutton:
         focus_mask True
@@ -1260,7 +1260,7 @@ hide prisonerfuck02
 hide prisonfuckmovie01slow
 show prisonfuckmovie01fast
 call screen prison03fast
-screen prison03fast:
+screen prison03fast():
     modal True
     imagebutton:
         focus_mask True
@@ -1339,7 +1339,7 @@ play music "Sounds/womansex01.mp3"
 hide prisonanalfast
 show prisonanalslow
 call screen prisonanal03slow
-screen prisonanal03slow:
+screen prisonanal03slow():
     modal True
     imagebutton:
         focus_mask True
@@ -1357,7 +1357,7 @@ hide prisonanalslow
 show prisonanalfast
 pr "Too much, too much, I can't take it any more, I GIVE UP! Please STOP!"
 call screen prisonanal03fast
-screen prisonanal03fast:
+screen prisonanal03fast():
     modal True
     imagebutton:
         focus_mask True
@@ -1599,7 +1599,7 @@ label Prison05Slower:
 hide prisonfuckmovie01fast
 show prisonfuckmovie01slow
 call screen prison05slow
-screen prison05slow:
+screen prison05slow():
     modal True
     imagebutton:
         focus_mask True
@@ -1616,7 +1616,7 @@ label Prison05Faster:
 hide prisonfuckmovie01slow
 show prisonfuckmovie01fast
 call screen prison05fast
-screen prison05fast:
+screen prison05fast():
     modal True
     imagebutton:
         focus_mask True
@@ -1677,7 +1677,7 @@ label PrisonAnal05Slower:
 hide prisonanalfast
 show prisonanalslow
 call screen prisonanal05slow
-screen prisonanal05slow:
+screen prisonanal05slow():
     modal True
     imagebutton:
         focus_mask True
@@ -1695,7 +1695,7 @@ hide prisonanalslow
 show prisonanalfast
 pr "Too much, too much, I can't take it any more! Please STOP!"
 call screen prisonanal05fast
-screen prisonanal05fast:
+screen prisonanal05fast():
     modal True
     imagebutton:
         focus_mask True

@@ -1,6 +1,6 @@
 label KimberlyGallery:
 call screen gallerykimberly
-screen gallerykimberly:
+screen gallerykimberly():
     add "Gallery/kimberlygallery.jpg"
     imagebutton:
         focus_mask True
@@ -228,7 +228,7 @@ hide kimfbi08
 show kimfbianim
 with fastdissolve
 call screen kimfbianim03xx
-screen kimfbianim03xx:
+screen kimfbianim03xx():
     modal True
     imagebutton:
         focus_mask True
@@ -245,7 +245,7 @@ scene fbibackground02 blurred
 show kimfbianim
 with dissolve
 call screen kimfbianim04xx
-screen kimfbianim04xx:
+screen kimfbianim04xx():
     modal True
     imagebutton:
         focus_mask True
@@ -333,7 +333,7 @@ play channel2 "Sounds/boymoan.mp3"
 scene whitehouseentrance blurred
 show kimwankslow
 call screen kimhandjobslowxb
-screen kimhandjobslowxb:
+screen kimhandjobslowxb():
     modal True
     imagebutton:
         focus_mask True
@@ -348,7 +348,7 @@ kg "DO NOT MOCK OUR BELOVED CULT LEADER!"
 hide kimwankslow
 show kimwankfast
 call screen kimhandjobfastxb
-screen kimhandjobfastxb:
+screen kimhandjobfastxb():
     modal True
     imagebutton:
         focus_mask True
@@ -414,7 +414,7 @@ scene whitehouseentrance blurred
 label KimFuckSlowxb:
 show kimfuckslow
 call screen kimfuckslowxb
-screen kimfuckslowxb:
+screen kimfuckslowxb():
     modal True
     imagebutton:
         focus_mask True
@@ -429,7 +429,7 @@ kg "WE'LL SEE ABOUT THAT!"
 hide kimfuckslow
 show kimfuckfast
 call screen kimfuckfastxb
-screen kimfuckfastxb:
+screen kimfuckfastxb():
     modal True
     imagebutton:
         focus_mask True

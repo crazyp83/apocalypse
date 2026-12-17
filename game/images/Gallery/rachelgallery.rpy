@@ -1,6 +1,6 @@
 label RachelGallery:
 call screen galleryrachel
-screen galleryrachel:
+screen galleryrachel():
     add "Gallery/rachelgallery.jpg"
     imagebutton:
         focus_mask True
@@ -144,7 +144,7 @@ ra "Ooh, it hurts but I deserve it, I've been so naughty doctor Tara!"
 hide tarapanties03c
 show nextidle
 call screen rachelslapx
-screen rachelslapx:
+screen rachelslapx():
     add rachelslap at center
     modal True
     button:
@@ -199,7 +199,7 @@ scene medbay07 blurred
 show rachelblow
 with dissolve
 call screen rachelblow01x
-screen rachelblow01x:
+screen rachelblow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -271,7 +271,7 @@ show rachelbutt
 with dissolve
 play sound "Sounds/fucksound.mp3"
 call screen rachelbutt01x
-screen rachelbutt01x:
+screen rachelbutt01x():
     modal True
     imagebutton:
         focus_mask True
@@ -335,7 +335,7 @@ hide rachelwank00
 play sound "Sounds/wank.mp3"
 show rachelwank
 call screen rachelwank01x
-screen rachelwank01x:
+screen rachelwank01x():
     modal True
     imagebutton:
         focus_mask True
@@ -422,7 +422,7 @@ hide racheltits00
 show racheltits
 play music "Sounds/wank.mp3"
 call screen racheltit01x
-screen racheltit01x:
+screen racheltit01x():
     modal True
     imagebutton:
         focus_mask True

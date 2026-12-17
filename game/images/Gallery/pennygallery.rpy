@@ -1,6 +1,6 @@
 label PennyGallery:
 call screen gallerypenny
-screen gallerypenny:
+screen gallerypenny():
     add "Gallery/pennygallery.jpg"
     imagebutton:
         focus_mask True
@@ -145,7 +145,7 @@ screen gallerypenny:
 
 label PennyGalleryb:
 call screen gallerypennyb
-screen gallerypennyb:
+screen gallerypennyb():
     add "Gallery/pennygallery.jpg"
     imagebutton:
         focus_mask True
@@ -353,7 +353,7 @@ label PennyTitjobSlowx:
 show pennytitjobslow
 hide pennytitjobfast
 call screen pennytitjobslow01x
-screen pennytitjobslow01x:
+screen pennytitjobslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -372,7 +372,7 @@ window hide
 hide pennytitjobslow
 show pennytitjobfast
 call screen pennytitjobfast01x
-screen pennytitjobfast01x:
+screen pennytitjobfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -476,7 +476,7 @@ label PennyBedroomSlowx:
 hide pennybedroomfast
 show pennybedroomslow
 call screen pennybedroomfuckslow01x
-screen pennybedroomfuckslow01x:
+screen pennybedroomfuckslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -494,7 +494,7 @@ mc "I'm just so horny, I'm gonna need to fuck you faster!"
 hide pennybedroomslow
 show pennybedroomfast
 call screen pennybedroomfuckfast01x
-screen pennybedroomfuckfast01x:
+screen pennybedroomfuckfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -545,7 +545,7 @@ play music "Sounds/stripmusic.mp3"
 scene bedroom03 blurred
 show pennywiggle
 call screen pennywigglex
-screen pennywigglex:
+screen pennywigglex():
     modal True
     imagebutton:
         focus_mask True
@@ -646,7 +646,7 @@ hide pennydoggyfast
 scene bedroom30
 show pennydoggyslow
 call screen pennydoggyslow01x
-screen pennydoggyslow01x:
+screen pennydoggyslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -672,7 +672,7 @@ hide pennydoggyslow
 scene bedroom30
 show pennydoggyfast
 call screen pennydoggyfast01x
-screen pennydoggyfast01x:
+screen pennydoggyfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -697,7 +697,7 @@ hide pennydoggyfast
 scene bedroom14
 show pennydoggypovslow
 call screen pennydoggypovslow01x
-screen pennydoggypovslow01x:
+screen pennydoggypovslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -723,7 +723,7 @@ hide pennydoggyfast
 scene bedroom14
 show pennydoggypovfast
 call screen pennydoggypovfast01x
-screen pennydoggypovfast01x:
+screen pennydoggypovfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -790,7 +790,7 @@ label PennyLiftSlowx:
 hide pennystandfast
 show pennystandslow
 call screen pennystandslow01x
-screen pennystandslow01x:
+screen pennystandslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -808,7 +808,7 @@ mc "Prepare to have my fat cock shoved up your quivering pussy even FASTER!"
 hide pennystandslow
 show pennystandfast
 call screen pennystandfast01x
-screen pennystandfast01x:
+screen pennystandfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -863,7 +863,7 @@ label PennyStandSlowx:
 hide pennystandbfast
 show pennystandbslow
 call screen pennystandbslow01x
-screen pennystandbslow01x:
+screen pennystandbslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -881,7 +881,7 @@ pe "Fuck me even faster with your cum-covered DONKEY-DICK, please!"
 hide pennystandbslow
 show pennystandbfast
 call screen pennystandbfast01x
-screen pennystandbfast01x:
+screen pennystandbfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -956,7 +956,7 @@ hide pennyanalpovslow
 scene bedroom18
 show pennyanalslow
 call screen pennyanalslow01x
-screen pennyanalslow01x:
+screen pennyanalslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -981,7 +981,7 @@ hide pennyanalpovslow
 scene bedroom18
 show pennyanalfast
 call screen pennyanalfast01x
-screen pennyanalfast01x:
+screen pennyanalfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1006,7 +1006,7 @@ hide pennyanalpovfast
 scene bedroom14 blurred
 show pennyanalpovslow
 call screen pennyanalpovslow01x
-screen pennyanalpovslow01x:
+screen pennyanalpovslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1031,7 +1031,7 @@ hide pennyanalpovslow
 scene bedroom14 blurred
 show pennyanalpovfast
 call screen pennyanalpovfast01x
-screen pennyanalpovfast01x:
+screen pennyanalpovfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1102,7 +1102,7 @@ hide pennyacrobaticpovfast
 scene bedroom18 blurred
 show pennyacrobaticslow
 call screen pennyacrobaticslow01x
-screen pennyacrobaticslow01x:
+screen pennyacrobaticslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1127,7 +1127,7 @@ hide pennyacrobaticpovfast
 scene bedroom08 blurred
 show pennyacrobaticpovslow
 call screen pennyacrobaticpovslow01x
-screen pennyacrobaticpovslow01x:
+screen pennyacrobaticpovslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1152,7 +1152,7 @@ hide pennyacrobaticpovfast
 scene bedroom18 blurred
 show pennyacrobaticfast
 call screen pennyacrobaticfast01x
-screen pennyacrobaticfast01x:
+screen pennyacrobaticfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1177,7 +1177,7 @@ hide pennyacrobaticpovslow
 scene bedroom08 blurred
 show pennyacrobaticpovfast
 call screen pennyacrobaticpovfast01x
-screen pennyacrobaticpovfast01x:
+screen pennyacrobaticpovfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1364,7 +1364,7 @@ hide jennapovslow
 hide jennapovfast
 show jennaslow
 call screen jennaslow01x
-screen jennaslow01x:
+screen jennaslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1388,7 +1388,7 @@ hide jennafast
 hide jennapovfast
 show jennapovslow
 call screen jennapovslow01x
-screen jennapovslow01x:
+screen jennapovslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1415,7 +1415,7 @@ hide jennapovslow
 hide jennapovfast
 show jennafast
 call screen jennafast01x
-screen jennafast01x:
+screen jennafast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1439,7 +1439,7 @@ hide jennafast
 hide jennapovslow
 show jennapovfast
 call screen jennapovfast01x
-screen jennapovfast01x:
+screen jennapovfast01x():
     modal True
     imagebutton:
         focus_mask True

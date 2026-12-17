@@ -287,7 +287,7 @@ hide jennapovslow
 hide jennapovfast
 show jennaslow
 call screen jennaslow01
-screen jennaslow01:
+screen jennaslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -311,7 +311,7 @@ hide jennafast
 hide jennapovfast
 show jennapovslow
 call screen jennapovslow01
-screen jennapovslow01:
+screen jennapovslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -338,7 +338,7 @@ hide jennapovslow
 hide jennapovfast
 show jennafast
 call screen jennafast01
-screen jennafast01:
+screen jennafast01():
     modal True
     imagebutton:
         focus_mask True
@@ -362,7 +362,7 @@ hide jennafast
 hide jennapovslow
 show jennapovfast
 call screen jennapovfast01
-screen jennapovfast01:
+screen jennapovfast01():
     modal True
     imagebutton:
         focus_mask True

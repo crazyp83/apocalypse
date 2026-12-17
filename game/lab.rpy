@@ -9,7 +9,7 @@ scene lab01 with dissolve
 label Lab01b:
 scene lab01
 call screen lab01
-screen lab01:
+screen lab01():
     modal True
     imagebutton:
         focus_mask True
@@ -641,7 +641,7 @@ pause
 $ d3rollsperm=renpy.random.randint(1,3)
 if d3rollsperm == 1:
     call screen debracatch01
-    screen debracatch01:
+    screen debracatch01():
         modal True
         default time_left = 0.6
 
@@ -672,7 +672,7 @@ if d3rollsperm == 1:
 
 if d3rollsperm == 2:
     call screen debracatch02
-    screen debracatch02:
+    screen debracatch02():
         modal True
         default time_left = 0.6
         
@@ -703,7 +703,7 @@ if d3rollsperm == 2:
 
 if d3rollsperm == 3:
     call screen debracatch03
-    screen debracatch03:
+    screen debracatch03():
         modal True
         default time_left = 0.6
 
@@ -844,7 +844,7 @@ pause
 $ d3rollspermb=renpy.random.randint(1,3)
 if d3rollspermb == 1:
     call screen debracatch01b
-    screen debracatch01b:
+    screen debracatch01b():
         modal True
         default time_left = 0.6
 
@@ -875,7 +875,7 @@ if d3rollspermb == 1:
 
 if d3rollspermb == 2:
     call screen debracatch02b
-    screen debracatch02b:
+    screen debracatch02b():
         modal True
         default time_left = 0.6
         
@@ -906,7 +906,7 @@ if d3rollspermb == 2:
 
 if d3rollspermb == 3:
     call screen debracatch03b
-    screen debracatch03b:
+    screen debracatch03b():
         modal True
         default time_left = 0.6
 
@@ -1081,7 +1081,7 @@ mc "FUCK... PUSSY..."
 label Science01b:
 scene science10 with dissolve
 call screen sciencefuck01
-screen sciencefuck01:
+screen sciencefuck01():
     add sciencefuck01
     modal True
     button:
@@ -1316,7 +1316,7 @@ play music "Sounds/debrasex.mp3"
 scene gwendebrabackground blurred
 show gwendebrasexslow
 call screen gwendebrasexslow
-screen gwendebrasexslow:
+screen gwendebrasexslow():
     modal True
     imagebutton:
         focus_mask True
@@ -1335,7 +1335,7 @@ show gwendebrasexfast
 de "Get the fucking antidote [name], I can't take much more of that pounding!"
 mc "I'm looking for it Professor..."
 call screen gwendebrasexfast
-screen gwendebrasexfast:
+screen gwendebrasexfast():
     modal True
     imagebutton:
         focus_mask True

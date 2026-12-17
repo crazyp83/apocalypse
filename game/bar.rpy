@@ -11,7 +11,7 @@ play music "Sounds/barmusic.mp3"
 show screen calendar
 show screen mcstats
 call screen barevening
-screen barevening:
+screen barevening():
     modal True    
     if period == 1 or period == 2 or (period == 3 and pregbastart >= 4):
         imagebutton:
@@ -231,7 +231,7 @@ jump Bedroom
 label BarEvening02:
 scene bar03 with dissolve
 call screen barevening02
-screen barevening02:
+screen barevening02():
     modal True    
     imagebutton:
         focus_mask True
@@ -1152,7 +1152,7 @@ label MCKinkySlow:
 hide mckinky01fast
 show mckinky01slow
 call screen mckinkyslow
-screen mckinkyslow:
+screen mckinkyslow():
     modal True
     imagebutton:
         focus_mask True
@@ -1170,7 +1170,7 @@ jo "Go on, jerk it faster for me!"
 hide mckinky01slow
 show mckinky01fast
 call screen mckinkyfast
-screen mckinkyfast:
+screen mckinkyfast():
     modal True
     imagebutton:
         focus_mask True
@@ -1382,7 +1382,7 @@ label MCWankSlow:
 hide mcwank01fast
 show mcwank01slow
 call screen mcwank01slow
-screen mcwank01slow:
+screen mcwank01slow():
     modal True
     imagebutton:
         focus_mask True
@@ -1399,7 +1399,7 @@ label MCWankFast:
 hide mcwank01slow
 show mcwank01fast
 call screen mcwank01fast
-screen mcwank01fast:
+screen mcwank01fast():
     modal True
     imagebutton:
         focus_mask True
@@ -1594,7 +1594,7 @@ label MCBarbaraWankSlow:
 hide mcbarbarawank01fast
 show mcbarbarawank01slow
 call screen mcbarbarawankslow
-screen mcbarbarawankslow:
+screen mcbarbarawankslow():
     modal True
     imagebutton:
         focus_mask True
@@ -1612,7 +1612,7 @@ jo "Jerk it faster Barbara, I think it's on the verge of EXPLODING!"
 hide mcbarbarawank01slow
 show mcbarbarawank01fast
 call screen mcbarbarawankfast
-screen mcbarbarawankfast:
+screen mcbarbarawankfast():
     modal True
     imagebutton:
         focus_mask True
@@ -1949,7 +1949,7 @@ label ClaraHandjobSlow:
 show clarahandjobslow
 hide clarahandjobfast
 call screen clarahandjobslow
-screen clarahandjobslow:
+screen clarahandjobslow():
     modal True
     imagebutton:
         focus_mask True
@@ -1968,7 +1968,7 @@ window hide
 hide clarahandjobslow
 show clarahandjobfast
 call screen clarahandjobfast
-screen clarahandjobfast:
+screen clarahandjobfast():
     modal True
     imagebutton:
         focus_mask True
@@ -2158,7 +2158,7 @@ label GwenHandjobSlow:
 show stripgwenhandjobslow
 hide stripgwenhandjobfast
 call screen gwenhandjobslow
-screen gwenhandjobslow:
+screen gwenhandjobslow():
     modal True
     imagebutton:
         focus_mask True
@@ -2178,7 +2178,7 @@ window hide
 hide stripgwenhandjobslow
 show stripgwenhandjobfast
 call screen gwenhandjobfast
-screen gwenhandjobfast:
+screen gwenhandjobfast():
     modal True
     imagebutton:
         focus_mask True
@@ -2353,7 +2353,7 @@ label MichikoFootjobSlow:
 show michikofootjobslow
 hide michikofootjobfast
 call screen michikofootjobslow01
-screen michikofootjobslow01:
+screen michikofootjobslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -2372,7 +2372,7 @@ window hide
 hide michikofootjobslow
 show michikofootjobfast
 call screen michikofootjobfast01
-screen michikofootjobfast01:
+screen michikofootjobfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -2541,7 +2541,7 @@ label PennyTitjobSlow:
 show pennytitjobslow
 hide pennytitjobfast
 call screen pennytitjobslow01
-screen pennytitjobslow01:
+screen pennytitjobslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -2560,7 +2560,7 @@ window hide
 hide pennytitjobslow
 show pennytitjobfast
 call screen pennytitjobfast01
-screen pennytitjobfast01:
+screen pennytitjobfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -3792,7 +3792,7 @@ hide marnie01 with dissolve
 label DanceChoice:
 scene bar01
 call screen dancechoice01
-screen dancechoice01:
+screen dancechoice01():
     modal True    
     imagebutton:
         focus_mask True
@@ -4306,7 +4306,7 @@ show bardancejakeidle
 with dissolve
 play music "Sounds/barmusic.mp3"
 call screen dancebar01
-screen dancebar01:
+screen dancebar01():
     modal True    
     imagebutton:
         focus_mask True
@@ -4485,7 +4485,7 @@ menu:
         hide mcwank01fast
         show mcwank01slow
         call screen mcwank01slowb
-        screen mcwank01slowb:
+        screen mcwank01slowb():
             modal True
             imagebutton:
                 focus_mask True
@@ -4501,7 +4501,7 @@ menu:
         hide mcwank01slow
         show mcwank01fast
         call screen mcwank01fastb
-        screen mcwank01fastb:
+        screen mcwank01fastb():
             modal True
             imagebutton:
                 focus_mask True
@@ -4646,7 +4646,7 @@ mc "Alright, just watch this..."
 play music "Sounds/mcworkout.mp3"
 show mcgym01b
 call screen mcgymlenasexy
-screen mcgymlenasexy:
+screen mcgymlenasexy():
     modal True
     button:
         imagebutton:

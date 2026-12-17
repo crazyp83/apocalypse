@@ -770,7 +770,7 @@ mc "Err. Okay. Chief."
 play channel2 "Sounds/wank.mp3"
 show lenadateslow
 call screen lenadatewankslow
-screen lenadatewankslow:
+screen lenadatewankslow():
     modal True
     imagebutton:
         focus_mask True
@@ -783,7 +783,7 @@ le "Do it faster now, stroke that monsterdick for your chief!"
 hide lenadateslow
 show lenadatefast
 call screen lenadatewankfast
-screen lenadatewankfast:
+screen lenadatewankfast():
     modal True
     imagebutton:
         focus_mask True
@@ -800,7 +800,7 @@ hide lenadateslow
 hide lenadatefast
 show lenadatebothslow
 call screen lenadatewankbothslow
-screen lenadatewankbothslow:
+screen lenadatewankbothslow():
     modal True
     imagebutton:
         focus_mask True
@@ -813,7 +813,7 @@ le "Keep going [name], but FASTER now! I LOVE watching you pleasure your YOUNG G
 hide lenadatebothslow
 show lenadatebothfast
 call screen lenadatewankbothfast
-screen lenadatewankbothfast:
+screen lenadatewankbothfast():
     modal True
     imagebutton:
         focus_mask True

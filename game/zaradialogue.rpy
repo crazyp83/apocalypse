@@ -1,3 +1,18 @@
+image zarahandjob:
+    "Zara/zarahandjob01.png"
+    pause 0.05
+    "Zara/zarahandjob02.png"
+    pause 0.05
+    "Zara/zarahandjob03.png"
+    pause 0.05
+    "Zara/zarahandjob04.png"
+    pause 0.05
+    "Zara/zarahandjob05.png"
+    pause 0.05
+    "Zara/zarahandjob06.png"
+    pause 0.05
+    repeat
+
 label ZaraBedroom:
 hide screen calendar
 hide screen mcstats
@@ -71,7 +86,7 @@ play music "Sounds/bellydance.mp3"
 scene bedroom02 blurred
 show zaradance01
 call screen zaradance01
-screen zaradance01:
+screen zaradance01():
     modal True
     imagebutton:
         focus_mask True
@@ -89,7 +104,7 @@ if zaradancedone == False:
 hide zaradance01
 show zaradance02
 call screen zaradance02
-screen zaradance02:
+screen zaradance02():
     modal True
     imagebutton:
         focus_mask True
@@ -105,7 +120,7 @@ mc "Oh YEAH!"
 hide zaradance02
 show zarabutt
 call screen zarabutt01
-screen zarabutt01:
+screen zarabutt01():
     modal True
     imagebutton:
         focus_mask True
@@ -170,7 +185,7 @@ label ZaraFistingSlow:
 hide zarafistfast
 show zarafistslow
 call screen zarafistingslow
-screen zarafistingslow:
+screen zarafistingslow():
     modal True
     imagebutton:
         focus_mask True
@@ -188,7 +203,7 @@ hide zarafistslow
 show zarafistfast
 za "Yes, you're stretching me so wide with your fist!"
 call screen zarafistingfast
-screen zarafistingfast:
+screen zarafistingfast():
     modal True
     imagebutton:
         focus_mask True
@@ -237,7 +252,7 @@ za "Of course Mast... I mean [name]."
 scene bedroom06 blurred with dissolve
 play music "Sounds/zarahandjob.mp3"
 call screen zarahandjob01
-screen zarahandjob01:
+screen zarahandjob01():
     modal True
     add zarahandjob
     imagebutton:
@@ -277,7 +292,7 @@ play music "Sounds/zarabounce.mp3"
 hide zarabouncefast
 show zarabounceslow
 call screen zarabounceslow
-screen zarabounceslow:
+screen zarabounceslow():
     modal True
     imagebutton:
         focus_mask True
@@ -295,7 +310,7 @@ hide zarabounceslow
 show zarabouncefast
 za "My tits are bouncing all over the place, this is sssooo good!"
 call screen zarabouncefast
-screen zarabouncefast:
+screen zarabouncefast():
     modal True
     imagebutton:
         focus_mask True
@@ -348,7 +363,7 @@ scene bedroom03 blurred
 play music "Sounds/fucksound.mp3"
 show zararideslow
 call screen zaratopslow
-screen zaratopslow:
+screen zaratopslow():
     modal True
     imagebutton:
         focus_mask True
@@ -366,7 +381,7 @@ scene bedroom03 blurred
 show zararidefast
 za "Oh God, you're pounding me so HARD [name]!"
 call screen zaratopfast
-screen zaratopfast:
+screen zaratopfast():
     modal True
     imagebutton:
         focus_mask True
@@ -397,7 +412,7 @@ play music "Sounds/bellydance.mp3"
 scene bedroom02 blurred
 show zaradance01
 call screen zaradance03
-screen zaradance03:
+screen zaradance03():
     modal True
     imagebutton:
         focus_mask True
@@ -411,7 +426,7 @@ za "Of course [name]!"
 hide zaradance01
 show zaradance02
 call screen zaradance04
-screen zaradance04:
+screen zaradance04():
     modal True
     imagebutton:
         focus_mask True
@@ -466,7 +481,7 @@ label ZaraPrePregSlow:
 hide zaratitsfast
 show zaratitsslow
 call screen zaratitsslow01
-screen zaratitsslow01:
+screen zaratitsslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -484,7 +499,7 @@ za "Your cock is REALLY rock-hard! Keep fucking my breasts faster, please [name]
 hide zaratitsslow
 show zaratitsfast
 call screen zaratitsfast01
-screen zaratitsfast01:
+screen zaratitsfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -518,7 +533,7 @@ label ZaraPregSlow:
 hide zarapregfast
 show zarapregslow
 call screen zarapregslow01
-screen zarapregslow01:
+screen zarapregslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -536,7 +551,7 @@ za "That's it, keep going, FASTER MASTER!"
 hide zarapregslow
 show zarapregfast
 call screen zarapregfast01
-screen zarapregfast01:
+screen zarapregfast01():
     modal True
     imagebutton:
         focus_mask True

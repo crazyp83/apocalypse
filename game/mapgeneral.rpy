@@ -3,7 +3,7 @@ hide screen calendar
 hide screen mcstats
 scene mapgeneral
 call screen mapgeneral
-screen mapgeneral:
+screen mapgeneral():
     modal True    
     imagebutton:
         focus_mask True

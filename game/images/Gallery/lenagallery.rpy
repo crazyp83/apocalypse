@@ -1,6 +1,6 @@
 label LenaGallery:
 call screen gallerylena
-screen gallerylena:
+screen gallerylena():
     add "Gallery/lenagallery.jpg"
     imagebutton:
         focus_mask True
@@ -121,7 +121,7 @@ le "Hi [name], I was about to do some pull-ups... Wanna watch?"
 mc "Sure chief..."
 scene gym02
 call screen lenagymx
-screen lenagymx:
+screen lenagymx():
     add "lenagym"
     add "Icons/nextidle.png"
     modal True
@@ -183,7 +183,7 @@ scene lockerlena02a with dissolve
 le "AAAH! Your giant love muscle is pulsating inside me and making me cum like crazy!"
 mc "Take it Chief Lena, take ALL of it! RHHAAA!"
 call screen lenagymdreamx
-screen lenagymdreamx:
+screen lenagymdreamx():
     add dreamlenagym at center
     modal True
     button:
@@ -375,7 +375,7 @@ mc "Alright, just watch this..."
 play music "Sounds/mcworkout.mp3"
 show mcgym01b
 call screen mcgymlenasexyx
-screen mcgymlenasexyx:
+screen mcgymlenasexyx():
     modal True
     button:
         imagebutton:
@@ -582,7 +582,7 @@ mc "Err. Okay. Chief."
 play channel2 "Sounds/wank.mp3"
 show lenadateslow
 call screen lenadatewankslowx
-screen lenadatewankslowx:
+screen lenadatewankslowx():
     modal True
     imagebutton:
         focus_mask True
@@ -595,7 +595,7 @@ le "Do it faster now, stroke that monsterdick for your chief!"
 hide lenadateslow
 show lenadatefast
 call screen lenadatewankfastx
-screen lenadatewankfastx:
+screen lenadatewankfastx():
     modal True
     imagebutton:
         focus_mask True
@@ -612,7 +612,7 @@ hide lenadateslow
 hide lenadatefast
 show lenadatebothslow
 call screen lenadatewankbothslowx
-screen lenadatewankbothslowx:
+screen lenadatewankbothslowx():
     modal True
     imagebutton:
         focus_mask True
@@ -625,7 +625,7 @@ le "Keep going [name], but FASTER now! I LOVE watching you pleasure your YOUNG G
 hide lenadatebothslow
 show lenadatebothfast
 call screen lenadatewankbothfastx
-screen lenadatewankbothfastx:
+screen lenadatewankbothfastx():
     modal True
     imagebutton:
         focus_mask True
@@ -778,7 +778,7 @@ label LenaFondleSlowx:
 hide lenafondlefast
 show lenafondleslow
 call screen lenafondleslow01x
-screen lenafondleslow01x:
+screen lenafondleslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -797,7 +797,7 @@ mc "I always take good care of my girls' most precious assets..."
 hide lenafondleslow
 show lenafondlefast
 call screen lenafondlefast01x
-screen lenafondlefast01x:
+screen lenafondlefast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -826,7 +826,7 @@ hide lenatitscloseslow
 hide lenatitsfast
 show lenatitsslow
 call screen lenatitsslow01x
-screen lenatitsslow01x:
+screen lenatitsslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -849,7 +849,7 @@ hide lenatitsslow
 hide lenatitsclosefast
 show lenatitscloseslow
 call screen lenatitscloseslow01x
-screen lenatitscloseslow01x:
+screen lenatitscloseslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -872,7 +872,7 @@ hide lenatitsslow
 hide lenatitsclosefast
 show lenatitsfast
 call screen lenatitsfast01x
-screen lenatitsfast01x:
+screen lenatitsfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -895,7 +895,7 @@ hide lenatitscloseslow
 hide lenatitsfast
 show lenatitsclosefast
 call screen lenatitsclosefast01x
-screen lenatitsclosefast01x:
+screen lenatitsclosefast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -961,7 +961,7 @@ hide lenasexfast
 hide lenasexpovslow
 show lenasexslow
 call screen lenasexslow01x
-screen lenasexslow01x:
+screen lenasexslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -984,7 +984,7 @@ hide lenasexpovfast
 hide lenasexslow
 show lenasexpovslow
 call screen lenasexcloseslow01x
-screen lenasexcloseslow01x:
+screen lenasexcloseslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1009,7 +1009,7 @@ hide lenasexslow
 hide lenasexpovfast
 show lenasexfast
 call screen lenasexfast01x
-screen lenasexfast01x:
+screen lenasexfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1034,7 +1034,7 @@ hide lenasexfast
 hide lenasexpovslow
 show lenasexpovfast
 call screen lenasexclosefast01x
-screen lenasexclosefast01x:
+screen lenasexclosefast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1134,7 +1134,7 @@ label LenaUpSlowx:
 hide lenaupfast
 show lenaupslow
 call screen lenaupslow01x
-screen lenaupslow01x:
+screen lenaupslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1153,7 +1153,7 @@ mc "I'm going balls deep on each stroke, Lena!"
 hide lenaupslow
 show lenaupfast
 call screen lenaupfast01x
-screen lenaupfast01x:
+screen lenaupfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1268,7 +1268,7 @@ label JakeBlowSlowx:
 hide jakeblowfast
 show jakeblowslow
 call screen jakeblowslow01x
-screen jakeblowslow01x:
+screen jakeblowslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1286,7 +1286,7 @@ mc "Damn that mouth was made to suck huge cocks. Just like in my dreams..."
 hide jakeblowslow
 show jakeblowfast
 call screen jakeblowfast01x
-screen jakeblowfast01x:
+screen jakeblowfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1393,7 +1393,7 @@ hide jakecuckpovslow
 hide jakecuckpovfast
 show jakecuckslow
 call screen jakecuckslow01x
-screen jakecuckslow01x:
+screen jakecuckslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1417,7 +1417,7 @@ hide jakecuckfast
 hide jakecuckpovfast
 show jakecuckpovslow
 call screen jakecuckpovslow01x
-screen jakecuckpovslow01x:
+screen jakecuckpovslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1441,7 +1441,7 @@ hide jakecuckpovslow
 hide jakecuckpovfast
 show jakecuckfast
 call screen jakecuckfast01x
-screen jakecuckfast01x:
+screen jakecuckfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1465,7 +1465,7 @@ hide jakecuckfast
 hide jakecuckpovslow
 show jakecuckpovfast
 call screen jakecuckpovfast01x
-screen jakecuckpovfast01x:
+screen jakecuckpovfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1551,7 +1551,7 @@ label LenaAssSlowx:
 hide lenaassfast
 show lenaassslow
 call screen lenaassslow01x
-screen lenaassslow01x:
+screen lenaassslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1570,7 +1570,7 @@ le "Oh God, you are, YOU ARE! Fuck me FASTER!"
 hide lenaassslow
 show lenaassfast
 call screen lenaassfast01x
-screen lenaassfast01x:
+screen lenaassfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1625,7 +1625,7 @@ play music "Sounds/womansex01.mp3"
 label LenaAssAgainSlowx:
 show lenaassagainslow
 call screen lenaassagainslow01x
-screen lenaassagainslow01x:
+screen lenaassagainslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1649,7 +1649,7 @@ if lenaasssaidx == False:
     $ lenaasssaidx = True
 show lenaassagainfast
 call screen lenaassagainfast01x
-screen lenaassagainfast01x:
+screen lenaassagainfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1671,7 +1671,7 @@ label LenaAssBottomSlowx:
 scene bedroom49 blurred
 show lenaassbottomslow
 call screen lenaassassslow01x
-screen lenaassassslow01x:
+screen lenaassassslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1696,7 +1696,7 @@ if lenaasssaidx == False:
 scene bedroom49 blurred
 show lenaassbottomfast
 call screen lenaassassfast01x
-screen lenaassassfast01x:
+screen lenaassassfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1780,7 +1780,7 @@ label LenaDPSlowx:
 hide lenadpfast
 show lenadpslow
 call screen lenaDPslow01x
-screen lenaDPslow01x:
+screen lenaDPslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1801,7 +1801,7 @@ ja "O... Okay."
 hide lenadpslow
 show lenadpfast
 call screen lenaDPfast01x
-screen lenaDPfast01x:
+screen lenaDPfast01x():
     modal True
     imagebutton:
         focus_mask True

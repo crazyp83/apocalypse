@@ -245,7 +245,7 @@ pause
 $ d3rollsquirt=renpy.random.randint(1,3)
 if d3rollsquirt == 1:
     call screen angiecatch01
-    screen angiecatch01:
+    screen angiecatch01():
         modal True
         default time_left = 0.6
 
@@ -279,7 +279,7 @@ if d3rollsquirt == 1:
 
 if d3rollsquirt == 2:
     call screen angiecatch02
-    screen angiecatch02:
+    screen angiecatch02():
         modal True
         default time_left = 0.6
         
@@ -313,7 +313,7 @@ if d3rollsquirt == 2:
 
 if d3rollsquirt == 3:
     call screen angiecatch03
-    screen angiecatch03:
+    screen angiecatch03():
         modal True
         default time_left = 0.6
 
@@ -390,7 +390,7 @@ label AngieTugSlow:
 hide angietugfast
 show angietugslow
 call screen angietugslow01
-screen angietugslow01:
+screen angietugslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -408,7 +408,7 @@ hide angietugslow
 show angietugfast
 mc "Oooh, your hands are so good on my shaft, I might give you your creamy reward real SOOON!"
 call screen angietugfast01
-screen angietugfast01:
+screen angietugfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -454,7 +454,7 @@ label AngieAnalSlow:
 hide angieanalfast
 show angieanalslow
 call screen angieanalslow01
-screen angieanalslow01:
+screen angieanalslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -472,7 +472,7 @@ hide angieanalslow
 show angieanalfast
 an "This is so good, you're fucking me so hard!!!"
 call screen angieanalfast01
-screen angieanalfast01:
+screen angieanalfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -516,7 +516,7 @@ label AngieFuckSlow:
 hide angiefuckfast
 show angiefuckslow
 call screen angiefuckslow01
-screen angiefuckslow01:
+screen angiefuckslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -535,7 +535,7 @@ show angiefuckfast
 an "I'm still holding on, make the game harder [name]!"
 mc "Sure, bounce on that saddle cock FASTER and I'll make it HARDER for you Angie!"
 call screen angiefuckfast01
-screen angiefuckfast01:
+screen angiefuckfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -588,7 +588,7 @@ hide angiepregnantpussyfast
 scene bedroom16
 show angiepregnantslow
 call screen angiepregnantslow01
-screen angiepregnantslow01:
+screen angiepregnantslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -613,7 +613,7 @@ hide angiepregnantpussyfast
 scene bedroom37 blurred
 show angiepregnantpussyslow
 call screen angiepregnantpussyslow01
-screen angiepregnantpussyslow01:
+screen angiepregnantpussyslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -638,7 +638,7 @@ hide angiepregnantpussyfast
 scene bedroom16
 show angiepregnantfast
 call screen angiepregnantfast01
-screen angiepregnantfast01:
+screen angiepregnantfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -663,7 +663,7 @@ hide angiepregnantpussyslow
 scene bedroom37 blurred
 show angiepregnantpussyfast
 call screen angiepregnantpussyfast01
-screen angiepregnantpussyfast01:
+screen angiepregnantpussyfast01():
     modal True
     imagebutton:
         focus_mask True

@@ -156,7 +156,7 @@ label CyrlFootSlow01:
 hide cyrlfootfast
 show cyrlfootslow
 call screen cyrlfootslow01
-screen cyrlfootslow01:
+screen cyrlfootslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -175,7 +175,7 @@ cy "And I'll do it even FASTER!"
 hide cyrlfootslow
 show cyrlfootfast
 call screen cyrlfootfast01
-screen cyrlfootfast01:
+screen cyrlfootfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -234,7 +234,7 @@ label CyrlRideSlow01:
 hide cyrlridefast
 show cyrlrideslow
 call screen cyrlrideslow01
-screen cyrlrideslow01:
+screen cyrlrideslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -252,7 +252,7 @@ cy "Activating faster hip movement."
 hide cyrlrideslow
 show cyrlridefast
 call screen cyrlridefast01
-screen cyrlridefast01:
+screen cyrlridefast01():
     modal True
     imagebutton:
         focus_mask True
@@ -301,7 +301,7 @@ label CyrlTitsSlow01:
 hide cyrltitfast
 show cyrltitslow
 call screen cyrltitslow01
-screen cyrltitslow01:
+screen cyrltitslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -319,7 +319,7 @@ cy "Activating faster body movement."
 hide cyrltitslow
 show cyrltitfast
 call screen cyrltitfast01
-screen cyrltitfast01:
+screen cyrltitfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -411,7 +411,7 @@ label CyrlFootSlow02:
 hide cyrlfootfast
 show cyrlfootslow
 call screen cyrlfootslow02
-screen cyrlfootslow02:
+screen cyrlfootslow02():
     modal True
     imagebutton:
         focus_mask True
@@ -430,7 +430,7 @@ cy "And I'll do it even FASTER!"
 hide cyrlfootslow
 show cyrlfootfast
 call screen cyrlfootfast02
-screen cyrlfootfast02:
+screen cyrlfootfast02():
     modal True
     imagebutton:
         focus_mask True
@@ -489,7 +489,7 @@ label CyrlRideBigSlow02:
 hide cyrlridefastbig
 show cyrlrideslowbig
 call screen cyrlrideslowbig02
-screen cyrlrideslowbig02:
+screen cyrlrideslowbig02():
     modal True
     imagebutton:
         focus_mask True
@@ -507,7 +507,7 @@ cy "Activating faster hip movement."
 hide cyrlrideslowbig
 show cyrlridefastbig
 call screen cyrlridefastbig02
-screen cyrlridefastbig02:
+screen cyrlridefastbig02():
     modal True
     imagebutton:
         focus_mask True
@@ -556,7 +556,7 @@ label CyrlTitsBigSlow02:
 hide cyrltitfastbig
 show cyrltitslowbig
 call screen cyrltitslowbig01
-screen cyrltitslowbig01:
+screen cyrltitslowbig01():
     modal True
     imagebutton:
         focus_mask True
@@ -574,7 +574,7 @@ cy "Activating faster body movement."
 hide cyrltitslowbig
 show cyrltitfastbig
 call screen cyrltitfastbig01
-screen cyrltitfastbig01:
+screen cyrltitfastbig01():
     modal True
     imagebutton:
         focus_mask True

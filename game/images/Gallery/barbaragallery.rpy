@@ -1,6 +1,6 @@
 label BarbaraGallery:
 call screen gallerybarbara
-screen gallerybarbara:
+screen gallerybarbara():
     add "Gallery/barbaragallery.jpg"
     imagebutton:
         focus_mask True
@@ -356,7 +356,7 @@ label MCBarbaraWankSlowz:
 hide mcbarbarawank01fast
 show mcbarbarawank01slow
 call screen mcbarbarawankslowz
-screen mcbarbarawankslowz:
+screen mcbarbarawankslowz():
     modal True
     imagebutton:
         focus_mask True
@@ -374,7 +374,7 @@ jo "Jerk it faster Barbara, I think it's on the verge of EXPLODING!"
 hide mcbarbarawank01slow
 show mcbarbarawank01fast
 call screen mcbarbarawankfastz
-screen mcbarbarawankfastz:
+screen mcbarbarawankfastz():
     modal True
     imagebutton:
         focus_mask True
@@ -461,7 +461,7 @@ play music "Sounds/barbarasex.mp3"
 scene barbarasexbackground
 show nextidle
 call screen barbarasexx
-screen barbarasexx:
+screen barbarasexx():
     add barbarasex at center
     modal True
     button:
@@ -636,7 +636,7 @@ with dissolve
 stop music
 play music "Sounds/stripmusic.mp3"
 call screen barbarawigx
-screen barbarawigx:
+screen barbarawigx():
     modal True
     imagebutton:
         focus_mask True
@@ -693,7 +693,7 @@ label BarbaraSuckSlowx:
 hide barbarasuckfast
 show barbarasuckslow
 call screen barbarasuckslow01x
-screen barbarasuckslow01x:
+screen barbarasuckslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -711,7 +711,7 @@ mc "Come on teach, do it faster and make me BLOW MY NUT!"
 hide barbarasuckslow
 show barbarasuckfast
 call screen barbarasuckfast01x
-screen barbarasuckfast01x:
+screen barbarasuckfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -816,7 +816,7 @@ label BarbaraHandSlowx:
 hide barbarahjfast
 show barbarahjslow
 call screen barbarahandslow01x
-screen barbarahandslow01x:
+screen barbarahandslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -835,7 +835,7 @@ mc "Oh God, that GRIP on my cock!"
 hide barbarahjslow
 show barbarahjfast
 call screen barbarahandfast01x
-screen barbarahandfast01x:
+screen barbarahandfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -890,7 +890,7 @@ label BarbaraHand02Slowx:
 hide barbara02hjfast
 show barbara02hjslow
 call screen barbara02handslow01x
-screen barbara02handslow01x:
+screen barbara02handslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -910,7 +910,7 @@ ba "Mmmh, that's because I'm such a NAUGHTY teacher!"
 hide barbara02hjslow
 show barbara02hjfast
 call screen barbara02handfast01x
-screen barbara02handfast01x:
+screen barbara02handfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1033,7 +1033,7 @@ label BarbaraMissionarySlowx:
 scene bedroom18 blurred
 show barbaramissionaryslow
 call screen barbarapoundslow01x
-screen barbarapoundslow01x:
+screen barbarapoundslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1055,7 +1055,7 @@ label BarbaraCockSlowx:
 scene bedroom14 blurred
 show barbaramissionarypovslow
 call screen barbaracockslow01x
-screen barbaracockslow01x:
+screen barbaracockslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1080,7 +1080,7 @@ if barbaratoldfuckx == False:
 scene bedroom18 blurred
 show barbaramissionaryfast
 call screen barbarapoundfast01x
-screen barbarapoundfast01x:
+screen barbarapoundfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1105,7 +1105,7 @@ if barbaratoldfuckx == False:
 scene bedroom14 blurred
 show barbaramissionarypovfast
 call screen barbaracockfast01x
-screen barbaracockfast01x:
+screen barbaracockfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1173,7 +1173,7 @@ label BarbaraFuckSlowx:
 hide barbarafuckfast
 show barbarafuckslow
 call screen barbarafuckslow01x
-screen barbarafuckslow01x:
+screen barbarafuckslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1191,7 +1191,7 @@ ba "AAAh, you're a BEAST, [name]! I want you to FUCK ME FASTER AND DOUSE ME WITH
 hide barbarafuckslow
 show barbarafuckfast
 call screen barbarafuckfast01x
-screen barbarafuckfast01x:
+screen barbarafuckfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1275,7 +1275,7 @@ label BarbaraAnalSlowx:
 scene bedroom18 blurred
 show barbaraanalslow
 call screen barbaraanalslow01x
-screen barbaraanalslow01x:
+screen barbaraanalslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1297,7 +1297,7 @@ label BarbaraAssSlowx:
 scene bedroom48 blurred
 show barbaraassslow
 call screen barbaraassslow01x
-screen barbaraassslow01x:
+screen barbaraassslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1319,7 +1319,7 @@ label BarbaraAnalFastx:
 scene bedroom18 blurred
 show barbaraanalfast
 call screen barbaraanalfast01x
-screen barbaraanalfast01x:
+screen barbaraanalfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1341,7 +1341,7 @@ label BarbaraAssFastx:
 scene bedroom48 blurred
 show barbaraassfast
 call screen barbaraassfast01x
-screen barbaraassfast01x:
+screen barbaraassfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1480,7 +1480,7 @@ play channel2 "Sounds/wank.mp3"
 show barbaradildoslow
 with dissolve
 call screen barbaradildo01x
-screen barbaradildo01x:
+screen barbaradildo01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1495,7 +1495,7 @@ with fastdissolve
 stop music
 play music "Sounds/stripmusic.mp3"
 call screen barbaradildo02x
-screen barbaradildo02x:
+screen barbaradildo02x():
     modal True
     imagebutton:
         focus_mask True
@@ -1524,7 +1524,7 @@ hide barbaraimpregpovfast
 hide barbaraimpregpovslow
 show barbaraimpregslow
 call screen barbarapregnantslow01x
-screen barbarapregnantslow01x:
+screen barbarapregnantslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1546,7 +1546,7 @@ label BarbaraImpregnateSlowx:
 scene bedroom08 blurred
 show barbaraimpregpovslow
 call screen barbarapregnantsceneslow01x
-screen barbarapregnantsceneslow01x:
+screen barbarapregnantsceneslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1569,7 +1569,7 @@ hide barbaraimpregpovfast
 hide barbaraimpregpovslow
 show barbaraimpregfast
 call screen barbarapregnantfast01x
-screen barbarapregnantfast01x:
+screen barbarapregnantfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1591,7 +1591,7 @@ label BarbaraImpregnateFastx:
 scene bedroom08 blurred
 show barbaraimpregpovfast
 call screen barbarapregnantscenefast01x
-screen barbarapregnantscenefast01x:
+screen barbarapregnantscenefast01x():
     modal True
     imagebutton:
         focus_mask True
