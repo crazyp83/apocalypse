@@ -170,19 +170,27 @@ rm -f "$OUTPUT"
   zip -r -X -1 "$OUTPUT" Payload
 )
 
-if zipinfo -1 "$OUTPUT" | grep -q '_CodeSignature\|embedded.mobileprovision\|__MACOSX'; then
+# Read the listing once. grep -q against a live zipinfo pipe exits early and
+# SIGPIPE makes zipinfo fail under pipefail, which looks like a missing plist.
+LIST=$(mktemp)
+zipinfo -1 "$OUTPUT" > "$LIST"
+if grep -q '_CodeSignature\|embedded.mobileprovision\|__MACOSX' "$LIST"; then
   echo "IPA still contains a signature, profile, or __MACOSX folder" >&2
+  rm -f "$LIST"
   exit 1
 fi
-if zipinfo -1 "$OUTPUT" | grep -v "^Payload/" | grep -q .; then
+if grep -v "^Payload/" "$LIST" | grep -q .; then
   echo "IPA contains entries outside Payload/" >&2
-  zipinfo -1 "$OUTPUT" | grep -v "^Payload/" | head
+  grep -v "^Payload/" "$LIST" | head
+  rm -f "$LIST"
   exit 1
 fi
-if ! zipinfo -1 "$OUTPUT" | grep -q "^Payload/$APP_NAME/Info.plist$"; then
+if ! grep -Fxq "Payload/$APP_NAME/Info.plist" "$LIST"; then
   echo "IPA is missing Payload/$APP_NAME/Info.plist" >&2
+  rm -f "$LIST"
   exit 1
 fi
+rm -f "$LIST"
 
 # Store the absolute path. zip was given an absolute --output, so this is it.
 IPA_SIZE=$(stat -f%z "$OUTPUT")
