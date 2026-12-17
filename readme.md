@@ -92,7 +92,7 @@ Thank you for playing Apocalypse by EpicLust. We hope you enjoy your journey thr
 iOS with eSign
 The iPhone build is an unsigned IPA. eSign downloads it, signs it with your certificate, and installs it. Finished IPAs are attached to GitHub Releases.
 
-Pictures inside the IPA are scaled down so the file stays under GitHub's 2 GB release limit. The game files in this repository stay at full size. On an iPhone the scenes are still about as wide as the screen.
+Pictures inside the IPA keep the pixel size stored in this repository. They are recompressed to WebP so the file stays under GitHub's 2 GB release limit. The game files in this repository are left unchanged. On an iPhone the scenes fill the screen.
 
 Run a build
 A build starts when you push to main, when you push a tag that starts with v, or when you start it yourself. Pushes that only change this readme or the docs folder do not start one.

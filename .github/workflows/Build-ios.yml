@@ -2,16 +2,12 @@ name: Build Ren'Py iOS App
 
 # Builds an unsigned IPA and publishes it on a GitHub Release.
 # eSign re-signs that IPA with the certificate on the phone.
-# The pictures are scaled during this job so the IPA stays under GitHub's
-# 2 GiB release-asset limit. The files stored in the repository are left as they are.
+# Pictures are recompressed to WebP during this job, without changing their
+# pixel size, so the IPA stays under GitHub's 2 GiB release-asset limit.
+# The files stored in the repository are left as they are.
 
 on:
   workflow_dispatch:
-    inputs:
-      max_image_edge:
-        description: "Longest side, in pixels, of pictures packed into the IPA"
-        default: "1152"
-        required: false
   push:
     branches:
       - main
@@ -35,7 +31,6 @@ jobs:
     timeout-minutes: 180
     env:
       IOS_BUNDLE_ID: ${{ vars.IOS_BUNDLE_ID }}
-      IOS_MAX_EDGE: ${{ github.event.inputs.max_image_edge }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -74,18 +69,13 @@ jobs:
       - name: Install image tools
         run: |
           set -euo pipefail
-          brew install pngquant
           python3 -m pip install --user pillow || python3 -m pip install --break-system-packages pillow
           python3 -c 'import PIL; print("Pillow", PIL.__version__)'
 
-      - name: Scale pictures for the IPA size limit
+      - name: Recompress pictures for the IPA size limit
         run: |
           set -euo pipefail
-          EDGE="${IOS_MAX_EDGE:-1152}"
-          if [[ -z "$EDGE" || "$EDGE" == "null" ]]; then
-            EDGE=1152
-          fi
-          python3 scripts/prepare_ios_images.py --game game --max-edge "$EDGE"
+          python3 scripts/prepare_ios_images.py --game game
 
       - name: Create the Xcode project
         run: |
@@ -167,6 +157,11 @@ jobs:
           IPA_SIZE=$(stat -f%z "$IPA")
           echo "IPA_SIZE=$IPA_SIZE" >> "$GITHUB_ENV"
           echo "IPA is $IPA_SIZE bytes"
+
+      - name: Check IPA image pixel sizes against the repository
+        run: |
+          set -euo pipefail
+          python3 scripts/check_ipa_image_sizes.py --ipa "$IPA_PATH" --repo "$GITHUB_WORKSPACE"
 
       - name: Publish the GitHub Release and eSign source
         env:
