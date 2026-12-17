@@ -485,7 +485,7 @@ if (whguard02out == False and whguard02_health >= 0.1) or (laststanding and whgu
                     scene whitehousemcinjured02 with fastdissolve
                     mc "Yeah, why? Was good is that?"
                     be "It's also a health kit. Use it and get back on your feet, I ain't fighting alone!"
-                if withwi and and whwidow_health >= 0.1:
+                if withwi and whwidow_health >= 0.1:
                     wi "Don't you have a repair kit?"
                     scene whitehousemcinjured02 with fastdissolve
                     mc "Yeah, why? Was good is that?"

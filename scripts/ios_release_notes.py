@@ -18,7 +18,8 @@ def release_notes(version: str, bundle_id: str) -> str:
         f"Bundle ID: {bundle_id}\n"
         f"eSign source: {ESIGN_SOURCE}\n"
         "\n"
-        "Pictures inside this IPA were scaled so the file stays under GitHub's 2 GiB release limit. "
+        "Pictures inside this IPA keep their repository pixel size and were recompressed "
+        "so the file stays under GitHub's 2 GiB release limit. "
         "The game files in the repository are unchanged.\n"
     )
 

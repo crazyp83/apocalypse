@@ -92,7 +92,7 @@ Thank you for playing Apocalypse by EpicLust. We hope you enjoy your journey thr
 iOS with eSign
 The iPhone build is an unsigned IPA. eSign downloads it, signs it with your certificate, and installs it. Finished IPAs are attached to GitHub Releases.
 
-Pictures inside the IPA are scaled down so the file stays under GitHub's 2 GB release limit. The game files in this repository stay at full size. On an iPhone the scenes are still about as wide as the screen.
+Pictures inside the IPA keep the pixel size stored in this repository. They are recompressed to WebP so the file stays under GitHub's 2 GB release limit. The game files in this repository are left unchanged. On an iPhone the scenes fill the screen.
 
 Run a build
 A build starts when you push to main, when you push a tag that starts with v, or when you start it yourself. Pushes that only change this readme or the docs folder do not start one.
@@ -118,7 +118,7 @@ https://raw.githubusercontent.com/crazyp83/apocalypse/main/docs/esign.json
 
 You can also download Apocalypse.ipa from the GitHub Release in Safari and share the file into eSign. Use that if the download from the source stops early. GitHub's download link redirects, and some eSign versions handle that redirect better from Safari.
 
-The phone needs a few gigabytes free. The app is landscape and needs iOS 13 or later. It will not open until eSign has signed it.
+The phone needs a few gigabytes free. The app is landscape and needs iOS 15 or later. It will not open until eSign has signed it.
 
 What to check on a phone
-Confirm the source loads, the download finishes, and the signed app reaches the main menu with its pictures and saves. This game was written in Ren'Py 7.2, and the iPhone build uses Ren'Py 8.3.7. If a script from that older version does not run, Ren'Py shows an error screen. A screenshot of that screen shows what to fix. 
+Confirm the source loads, the download finishes, and the signed app reaches the main menu with its pictures and saves. This game was written in Ren'Py 7.2, and the iPhone build uses Ren'Py 8.6.2. If a script from that older version does not run, Ren'Py shows an error screen. A screenshot of that screen shows what to fix. 
