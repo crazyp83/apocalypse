@@ -118,7 +118,7 @@ https://raw.githubusercontent.com/crazyp83/apocalypse/main/docs/esign.json
 
 You can also download Apocalypse.ipa from the GitHub Release in Safari and share the file into eSign. Use that if the download from the source stops early. GitHub's download link redirects, and some eSign versions handle that redirect better from Safari.
 
-The phone needs a few gigabytes free. The app is landscape and needs iOS 13 or later. It will not open until eSign has signed it.
+The phone needs a few gigabytes free. The app is landscape and needs iOS 15 or later. It will not open until eSign has signed it.
 
 What to check on a phone
-Confirm the source loads, the download finishes, and the signed app reaches the main menu with its pictures and saves. This game was written in Ren'Py 7.2, and the iPhone build uses Ren'Py 8.3.7. If a script from that older version does not run, Ren'Py shows an error screen. A screenshot of that screen shows what to fix. 
+Confirm the source loads, the download finishes, and the signed app reaches the main menu with its pictures and saves. This game was written in Ren'Py 7.2, and the iPhone build uses Ren'Py 8.6.2. If a script from that older version does not run, Ren'Py shows an error screen. A screenshot of that screen shows what to fix. 
