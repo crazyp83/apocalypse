@@ -1,6 +1,6 @@
 label AmyGallery:
 call screen galleryamy
-screen galleryamy:
+screen galleryamy():
     add "Gallery/amygallery.jpg"
     imagebutton:
         focus_mask True
@@ -145,7 +145,7 @@ screen galleryamy:
    
 label AmyGalleryb:
 call screen galleryamyb
-screen galleryamyb:
+screen galleryamyb():
     add "Gallery/amygallery.jpg"
     imagebutton:
         focus_mask True
@@ -772,7 +772,7 @@ label AmyLiftSlowx:
 hide amyliftfast
 show amyliftslow
 call screen amyliftslow01x
-screen amyliftslow01x:
+screen amyliftslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -790,7 +790,7 @@ mc "Prepare to have my fat cock shoved down your throat even FASTER, Amy!"
 hide amyliftslow
 show amyliftfast
 call screen amyliftfast01x
-screen amyliftfast01x:
+screen amyliftfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -845,7 +845,7 @@ label AmyMissionarySlowx:
 scene bedroom17 blurred
 show amymissionaryslow
 call screen amypoundslow01x
-screen amypoundslow01x:
+screen amypoundslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -867,7 +867,7 @@ label AmyCockSlowx:
 scene bedroom03b blurred
 show amycockslow
 call screen amycockslow01x
-screen amycockslow01x:
+screen amycockslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -889,7 +889,7 @@ label AmyMissionaryFastx:
 scene bedroom17 blurred
 show amymissionaryfast
 call screen amypoundfast01x
-screen amypoundfast01x:
+screen amypoundfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -911,7 +911,7 @@ label AmyCockFastx:
 scene bedroom03b blurred
 show amycockfast
 call screen amycockfast01x
-screen amycockfast01x:
+screen amycockfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -963,7 +963,7 @@ label AmySideSlowx:
 hide amysidefast
 show amysideslow
 call screen amysideslow01x
-screen amysideslow01x:
+screen amysideslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -982,7 +982,7 @@ am "AAAh, you're such a fucking BEAST, [name]! Do it, fuck me harder and faster!
 hide amysideslow
 show amysidefast
 call screen amysidefast01x
-screen amysidefast01x:
+screen amysidefast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1033,7 +1033,7 @@ label AmyHanddSlowx:
 hide amyhandfast
 show amyhandslow
 call screen amyhandslow01x
-screen amyhandslow01x:
+screen amyhandslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1052,7 +1052,7 @@ mc "AAAH, sssooo goood...."
 hide amyhandslow
 show amyhandfast
 call screen amyhandfast01x
-screen amyhandfast01x:
+screen amyhandfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1099,7 +1099,7 @@ label AmyAnalSlowx:
 hide amyanalfast
 show amyanalslow
 call screen amyanalslow01x
-screen amyanalslow01x:
+screen amyanalslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1117,7 +1117,7 @@ am "Go on, get on the OTHER side of that black hole! Backstab FASTER!"
 hide amyanalslow
 show amyanalfast
 call screen amyanalfast01x
-screen amyanalfast01x:
+screen amyanalfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1212,7 +1212,7 @@ hide amypregnantscenefast
 scene bedroom17 blurred
 show amypregnantslow
 call screen amypregnantslow01x
-screen amypregnantslow01x:
+screen amypregnantslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1237,7 +1237,7 @@ hide amypregnantscenefast
 scene bedroom06 blurred
 show amypregnantsceneslow
 call screen amypregnantsceneslow01x
-screen amypregnantsceneslow01x:
+screen amypregnantsceneslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1262,7 +1262,7 @@ hide amypregnantscenefast
 scene bedroom17 blurred
 show amypregnantfast
 call screen amypregnantfast01x
-screen amypregnantfast01x:
+screen amypregnantfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1287,7 +1287,7 @@ hide amypregnantsceneslow
 scene bedroom06 blurred
 show amypregnantscenefast
 call screen amypregnantscenefast01x
-screen amypregnantscenefast01x:
+screen amypregnantscenefast01x():
     modal True
     imagebutton:
         focus_mask True

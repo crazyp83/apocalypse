@@ -1,6 +1,6 @@
 label AylaGallery:
 call screen galleryayla
-screen galleryayla:
+screen galleryayla():
     add "Gallery/aylagallery.jpg"
     imagebutton:
         focus_mask True
@@ -130,7 +130,7 @@ scene aylagymstart
 mc sidemc "Ayla is using the treadmill."
 scene aylagymbackground
 call screen aylagymjog01x
-screen aylagymjog01x:
+screen aylagymjog01x():
     add aylagymjog01
     add "Icons/nextidle.png"
     modal True
@@ -185,7 +185,7 @@ scene lockeraylafuck02 with dissolve
 ay "Don't hold back! I might be small, but I can take your giant pussy-pleaser, all EIGHTEEN INCHES OF IT!"
 mc "You want all of my monster cock Ayla? I'll give it to you then!"
 call screen aylagymdreamx
-screen aylagymdreamx:
+screen aylagymdreamx():
     add dreamaylagym at center
     modal True
     button:
@@ -519,7 +519,7 @@ hide aylacryptfast
 show aylacryptslow
 ty "The power of Jizz compels you. The power of Jizz compels you!"
 call screen aylacryptslow01x
-screen aylacryptslow01x:
+screen aylacryptslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -537,7 +537,7 @@ hide aylacryptslow
 show aylacryptfast
 ty "I'll increase the tempo now and raise my voice too. THE POWER OF JIZZ COMPELS YOU. THE POWER OF JIZZ COMPELS YOU!"
 call screen aylacryptfast01x
-screen aylacryptfast01x:
+screen aylacryptfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -690,7 +690,7 @@ label AylaTitsSlowx:
 hide aylatitsfast
 show aylatitsslow
 call screen aylatitsslow01x
-screen aylatitsslow01x:
+screen aylatitsslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -708,7 +708,7 @@ ay "You want me to wrap my jugs around your engorged monsterpole faster [name]? 
 hide aylatitsslow
 show aylatitsfast
 call screen aylatitsfast01x
-screen aylatitsfast01x:
+screen aylatitsfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -767,7 +767,7 @@ show aylafootslow
 mc "...ation, AAAH!"
 window hide
 call screen aylafootslow01x
-screen aylafootslow01x:
+screen aylafootslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -785,7 +785,7 @@ ay "What if I increased the tempo? Will you give me a nice big FAT load now?"
 hide aylafootslow
 show aylafootfast
 call screen aylafootfast01x
-screen aylafootfast01x:
+screen aylafootfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -835,7 +835,7 @@ hide aylahandpovfast
 scene bedroom37
 show aylahandslow
 call screen aylahandslow01x
-screen aylahandslow01x:
+screen aylahandslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -860,7 +860,7 @@ hide aylahandpovfast
 scene bedroom08 blurred
 show aylahandpovslow
 call screen aylahandpovslow01x
-screen aylahandpovslow01x:
+screen aylahandpovslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -885,7 +885,7 @@ hide aylahandpovslow
 scene bedroom08 blurred
 show aylahandpovfast
 call screen aylahandpovfast01x
-screen aylahandpovfast01x:
+screen aylahandpovfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -910,7 +910,7 @@ hide aylahandpovfast
 scene bedroom37 blurred
 show aylahandfast
 call screen aylahandfast01x
-screen aylahandfast01x:
+screen aylahandfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -975,7 +975,7 @@ label AylaMissionarySlowx:
 hide aylamissionaryfast
 show aylamissionaryslow
 call screen aylapoundslow01x
-screen aylapoundslow01x:
+screen aylapoundslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -992,7 +992,7 @@ label AylaMissionaryFastx:
 hide aylamissionaryslow
 show aylamissionaryfast
 call screen aylapoundfast01x
-screen aylapoundfast01x:
+screen aylapoundfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1048,7 +1048,7 @@ label AylaAnalSlowx:
 hide aylaanalfast
 show aylaanalslow
 call screen aylaanalslow01x
-screen aylaanalslow01x:
+screen aylaanalslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1068,7 +1068,7 @@ ay "...GOOD... FASTER, PLEASE!"
 hide aylaanalslow
 show aylaanalfast
 call screen aylaanalfast01x
-screen aylaanalfast01x:
+screen aylaanalfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1216,7 +1216,7 @@ label AylaRideSlowx:
 hide aylaridefast
 show aylarideslow
 call screen aylarideslow01x
-screen aylarideslow01x:
+screen aylarideslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1234,7 +1234,7 @@ ay "I'm gonna pump the cumload out of your fat balls even FASTER now!"
 hide aylarideslow
 show aylaridefast
 call screen aylaridefast01x
-screen aylaridefast01x:
+screen aylaridefast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1287,7 +1287,7 @@ play sound "Sounds/lick.mp3"
 hide aylalickfast
 show aylalickslow
 call screen aylalickslow01x
-screen aylalickslow01x:
+screen aylalickslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1306,7 +1306,7 @@ ay "Lick my clit faster, swirl that tongue in there, [name]!"
 hide aylalickslow
 show aylalickfast
 call screen aylalickfast01x
-screen aylalickfast01x:
+screen aylalickfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1365,7 +1365,7 @@ label AylaTitsSlowbx:
 hide aylatitsfastb
 show aylatitsslowb
 call screen aylatitsslow01bx
-screen aylatitsslow01bx:
+screen aylatitsslow01bx():
     modal True
     imagebutton:
         focus_mask True
@@ -1383,7 +1383,7 @@ ay "Look at you, your face is contorted with the aching pain of imminent release
 hide aylatitsslowb
 show aylatitsfastb
 call screen aylatitsfast01bx
-screen aylatitsfast01bx:
+screen aylatitsfast01bx():
     modal True
     imagebutton:
         focus_mask True
@@ -1443,7 +1443,7 @@ hide aylaimpregtopslow
 hide aylaimpregtopfast
 show aylaimpregslow
 call screen aylaimpregslow01x
-screen aylaimpregslow01x:
+screen aylaimpregslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1467,7 +1467,7 @@ hide aylaimpregfast
 hide aylaimpregtopfast
 show aylaimpregtopslow
 call screen aylaimpregtopslow01x
-screen aylaimpregtopslow01x:
+screen aylaimpregtopslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1491,7 +1491,7 @@ hide aylaimpregtopslow
 hide aylaimpregtopfast
 show aylaimpregfast
 call screen aylaimpregfast01x
-screen aylaimpregfast01x:
+screen aylaimpregfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1515,7 +1515,7 @@ hide aylaimpregfast
 hide aylaimpregtopslow
 show aylaimpregtopfast
 call screen aylaimpregtopfast01x
-screen aylaimpregtopfast01x:
+screen aylaimpregtopfast01x():
     modal True
     imagebutton:
         focus_mask True

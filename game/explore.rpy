@@ -1310,7 +1310,7 @@ alm "My VHS camera is ready. You can fuck her now, pitiful human!"
 scene aliens04 with dissolve
 play music "Sounds/aliensex.mp3"
 call screen mcalien
-screen mcalien:
+screen mcalien():
     add aliensex at center
     modal True
     button:
@@ -1434,7 +1434,7 @@ label Oasis01b:
 scene oasis01
 $ metza = True
 call screen oasis
-screen oasis:
+screen oasis():
     modal True
     imagebutton:
         focus_mask True
@@ -3048,7 +3048,7 @@ if almostclearedhex16:
     with dissolve
     mc "I'm really back here just to get this godamn stone artefact... So let's look around very closely..."
     call screen templeopalad
-    screen templeopalad:
+    screen templeopalad():
         modal True    
         imagebutton:
             focus_mask True
@@ -3078,7 +3078,7 @@ if persistent.tipson and missionge and stonepiece07 == False:
     pause
     hide hex07btip
 call screen templeopala
-screen templeopala:
+screen templeopala():
     modal True    
     imagebutton:
         focus_mask True
@@ -3765,7 +3765,7 @@ label OpalaBlowSlow:
 hide opalablowfast
 show opalablowslow
 call screen opalablowslow02
-screen opalablowslow02:
+screen opalablowslow02():
     modal True
     imagebutton:
         focus_mask True
@@ -3783,7 +3783,7 @@ mc "Open your mouth even WIDER my Queen, cos I'm going to fuck it even FASTER!"
 hide opalablowslow
 show opalablowfast
 call screen opalablowfast02
-screen opalablowfast02:
+screen opalablowfast02():
     modal True
     imagebutton:
         focus_mask True
@@ -3829,7 +3829,7 @@ label OpalaFuckSlow:
 hide opalafuckfast
 show opalafuckslow
 call screen opalafuck02
-screen opalafuck02:
+screen opalafuck02():
     modal True
     imagebutton:
         focus_mask True
@@ -3847,7 +3847,7 @@ op "I'm going to ride you FASTER to COAX the BIGGEST load of cum possible from y
 hide opalafuckslow
 show opalafuckfast
 call screen opalafuckfast02
-screen opalafuckfast02:
+screen opalafuckfast02():
     modal True
     imagebutton:
         focus_mask True
@@ -4522,7 +4522,7 @@ label OracleFuckSlow:
 hide oraclefuckfast
 show oraclefuckslow
 call screen oraclefuck02
-screen oraclefuck02:
+screen oraclefuck02():
     modal True
     imagebutton:
         focus_mask True
@@ -4540,7 +4540,7 @@ py "Fuck me FASTER! I need your offering in my pussy blasting at FULL SPEED!"
 hide oraclefuckslow
 show oraclefuckfast
 call screen oraclefuckfast02
-screen oraclefuckfast02:
+screen oraclefuckfast02():
     modal True
     imagebutton:
         focus_mask True
@@ -5530,7 +5530,7 @@ if persistent.tipson:
     pause
     hide minetip
 call screen abandonedmine
-screen abandonedmine:
+screen abandonedmine():
     modal True    
     imagebutton:
         focus_mask True
@@ -5853,7 +5853,7 @@ if persistent.tipson:
     pause
     hide hex27tip
 call screen jungle03
-screen jungle03:
+screen jungle03():
     modal True
     imagebutton:
         focus_mask True
@@ -5880,7 +5880,7 @@ scene jungle03 with dissolve
 stop music
 play music "Sounds/jungle01.mp3"    
 call screen jungle03b
-screen jungle03b:
+screen jungle03b():
     modal True
     imagebutton:
         focus_mask True
@@ -5901,7 +5901,7 @@ screen jungle03b:
 label Jungle04:
 scene jungle04 with dissolve
 call screen jungle04
-screen jungle04:
+screen jungle04():
     modal True
     imagebutton:
         focus_mask True
@@ -5923,7 +5923,7 @@ scene jungle06 with dissolve
 stop music
 play music "Sounds/jungle01.mp3"    
 call screen jungle05b
-screen jungle05b:
+screen jungle05b():
     modal True
     imagebutton:
         focus_mask True
@@ -5939,7 +5939,7 @@ screen jungle05b:
 label Jungle03c:
 scene jungle03 with dissolve
 call screen jungle03c
-screen jungle03c:
+screen jungle03c():
     modal True
     imagebutton:
         focus_mask True
@@ -5960,7 +5960,7 @@ screen jungle03c:
 label Jungle06:
 scene jungle07 with dissolve
 call screen jungle06
-screen jungle06:
+screen jungle06():
     modal True
     imagebutton:
         focus_mask True
@@ -5993,7 +5993,7 @@ if mcsierra <= 4:
         $ money = 0
 scene jungle06 with fade
 call screen jungle08
-screen jungle08:
+screen jungle08():
     modal True
     imagebutton:
         focus_mask True
@@ -6009,7 +6009,7 @@ screen jungle08:
 label Jungle07:
 scene jungle04 with dissolve
 call screen jungle07
-screen jungle07:
+screen jungle07():
     modal True
     imagebutton:
         focus_mask True
@@ -6046,7 +6046,7 @@ if withmi and mcsierra <= 4:
     mi "I'm glad I could be of help!"
     jump Jungle09
 call screen jungle07b
-screen jungle07b:
+screen jungle07b():
     modal True
     imagebutton:
         focus_mask True
@@ -6064,7 +6064,7 @@ stop music
 play music "Sounds/jungle01.mp3"    
 scene jungle07 with dissolve
 call screen jungle09
-screen jungle09:
+screen jungle09():
     modal True
     imagebutton:
         focus_mask True
@@ -6080,7 +6080,7 @@ screen jungle09:
 label Jungle09b:
 scene jungle03 with dissolve
 call screen jungle09b
-screen jungle09b:
+screen jungle09b():
     modal True
     imagebutton:
         focus_mask True
@@ -6102,7 +6102,7 @@ label Jungle10:
 if missionop and donemissionop == False:
     scene jungle09 with dissolve
     call screen jungle09b
-    screen jungle09b:
+    screen jungle09b():
         modal True
         imagebutton:
             focus_mask True
@@ -6204,7 +6204,7 @@ stop music
 play music "Sounds/jungle01.mp3"    
 scene jungle07 with dissolve
 call screen jungle11
-screen jungle11:
+screen jungle11():
     modal True
     imagebutton:
         focus_mask True
@@ -6794,7 +6794,7 @@ label SofiaFuckSlow:
 hide sofiafast
 show sofiaslow
 call screen sofiafuckslow01
-screen sofiafuckslow01:
+screen sofiafuckslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -6813,7 +6813,7 @@ so "Oooh, yes, Mamma Sofia is COMING!!! AAAH!"
 hide sofiaslow
 show sofiafast
 call screen sofiafuckfast01
-screen sofiafuckfast01:
+screen sofiafuckfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -7221,7 +7221,7 @@ label SheHulkFuckSlow:
 hide shehulkfast
 show shehulkslow
 call screen shehulkslow01
-screen shehulkslow01:
+screen shehulkslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -7239,7 +7239,7 @@ mc "I think she wants me to fuck her FASTER."
 hide shehulkslow
 show shehulkfast
 call screen shehulkfast01
-screen shehulkfast01:
+screen shehulkfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -7449,7 +7449,7 @@ hide POVhulkmagnusfast
 show hulksexbackground
 show hulkmagnusslow
 call screen hulkmagnusslow01
-screen hulkmagnusslow01:
+screen hulkmagnusslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -7473,7 +7473,7 @@ hide hulkmagnusfast
 hide hulkmagnusslow
 show POVhulkmagnusslow
 call screen hulkmagnuspovslow01
-screen hulkmagnuspovslow01:
+screen hulkmagnuspovslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -7497,7 +7497,7 @@ hide hulkmagnusfast
 hide hulkmagnusslow
 show POVhulkmagnusfast
 call screen hulkmagnuspovfast01
-screen hulkmagnuspovfast01:
+screen hulkmagnuspovfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -7522,7 +7522,7 @@ hide POVhulkmagnusfast
 show hulksexbackground
 show hulkmagnusfast
 call screen hulkmagnusfast01
-screen hulkmagnusfast01:
+screen hulkmagnusfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -7595,7 +7595,7 @@ label HulkUpSlow:
 hide hulkupfast
 show hulkupslow
 call screen hulkupslow01
-screen hulkupslow01:
+screen hulkupslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -7613,7 +7613,7 @@ sh "FUCK ME... FASTER!"
 hide hulkupslow
 show hulkupfast
 call screen hulkupfast01
-screen hulkupfast01:
+screen hulkupfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -8083,7 +8083,7 @@ if missionti:
     jump Titahontas02
 label Native01:
 call screen natives
-screen natives:
+screen natives():
     modal True
     imagebutton:
         focus_mask True
@@ -8224,7 +8224,7 @@ hide titahontasfastb
 hide titahontasslowb
 show titahontasslow
 call screen titahontasslow01
-screen titahontasslow01:
+screen titahontasslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -8248,7 +8248,7 @@ hide titahontasfastb
 hide titahontasslow
 show titahontasslowb   
 call screen titahontasslow01b
-screen titahontasslow01b:
+screen titahontasslow01b():
     modal True
     imagebutton:
         focus_mask True
@@ -8274,7 +8274,7 @@ hide titahontasfastb
 hide titahontasslowb
 show titahontasfast
 call screen titahontasfast01
-screen titahontasfast01:
+screen titahontasfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -8298,7 +8298,7 @@ hide titahontasslowb
 hide titahontasslow
 show titahontasfastb 
 call screen titahontasfast01b
-screen titahontasfast01b:
+screen titahontasfast01b():
     modal True
     imagebutton:
         focus_mask True
@@ -8339,7 +8339,7 @@ label TitaAnalSlow:
 hide titaanalfast
 show titaanalslow
 call screen rockslow01
-screen rockslow01:
+screen rockslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -8358,7 +8358,7 @@ mc "Then I'll go faster so it will be over FASTER!"
 hide titaanalslow
 show titaanalfast
 call screen rockfast01
-screen rockfast01:
+screen rockfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -9010,7 +9010,7 @@ play music "Sounds/hardsucking.mp3"
 hide bikeblowfast
 show bikeblowslow
 call screen bikeblowslow01
-screen bikeblowslow01:
+screen bikeblowslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -9028,7 +9028,7 @@ to "Oh wow, look at how your giant dong is stretching my Ma's lips... Try and go
 hide bikeblowslow
 show bikeblowfast
 call screen bikeblowfast01
-screen bikeblowfast01:
+screen bikeblowfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -9055,7 +9055,7 @@ play music "Sounds/hardsucking.mp3"
 hide bikeblowfast02
 show bikeblowslow02
 call screen bikeblowslow02
-screen bikeblowslow02:
+screen bikeblowslow02():
     modal True
     imagebutton:
         focus_mask True
@@ -9073,7 +9073,7 @@ ci "That's mah girl! Now get that log down your throat even faster honey!!"
 hide bikeblowslow02
 show bikeblowfast02
 call screen bikeblowfast02
-screen bikeblowfast02:
+screen bikeblowfast02():
     modal True
     imagebutton:
         focus_mask True
@@ -9214,7 +9214,7 @@ play music "Sounds/hardsucking.mp3"
 hide bikeblowfast02
 show bikeblowslow02
 call screen bikeblowslow02b
-screen bikeblowslow02b:
+screen bikeblowslow02b():
     modal True
     imagebutton:
         focus_mask True
@@ -9232,7 +9232,7 @@ ci "That's mah girl! You go and let him skull-fuck you even faster now, honey!"
 hide bikeblowslow02
 show bikeblowfast02
 call screen bikeblowfast02b
-screen bikeblowfast02b:
+screen bikeblowfast02b():
     modal True
     imagebutton:
         focus_mask True
@@ -9260,7 +9260,7 @@ play music "Sounds/hardsucking.mp3"
 hide bikeblowfast
 show bikeblowslow
 call screen bikeblowslow01b
-screen bikeblowslow01b:
+screen bikeblowslow01b():
     modal True
     imagebutton:
         focus_mask True
@@ -9278,7 +9278,7 @@ to "Oh wow, look at how your giant dong is stretching my Ma's lips... Try and go
 hide bikeblowslow
 show bikeblowfast
 call screen bikeblowfast01b
-screen bikeblowfast01b:
+screen bikeblowfast01b():
     modal True
     imagebutton:
         focus_mask True
@@ -9340,7 +9340,7 @@ play music "Sounds/fucksound.mp3"
 hide cindyfuckfast
 show cindyfuckslow
 call screen cindyfuckslow01
-screen cindyfuckslow01:
+screen cindyfuckslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -9358,7 +9358,7 @@ ci "That's it! Pound that fuckhole faster [name]!"
 hide cindyfuckslow
 show cindyfuckfast
 call screen cindyfuckfast01
-screen cindyfuckfast01:
+screen cindyfuckfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -9598,7 +9598,7 @@ hide taylorfuckpovslow
 hide taylorfuckpovfast
 show taylorfuckslow
 call screen taylorfuckslow01
-screen taylorfuckslow01:
+screen taylorfuckslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -9622,7 +9622,7 @@ hide taylorfuckslow
 hide taylorfuckpovfast
 show taylorfuckpovslow
 call screen taylorfuckpovslow01
-screen taylorfuckpovslow01:
+screen taylorfuckpovslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -9646,7 +9646,7 @@ hide taylorfuckslow
 hide taylorfuckpovslow
 show taylorfuckpovfast
 call screen taylorfuckpovfast01
-screen taylorfuckpovfast01:
+screen taylorfuckpovfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -9670,7 +9670,7 @@ hide taylorfuckpovslow
 hide taylorfuckpovfast
 show taylorfuckfast
 call screen taylorfuckfast01
-screen taylorfuckfast01:
+screen taylorfuckfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -9762,7 +9762,7 @@ hide taylorfuckpovslow
 hide taylorfuckpovfast
 show taylorfuckslow
 call screen taylorfuckslow01b
-screen taylorfuckslow01b:
+screen taylorfuckslow01b():
     modal True
     imagebutton:
         focus_mask True
@@ -9786,7 +9786,7 @@ hide taylorfuckslow
 hide taylorfuckpovfast
 show taylorfuckpovslow
 call screen taylorfuckpovslow01b
-screen taylorfuckpovslow01b:
+screen taylorfuckpovslow01b():
     modal True
     imagebutton:
         focus_mask True
@@ -9810,7 +9810,7 @@ hide taylorfuckslow
 hide taylorfuckpovslow
 show taylorfuckpovfast
 call screen taylorfuckpovfast01b
-screen taylorfuckpovfast01b:
+screen taylorfuckpovfast01b():
     modal True
     imagebutton:
         focus_mask True
@@ -9834,7 +9834,7 @@ hide taylorfuckpovslow
 hide taylorfuckpovfast
 show taylorfuckfast
 call screen taylorfuckfast01b
-screen taylorfuckfast01b:
+screen taylorfuckfast01b():
     modal True
     imagebutton:
         focus_mask True
@@ -9917,7 +9917,7 @@ play music "Sounds/fucksound.mp3"
 hide cindyfuckfast
 show cindyfuckslow
 call screen cindyfuckslow01b
-screen cindyfuckslow01b:
+screen cindyfuckslow01b():
     modal True
     imagebutton:
         focus_mask True
@@ -9935,7 +9935,7 @@ ci "That's it! Pound that fuckhole faster [name]!"
 hide cindyfuckslow
 show cindyfuckfast
 call screen cindyfuckfast01b
-screen cindyfuckfast01b:
+screen cindyfuckfast01b():
     modal True
     imagebutton:
         focus_mask True
@@ -11088,7 +11088,7 @@ hide mcpitfall02
 show mcpitfall01b
 $ pitfall01_time = 9.6
 call screen pitfall
-screen pitfall:
+screen pitfall():
     modal True
     add pitfall
     add pitfallvine
@@ -11173,7 +11173,7 @@ hide mcpitfall02
 show mcpitfall01b
 $ pitfall02_time = 9.6
 call screen pitfall02
-screen pitfall02:
+screen pitfall02():
     modal True
     add "v06/pitfall03.jpg"
     add pitfallvine
@@ -11600,7 +11600,7 @@ play music "Sounds/wank.mp3"
 hide wendyhandfast
 show wendyhandslow
 call screen wendyhandslow01
-screen wendyhandslow01:
+screen wendyhandslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -11618,7 +11618,7 @@ we "You like that, don't you? A two-handed jacking of your monster cock... I'll 
 hide wendyhandslow
 show wendyhandfast
 call screen wendyhandfast01
-screen wendyhandfast01:
+screen wendyhandfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -11677,7 +11677,7 @@ play channel2 "Sounds/boymoan02.mp3"
 hide wendyblowfast
 show wendyblowslow
 call screen wendyblowslow01
-screen wendyblowslow01:
+screen wendyblowslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -11695,7 +11695,7 @@ mc "Get ready, I'm going to fuck your mouth faster!"
 hide wendyblowslow
 show wendyblowfast
 call screen wendyblowfast01
-screen wendyblowfast01:
+screen wendyblowfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -11737,7 +11737,7 @@ play music "Sounds/fucksound.mp3"
 hide wendyfuckfast
 show wendyfuckslow
 call screen wendyfuckslow01
-screen wendyfuckslow01:
+screen wendyfuckslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -11756,7 +11756,7 @@ we "Yes, do it, STUD!"
 hide wendyfuckslow
 show wendyfuckfast
 call screen wendyfuckfast01
-screen wendyfuckfast01:
+screen wendyfuckfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -11795,7 +11795,7 @@ play music "Sounds/fucksound.mp3"
 hide wendyanalfast
 show wendyanalslow
 call screen wendyanalslow01
-screen wendyanalslow01:
+screen wendyanalslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -11813,7 +11813,7 @@ we "I love feeling your giant log in my ass while I'm dripping with your load, i
 hide wendyanalslow
 show wendyanalfast
 call screen wendyanalfast01
-screen wendyanalfast01:
+screen wendyanalfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -11897,7 +11897,7 @@ play music "Sounds/wank.mp3"
 hide wendyhandfast
 show wendyhandslow
 call screen wendyhandslow01b
-screen wendyhandslow01b:
+screen wendyhandslow01b():
     modal True
     imagebutton:
         focus_mask True
@@ -11915,7 +11915,7 @@ we "You like that, don't you? A two-handed jacking of your monster cock... I'll 
 hide wendyhandslow
 show wendyhandfast
 call screen wendyhandfast01b
-screen wendyhandfast01b:
+screen wendyhandfast01b():
     modal True
     imagebutton:
         focus_mask True
@@ -11963,7 +11963,7 @@ play channel2 "Sounds/boymoan02.mp3"
 hide wendyblowfast
 show wendyblowslow
 call screen wendyblowslow01b
-screen wendyblowslow01b:
+screen wendyblowslow01b():
     modal True
     imagebutton:
         focus_mask True
@@ -11981,7 +11981,7 @@ mc "Get ready, I'm going to fuck your mouth faster!"
 hide wendyblowslow
 show wendyblowfast
 call screen wendyblowfast01b
-screen wendyblowfast01b:
+screen wendyblowfast01b():
     modal True
     imagebutton:
         focus_mask True
@@ -12023,7 +12023,7 @@ play music "Sounds/fucksound.mp3"
 hide wendyfuckfast
 show wendyfuckslow
 call screen wendyfuckslow01b
-screen wendyfuckslow01b:
+screen wendyfuckslow01b():
     modal True
     imagebutton:
         focus_mask True
@@ -12042,7 +12042,7 @@ we "Yes, do it, STUD!"
 hide wendyfuckslow
 show wendyfuckfast
 call screen wendyfuckfast01b
-screen wendyfuckfast01b:
+screen wendyfuckfast01b():
     modal True
     imagebutton:
         focus_mask True
@@ -12081,7 +12081,7 @@ play music "Sounds/fucksound.mp3"
 hide wendyanalfast
 show wendyanalslow
 call screen wendyanalslow01b
-screen wendyanalslow01b:
+screen wendyanalslow01b():
     modal True
     imagebutton:
         focus_mask True
@@ -12099,7 +12099,7 @@ we "I love feeling your giant log in my ass while I'm dripping with your load, i
 hide wendyanalslow
 show wendyanalfast
 call screen wendyanalfast01b
-screen wendyanalfast01b:
+screen wendyanalfast01b():
     modal True
     imagebutton:
         focus_mask True
@@ -12525,7 +12525,7 @@ label DiamondLickSlow:
 hide diamondlickfast
 show diamondlickslow
 call screen diamondlickslow01
-screen diamondlickslow01:
+screen diamondlickslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -12543,7 +12543,7 @@ di "Go on girls, show him what you're capable of doing... I want the customer to
 hide diamondlickslow
 show diamondlickfast
 call screen diamondlickfast01
-screen diamondlickfast01:
+screen diamondlickfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -12604,7 +12604,7 @@ label DiamondTitSlow:
 hide diamondtitfast
 show diamondtitslow
 call screen diamondtitslow01
-screen diamondtitslow01:
+screen diamondtitslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -12622,7 +12622,7 @@ di "Keep going girls, rub that titflesh against his shaft even FASTER and make h
 hide diamondtitslow
 show diamondtitfast
 call screen diamondtitfast01
-screen diamondtitfast01:
+screen diamondtitfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -12681,7 +12681,7 @@ label HeatherFuckSlow:
 scene heatherfuckbackground
 show heatherfuckslow
 call screen heatherfuckslow01
-screen heatherfuckslow01:
+screen heatherfuckslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -12704,7 +12704,7 @@ play sound "Sounds/zarahandjob.mp3"
 scene diamondsukyubackground01 blurred
 show diamondsukyuslow
 call screen diamondsukyuslow01
-screen diamondsukyuslow01:
+screen diamondsukyuslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -12726,7 +12726,7 @@ label HeatherFuckFast:
 scene heatherfuckbackground
 show heatherfuckfast
 call screen heatherfuckfast01
-screen heatherfuckfast01:
+screen heatherfuckfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -12749,7 +12749,7 @@ play sound "Sounds/zarahandjob.mp3"
 scene diamondsukyubackground01 blurred
 show diamondsukyufast
 call screen diamondsukyufast01
-screen diamondsukyufast01:
+screen diamondsukyufast01():
     modal True
     imagebutton:
         focus_mask True
@@ -12859,7 +12859,7 @@ label SukYuFuckSlow:
 scene heathercumbackground01
 show sukyufuckslow
 call screen sukyufuckslow01
-screen sukyufuckslow01:
+screen sukyufuckslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -12881,7 +12881,7 @@ label DiamondHeatherSlow:
 scene diamondheatherbackground01
 show diamondheatherslow
 call screen diamondheatherslow01
-screen diamondheatherslow01:
+screen diamondheatherslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -12904,7 +12904,7 @@ sy "Please PILE-DRIVE your mammoth dong into me FASTER!"
 scene heathercumbackground01
 show sukyufuckfast
 call screen sukyufuckfast01
-screen sukyufuckfast01:
+screen sukyufuckfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -12927,7 +12927,7 @@ di "Go on Heather, fuck my futa cock FASTER!"
 scene diamondheatherbackground01
 show diamondheatherfast
 call screen diamondheatherfast01
-screen diamondheatherfast01:
+screen diamondheatherfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -14196,7 +14196,7 @@ mc "Ah, a decision needs to be made I see... I hate those. There's always a good
 label FirstIntersectionBunker:
 scene bunker03
 call screen bunker01
-screen bunker01:
+screen bunker01():
     modal True
     imagebutton:
         focus_mask True
@@ -14217,7 +14217,7 @@ mc "Not dead yet. And another intersection..."
 label SecondIntersectionBunker:
 scene bunker04
 call screen bunker02
-screen bunker02:
+screen bunker02():
     modal True
     imagebutton:
         focus_mask True
@@ -14652,7 +14652,6 @@ if renpy.seen_image("caravan03"):
                         le "And go to the medbay, you look injured."
                         jump Medbay
                     jump LeaveCommand 
-                    $ beatqanon = False
                 if beatqanon == False:
                     mc "Err, no, no I didn't. He was too fast. I mean, too fat."
                     hide lena06
@@ -15184,7 +15183,7 @@ stop music
 play music "v071/alienslick.mp3"
 show alienslickanim
 call screen alienslickanim
-screen alienslickanim:
+screen alienslickanim():
     modal True
     imagebutton:
         focus_mask True
@@ -15263,7 +15262,7 @@ label Aliens01FuckSlow:
 hide aliens01fuckfast
 show aliens01fuckslow
 call screen aliens01fuckslow01
-screen aliens01fuckslow01:
+screen aliens01fuckslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -15281,7 +15280,7 @@ alg02 "Come on, show us why you're the biggest Kunt-Popping star on Glorglon, FU
 hide aliens01fuckslow
 show aliens01fuckfast
 call screen aliens01fuckfast01
-screen aliens01fuckfast01:
+screen aliens01fuckfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -15329,7 +15328,7 @@ alg01 "He ain't going nowhere Glaren! Do it, SUCK HIM DRY!"
 show alien02suck
 play music "Sounds/hardsucking.mp3"
 call screen alien02suck01
-screen alien02suck01:
+screen alien02suck01():
     modal True
     imagebutton:
         focus_mask True
@@ -15376,7 +15375,7 @@ label Aliens02FuckSlow:
 hide aliens02fuckfast
 show aliens02fuckslow
 call screen aliens02fuckslow01
-screen aliens02fuckslow01:
+screen aliens02fuckslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -15396,7 +15395,7 @@ mc "Then let me shove it in even FASTER!"
 hide aliens02fuckslow
 show aliens02fuckfast
 call screen aliens02fuckfast01
-screen aliens02fuckfast01:
+screen aliens02fuckfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -16206,7 +16205,7 @@ label PauletteWankSlow:
 hide paulettewankfast
 show paulettewankslow
 call screen paulettewankslow01
-screen paulettewankslow01:
+screen paulettewankslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -16224,7 +16223,7 @@ qu "You like that, dirty boy, don't you? I'll make you EXPLODE in no time, you'l
 hide paulettewankslow
 show paulettewankfast
 call screen paulettewankfast01
-screen paulettewankfast01:
+screen paulettewankfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -16336,7 +16335,7 @@ label PauletteSexSlow:
 hide paulettesexfast
 show paulettesexslow
 call screen paulettesexslow01
-screen paulettesexslow01:
+screen paulettesexslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -16354,7 +16353,7 @@ qu "That's a good SEXERCISE! Let's do it FASTER now, I hope your big cock is rea
 hide paulettesexslow
 show paulettesexfast
 call screen paulettesexfast01
-screen paulettesexfast01:
+screen paulettesexfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -16397,7 +16396,7 @@ show paulettefuckslow
 mc "Nice and slow at first, so you can get used to my size..."
 qu "Mon Dieu! Even Canadian lumberjacks don't have LOGS THAT SIZE!"
 call screen paulettefuckslow01
-screen paulettefuckslow01:
+screen paulettefuckslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -16411,7 +16410,7 @@ hide paulettefuckslow
 show paulettefuckfast
 qu "AAAh, you're really STRETCHING me, STUD!"
 call screen paulettefuckfast01
-screen paulettefuckfast01:
+screen paulettefuckfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -16429,7 +16428,7 @@ show paulettefuckcum
 play channel1 "Sounds/splooge02.mp3"
 play channel2 "v07/creampie.mp3"
 call screen paulettefuckcum01
-screen paulettefuckcum01:
+screen paulettefuckcum01():
     modal True
     imagebutton:
         focus_mask True
@@ -17292,7 +17291,7 @@ play music "Sounds/wank.mp3"
 label DevCaveAnimSexSlow:
 scene devcaveanimslow with fastdissolve
 call screen devcaveanimsexslow01
-screen devcaveanimsexslow01:
+screen devcaveanimsexslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -17309,7 +17308,7 @@ label DevCaveAnimSexFast:
 ln "I think we need to increase the tempo. To get him to SPEW HIS SAUCE!"
 scene devcaveanimfast with fastdissolve
 call screen devcaveanimsexfast01
-screen devcaveanimsexfast01:
+screen devcaveanimsexfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -17368,7 +17367,7 @@ $ devcaveoral = False
 play music "Sounds/fucksound.mp3"
 scene devcavefuckslow with fastdissolve
 call screen devcavefucksexslow01
-screen devcavefucksexslow01:
+screen devcavefucksexslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -17388,7 +17387,7 @@ $ devcaveoral = False
 play music "Sounds/fucksound.mp3"
 scene devcavefuckfast with fastdissolve
 call screen devcavefucksexfast01
-screen devcavefucksexfast01:
+screen devcavefucksexfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -17413,7 +17412,7 @@ $ devcaveoral = True
 play music "Sounds/hardsucking.mp3"
 scene devcavemouthslow with fastdissolve
 call screen devcavemouthslow01
-screen devcavemouthslow01:
+screen devcavemouthslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -17433,7 +17432,7 @@ $ devcaveoral = True
 play music "Sounds/hardsucking.mp3"
 scene devcavemouthfast with fastdissolve
 call screen devcavemouthfast01
-screen devcavemouthfast01:
+screen devcavemouthfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -17495,7 +17494,7 @@ play music "Sounds/womansex02.mp3"
 label DevCaveSophiaSexSlow:
 scene devcavesophiafuckslow with fastdissolve
 call screen devcavesophiafucksexslow01
-screen devcavesophiafucksexslow01:
+screen devcavesophiafucksexslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -17513,7 +17512,7 @@ aw "AAAH, UUUH, Genesis 8 boys are so much better than Genesis 3 ones!"
 mc "That's correct, we're BIGGER and STRONGER. Let me demonstrate by pummeling your fuckhole even FASTER!"
 scene devcavesophiafuckfast with fastdissolve
 call screen devcavesophiafucksexfast01
-screen devcavesophiafucksexfast01:
+screen devcavesophiafucksexfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -17765,7 +17764,7 @@ play channel2 "Sounds/moaning03.ogg"
 label TitianaTitsSlow:
 show titianatitsslow
 call screen titianatitfuckslow01
-screen titianatitfuckslow01:
+screen titianatitfuckslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -17784,7 +17783,7 @@ mc "Oh... Fuck... I... can... resist. You're not going to get to me!... Aaaah...
 tn "You think so? I think it's time to make you EXPLODE your filthy capitalist cum all over the place!"
 show titianatitsfast
 call screen titianatitfuckfast01
-screen titianatitfuckfast01:
+screen titianatitfuckfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -17846,7 +17845,7 @@ label TitianaSexSlow:
 hide titianafuckfast
 show titianafuckslow
 call screen titianafuckslow01
-screen titianafuckslow01:
+screen titianafuckslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -17865,7 +17864,7 @@ mc "You asked for it!"
 hide titianafuckslow
 show titianafuckfast
 call screen titianafuckfast01
-screen titianafuckfast01:
+screen titianafuckfast01():
     modal True
     imagebutton:
         focus_mask True

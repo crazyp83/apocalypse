@@ -1,7 +1,7 @@
 label RubyGallery:
 stop music
 call screen galleryruby
-screen galleryruby:
+screen galleryruby():
     add "Gallery/rubygallery.jpg"
     imagebutton:
         focus_mask True
@@ -401,7 +401,7 @@ scene gym03
 show nextidle
 play music "Sounds/womangroan.mp3"
 call screen rubygymbellx
-screen rubygymbellx:
+screen rubygymbellx():
     add rubygymbell at center
     modal True
     button:
@@ -461,7 +461,7 @@ ru "Your monster cock is pounding the shit out of my poor pussy, I LOVE IT! Fuck
 scene lockerrubyfuck01a with dissolve
 mc "I like women who can take it like you, I'll fucking DESTROY your pussy and make it mine forever!"
 call screen rubygymdream02x
-screen rubygymdream02x:
+screen rubygymdream02x():
     add dreamrubygym02 at center
     modal True
     button:
@@ -475,7 +475,7 @@ ru "AAAH, ooh! YES, YES! Give it to me [name], I want ALL of it!"
 mc "You want more huh? You want more of that monster teen cock hey?"
 ru "YES, SMASH my pussy! FASTER!"
 call screen rubygymdreamx
-screen rubygymdreamx:
+screen rubygymdreamx():
     add dreamrubygym at center
     modal True
     button:
@@ -644,7 +644,7 @@ label RubyBlowSlowx:
 hide rubyblowfast
 show rubyblowslow
 call screen rubyblowslow01x
-screen rubyblowslow01x:
+screen rubyblowslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -662,7 +662,7 @@ mc "Damn! You're a real pro Ruby! But work those throat muscles FASTER!"
 hide rubyblowslow
 show rubyblowfast
 call screen rubyblowfast01x
-screen rubyblowfast01x:
+screen rubyblowfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -734,7 +734,7 @@ label RubyPinSlowx:
 hide rubypinfast
 show rubypinslow
 call screen rubypinslow01x
-screen rubypinslow01x:
+screen rubypinslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -752,7 +752,7 @@ ru "Fuck, FUCK FUCK FUCK! I'm cumming HARD on that MONSTERCOCK! Fuck me even HAR
 hide rubypinslow
 show rubypinfast
 call screen rubypinfast01x
-screen rubypinfast01x:
+screen rubypinfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -800,7 +800,7 @@ label RubyPoundSlowx:
 hide rubypussyfast
 show rubypussyslow
 call screen rubypoundslow01x
-screen rubypoundslow01x:
+screen rubypoundslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -818,7 +818,7 @@ ru "Give me MORE big boy!"
 hide rubypussyslow
 show rubypussyfast
 call screen rubypoundfast01x
-screen rubypoundfast01x:
+screen rubypoundfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -867,7 +867,7 @@ label RubyArseSlowx:
 scene bedroom26 blurred
 show rubyarseslow
 call screen rubyarseslow01x
-screen rubyarseslow01x:
+screen rubyarseslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -891,7 +891,7 @@ label RubyArseFastbx:
 scene bedroom26 blurred
 show rubyarsefast
 call screen rubyarsefast01x
-screen rubyarsefast01x:
+screen rubyarsefast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -913,7 +913,7 @@ label RubyArsePOVSlowx:
 scene bedroom08 blurred
 show rubyarsepovslow
 call screen rubyarsepovslow01x
-screen rubyarsepovslow01x:
+screen rubyarsepovslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -937,7 +937,7 @@ label RubyArsePOVFastbx:
 scene bedroom08 blurred
 show rubyarsepovfast
 call screen rubyarsepovfast01x
-screen rubyarsepovfast01x:
+screen rubyarsepovfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1019,7 +1019,7 @@ label RubyImpaleSlowx:
 hide rubyimpalefast
 show rubyimpaleslow
 call screen rubyimpaleslow01x
-screen rubyimpaleslow01x:
+screen rubyimpaleslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1037,7 +1037,7 @@ ru "SMASH that pussy! Really give it all you've got, STUD!"
 hide rubyimpaleslow
 show rubyimpalefast
 call screen rubyimpalefast01x
-screen rubyimpalefast01x:
+screen rubyimpalefast01x():
     modal True
     imagebutton:
         focus_mask True

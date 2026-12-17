@@ -1,6 +1,6 @@
 label Mccumsound:
 call screen mcchoosesound
-screen mcchoosesound:
+screen mcchoosesound():
     modal True
     imagebutton:
         focus_mask True

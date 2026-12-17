@@ -88,7 +88,7 @@ label MCSukiSlow:
 hide mcbedroomsukifast
 show mcbedroomsukislow
 call screen mcsukislow01
-screen mcsukislow01:
+screen mcsukislow01():
     modal True
     imagebutton:
         focus_mask True
@@ -107,7 +107,7 @@ mc "Do it faster, that way, it will over faster. It's a win-win situation."
 hide mcbedroomsukislow
 show mcbedroomsukifast
 call screen mcsukifast01
-screen mcsukifast01:
+screen mcsukifast01():
     modal True
     imagebutton:
         focus_mask True
@@ -194,7 +194,7 @@ show sukiwiggle
 with dissolve
 play music "Sounds/stripmusic.mp3"
 call screen sukiwig
-screen sukiwig:
+screen sukiwig():
     modal True
     imagebutton:
         focus_mask True
@@ -262,7 +262,7 @@ play channel1 "Sounds/boymoan.mp3"
 play channel2 "Sounds/wank.mp3"
 show mcsukiprejump
 call screen mcsukiprejump01
-screen mcsukiprejump01:
+screen mcsukiprejump01():
     modal True
     imagebutton:
         focus_mask True
@@ -286,7 +286,7 @@ label SukiImpaleSlow:
 hide sukiimpalefast
 show sukiimpaleslow
 call screen sukiimpaleslow01
-screen sukiimpaleslow01:
+screen sukiimpaleslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -304,7 +304,7 @@ mc "Please... Please do it FASTER, Suki!"
 hide sukiimpaleslow
 show sukiimpalefast
 call screen sukiimpalefast01
-screen sukiimpalefast01:
+screen sukiimpalefast01():
     modal True
     imagebutton:
         focus_mask True
@@ -363,7 +363,7 @@ label SukiMissionarySlow:
 hide mcsukifuckfast
 show mcsukifuckslow
 call screen sukifuckslow01
-screen sukifuckslow01:
+screen sukifuckslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -381,7 +381,7 @@ su "You can POWERFUCK ME FASTER if you want, [name]! DO IT!"
 hide mcsukifuckslow
 show mcsukifuckfast
 call screen sukifuckfast01
-screen sukifuckfast01:
+screen sukifuckfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -436,7 +436,7 @@ label SukiBlowSlow:
 hide sukiblowfast
 show sukiblowslow
 call screen sukiblowslow01
-screen sukiblowslow01:
+screen sukiblowslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -454,7 +454,7 @@ mc "You're doing good, Suki. But you have to increase the tempo and get me to CO
 hide sukiblowslow
 show sukiblowfast
 call screen sukiblowfast01
-screen sukiblowfast01:
+screen sukiblowfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -510,7 +510,7 @@ hide povsukianalslow
 scene bedroom18 blurred
 show sukianalslow
 call screen sukianalslow01
-screen sukianalslow01:
+screen sukianalslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -535,7 +535,7 @@ hide sukianalslow
 scene bedroom18 blurred
 show sukianalfast
 call screen sukianalfast01
-screen sukianalfast01:
+screen sukianalfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -560,7 +560,7 @@ hide sukianalfast
 scene bedroom14
 show povsukianalslow
 call screen povsukianalslow01
-screen povsukianalslow01:
+screen povsukianalslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -585,7 +585,7 @@ hide sukianalfast
 scene bedroom14
 show povsukianalfast
 call screen povsukianalfast01
-screen povsukianalfast01:
+screen povsukianalfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -654,7 +654,7 @@ label SukiSofaSlow:
 hide mcbedroomsukifast
 show mcbedroomsukislow
 call screen mcsukislow02
-screen mcsukislow02:
+screen mcsukislow02():
     modal True
     imagebutton:
         focus_mask True
@@ -673,7 +673,7 @@ mc "Do it faster, that way, it will over faster. It's a win-win situation."
 hide mcbedroomsukislow
 show mcbedroomsukifast
 call screen mcsukifast02
-screen mcsukifast02:
+screen mcsukifast02():
     modal True
     imagebutton:
         focus_mask True
@@ -719,8 +719,6 @@ show sukibed01
 with dissolve
 su "I... think I'm ready to service you like a good harem girl now."
 jump SukiFuckChoice    
-
-jump SukiFuckChoice
 
 label SukiEnd:
 $ sukifirstfuck = True

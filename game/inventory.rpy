@@ -1,6 +1,6 @@
 label InventoryGallery:
 call screen inventoryinterface
-screen inventoryinterface:
+screen inventoryinterface():
     modal True
     add "Inventory/inventoryinterface01.png"
     imagebutton:
@@ -282,7 +282,7 @@ return
 
 label InventoryCamels:
 call screen inventorycamel
-screen inventorycamel:
+screen inventorycamel():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/camels02.png" xpos 800 ypos 350
@@ -294,7 +294,7 @@ screen inventorycamel:
 
 label InventoryPouch:
 call screen inventorypouch
-screen inventorypouch:
+screen inventorypouch():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/pouch02.png" xpos 800 ypos 350
@@ -306,7 +306,7 @@ screen inventorypouch:
 
 label InventoryAmerica:
 call screen inventoryamerica
-screen inventoryamerica:
+screen inventoryamerica():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/america02.png" xpos 800 ypos 350
@@ -318,7 +318,7 @@ screen inventoryamerica:
 
 label InventoryHat:
 call screen inventoryhat
-screen inventoryhat:
+screen inventoryhat():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/hat02.png" xpos 800 ypos 350
@@ -330,7 +330,7 @@ screen inventoryhat:
 
 label InventoryPendulum:
 call screen inventorypendulum
-screen inventorypendulum:
+screen inventorypendulum():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/pendulum02.png" xpos 800 ypos 350
@@ -342,7 +342,7 @@ screen inventorypendulum:
 
 label InventoryBike:
 call screen inventorybike
-screen inventorybike:
+screen inventorybike():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/bike02.png" xpos 800 ypos 350
@@ -354,7 +354,7 @@ screen inventorybike:
 
 label InventoryTalisman:
 call screen inventorytalisman
-screen inventorytalisman:
+screen inventorytalisman():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/talisman02.png" xpos 800 ypos 350
@@ -366,7 +366,7 @@ screen inventorytalisman:
 
 label InventoryPass:
 call screen inventorypass
-screen inventorypass:
+screen inventorypass():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/pass02.png" xpos 800 ypos 350
@@ -378,7 +378,7 @@ screen inventorypass:
 
 label InventoryDarts:
 call screen inventorydarts
-screen inventorydarts:
+screen inventorydarts():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/darts02.png" xpos 800 ypos 350
@@ -390,7 +390,7 @@ screen inventorydarts:
 
 label InventoryDagger:
 call screen inventorydagger
-screen inventorydagger:
+screen inventorydagger():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/knife02.png" xpos 800 ypos 350
@@ -402,7 +402,7 @@ screen inventorydagger:
 
 label InventoryRifle:
 call screen inventoryrifle
-screen inventoryrifle:
+screen inventoryrifle():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/rifle02.png" xpos 800 ypos 350
@@ -414,7 +414,7 @@ screen inventoryrifle:
 
 label InventoryExplosives:
 call screen inventoryexplosives
-screen inventoryexplosives:
+screen inventoryexplosives():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/explosives02.png" xpos 800 ypos 350
@@ -426,7 +426,7 @@ screen inventoryexplosives:
 
 label InventorySniper:
 call screen inventorysniper
-screen inventorysniper:
+screen inventorysniper():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/sniper02.png" xpos 800 ypos 350
@@ -438,7 +438,7 @@ screen inventorysniper:
 
 label InventoryMask:
 call screen inventorymask
-screen inventorymask:
+screen inventorymask():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/mask02.png" xpos 800 ypos 350
@@ -450,7 +450,7 @@ screen inventorymask:
 
 label InventoryRepair:
 call screen inventoryrepair
-screen inventoryrepair:
+screen inventoryrepair():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/repair02.png" xpos 800 ypos 350
@@ -462,7 +462,7 @@ screen inventoryrepair:
 
 label InventoryBallbra:
 call screen inventorylilbra
-screen inventorylilbra:
+screen inventorylilbra():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/ballbra02.png" xpos 800 ypos 350
@@ -474,7 +474,7 @@ screen inventorylilbra:
 
 label InventoryBouquet:
 call screen inventorybouquet
-screen inventorybouquet:
+screen inventorybouquet():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/bouquet02.png" xpos 800 ypos 350
@@ -486,7 +486,7 @@ screen inventorybouquet:
 
 label InventoryMarvel:
 call screen inventorymarvel
-screen inventorymarvel:
+screen inventorymarvel():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/marvel02.png" xpos 800 ypos 350
@@ -498,7 +498,7 @@ screen inventorymarvel:
 
 label InventoryLingerie:
 call screen inventorylingerie
-screen inventorylingerie:
+screen inventorylingerie():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/lingerie02.png" xpos 800 ypos 350
@@ -510,7 +510,7 @@ screen inventorylingerie:
 
 label InventoryOil:
 call screen inventoryoil
-screen inventoryoil:
+screen inventoryoil():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/oil02.png" xpos 800 ypos 350
@@ -522,7 +522,7 @@ screen inventoryoil:
 
 label InventoryMaid:
 call screen inventorymaid
-screen inventorymaid:
+screen inventorymaid():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/maid02.png" xpos 800 ypos 350
@@ -534,7 +534,7 @@ screen inventorymaid:
 
 label InventoryNecklace:
 call screen inventorynecklace
-screen inventorynecklace:
+screen inventorynecklace():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/necklace02.png" xpos 800 ypos 350
@@ -546,7 +546,7 @@ screen inventorynecklace:
 
 label InventoryPubic:
 call screen inventorypubic
-screen inventorypubic:
+screen inventorypubic():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/hair02.png" xpos 800 ypos 350
@@ -558,7 +558,7 @@ screen inventorypubic:
 
 label InventoryBikini:
 call screen inventorybikini
-screen inventorybikini:
+screen inventorybikini():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/bikini02.png" xpos 800 ypos 350
@@ -570,7 +570,7 @@ screen inventorybikini:
 
 label InventorySpliff:
 call screen inventoryspliff
-screen inventoryspliff:
+screen inventoryspliff():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/spliff02.png" xpos 800 ypos 350
@@ -582,7 +582,7 @@ screen inventoryspliff:
 
 label InventoryStones:
 call screen inventorystones
-screen inventorystones:
+screen inventorystones():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/stone02.png" xpos 800 ypos 350
@@ -594,7 +594,7 @@ screen inventorystones:
 
 label InventoryGems:
 call screen inventorygems
-screen inventorygems:
+screen inventorygems():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/gems02.png" xpos 800 ypos 350
@@ -606,7 +606,7 @@ screen inventorygems:
 
 label InventoryScepter:
 call screen inventoryscepter
-screen inventoryscepter:
+screen inventoryscepter():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/scepter02.png" xpos 800 ypos 350
@@ -618,7 +618,7 @@ screen inventoryscepter:
 
 label InventoryMap:
 call screen inventorymap
-screen inventorymap:
+screen inventorymap():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/map02.png" xpos 800 ypos 350
@@ -630,7 +630,7 @@ screen inventorymap:
 
 label InventoryFood:
 call screen inventoryfood
-screen inventoryfood:
+screen inventoryfood():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/food02.png" xpos 800 ypos 350
@@ -642,7 +642,7 @@ screen inventoryfood:
 
 label InventoryMilk:
 call screen inventorymilk
-screen inventorymilk:
+screen inventorymilk():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/milk02.png" xpos 800 ypos 350
@@ -654,7 +654,7 @@ screen inventorymilk:
 
 label InventoryUniform:
 call screen inventoryuniform
-screen inventoryuniform:
+screen inventoryuniform():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/uniform02.png" xpos 800 ypos 350
@@ -666,7 +666,7 @@ screen inventoryuniform:
 
 label InventoryTape:
 call screen inventorytape
-screen inventorytape:
+screen inventorytape():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/tape02.png" xpos 800 ypos 350
@@ -678,7 +678,7 @@ screen inventorytape:
         
 label InventoryMushroom:
 call screen inventorymushroom
-screen inventorymushroom:
+screen inventorymushroom():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "Inventory/mushroom02.png" xpos 800 ypos 350
@@ -690,7 +690,7 @@ screen inventorymushroom:
 
 label InventoryMoustache:
 call screen inventorymoustache
-screen inventorymoustache:
+screen inventorymoustache():
     modal True
     add "Inventory/inventoryinterface01.png"
     add "v082/frenchmoustache.png" xpos 800 ypos 350

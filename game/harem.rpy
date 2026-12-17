@@ -6,7 +6,7 @@ if mcbike == False:
     jump HaremNext
 if mcbike:
     call screen bikeinterface
-    screen bikeinterface:
+    screen bikeinterface():
         add "Explore02/mcbikeupkeep.png" at posupkeep
         modal True
         imagebutton:
@@ -821,7 +821,7 @@ if replaceamy:
 if replaceangie:
     $ replaceangie = False
     scene bedroom01
-    show anigeasking at centerleft with moveinleft
+    show angieasking at centerleft with moveinleft
     mc "I'm replacing you with Bella."
     hide angieasking
     show angiesad at centerleft
@@ -1673,7 +1673,7 @@ if weekfuckedbella == False and harembe and lustbe <= 4:
     mc "Oh well."
     call LustMinusBella
     window hide
-    hide bella03 with dissolve
+    hide bean with dissolve
     $ harembe = False
     $ girlsinharem -= 1
 if weekfuckedbella == False and harembe and lustbe == 5:
@@ -1703,7 +1703,7 @@ show screen mcstats
 show screen calendar
 return
 
-screen hareminterface01:
+screen hareminterface01():
     add "Icons/hareminterface.png" at poshareminterface02
     modal True
     $ haremintpos = 0

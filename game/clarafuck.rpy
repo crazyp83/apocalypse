@@ -196,7 +196,7 @@ hide claratitfuckpovslow
 hide claratitfuckpovfast
 show claratitfuckslow
 call screen claratitfuckslow01
-screen claratitfuckslow01:
+screen claratitfuckslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -220,7 +220,7 @@ hide claratitfuckfast
 hide claratitfuckpovfast
 show claratitfuckpovslow
 call screen claratitfuckpovslow01
-screen claratitfuckpovslow01:
+screen claratitfuckpovslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -247,7 +247,7 @@ hide claratitfuckpovslow
 hide claratitfuckpovfast
 show claratitfuckfast
 call screen claratitfuckfast01
-screen claratitfuckfast01:
+screen claratitfuckfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -274,7 +274,7 @@ hide claratitfuckfast
 hide claratitfuckpovslow
 show claratitfuckpovfast
 call screen claratitfuckpovfast01
-screen claratitfuckpovfast01:
+screen claratitfuckpovfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -311,7 +311,7 @@ label ClaraBlowSlow:
 hide clarablowfast
 show clarablowslow
 call screen clarablowslow01
-screen clarablowslow01:
+screen clarablowslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -329,7 +329,7 @@ mc "Oh God, that mouth! So fucking warm and your throat is so deep! Gotta throat
 hide clarablowslow
 show clarablowfast
 call screen clarablowfast01
-screen clarablowfast01:
+screen clarablowfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -389,7 +389,7 @@ label ClaraMissionarySlow:
 hide claramissionaryfast
 show claramissionaryslow
 call screen claramissionaryslow01
-screen claramissionaryslow01:
+screen claramissionaryslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -408,7 +408,7 @@ cl "Then POUND IT FASTER, it's all yours [name]!"
 hide claramissionaryslow
 show claramissionaryfast
 call screen claramissionaryfast01
-screen claramissionaryfast01:
+screen claramissionaryfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -440,7 +440,7 @@ hide clarafuckfast
 scene clarafuckbackground
 show clarafuckslow
 call screen clarafuckslow01
-screen clarafuckslow01:
+screen clarafuckslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -461,7 +461,7 @@ screen clarafuckslow01:
 label ClarafuckTopSlow:
 show clarafucktopslow
 call screen clarafucktopslow01
-screen clarafucktopslow01:
+screen clarafucktopslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -484,7 +484,7 @@ hide clarafuckslow
 scene clarafuckbackground
 show clarafuckfast
 call screen clarafuckfast01
-screen clarafuckfast01:
+screen clarafuckfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -505,7 +505,7 @@ screen clarafuckfast01:
 label ClarafuckTopFast:
 show clarafucktopfast
 call screen clarafucktopfast01
-screen clarafucktopfast01:
+screen clarafucktopfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -563,7 +563,7 @@ play music "Sounds/wank.mp3"
 scene bedroom37 blurred
 show clarahugewank
 call screen clarahugewank01
-screen clarahugewank01:
+screen clarahugewank01():
     modal True
     imagebutton:
         focus_mask True
@@ -609,7 +609,7 @@ label ClaraHugeSlow:
 hide clarahugefast
 show clarahugeslow
 call screen clarahugeslow01
-screen clarahugeslow01:
+screen clarahugeslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -628,7 +628,7 @@ mc "AAAH, sssooo goood...."
 hide clarahugeslow
 show clarahugefast
 call screen clarahugefast01
-screen clarahugefast01:
+screen clarahugefast01():
     modal True
     imagebutton:
         focus_mask True
@@ -707,7 +707,7 @@ label ClaraAnalSlow:
 hide claraanalfast
 show claraanalslow
 call screen claraanalslow01
-screen claraanalslow01:
+screen claraanalslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -725,7 +725,7 @@ cl "That's good, I'm getting used to the size... You can POUND ME FASTER NOW!"
 hide claraanalslow
 show claraanalfast
 call screen claraanalfast01
-screen claraanalfast01:
+screen claraanalfast01():
     modal True
     imagebutton:
         focus_mask True

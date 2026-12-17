@@ -4,7 +4,7 @@ show screen injury
 
 scene apocalypse01 with dissolve
 call screen intro01
-screen intro01:
+screen intro01():
     add "intro01.png"
     modal True
     button:
@@ -146,7 +146,7 @@ pause 1
 label Intro02:
 scene apocalypse02 with dissolve
 call screen intro02
-screen intro02:
+screen intro02():
     add "intro02.png"
     modal True
     button:

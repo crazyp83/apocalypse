@@ -1,6 +1,6 @@
 label TownGallery:
 call screen gallerytown
-screen gallerytown:
+screen gallerytown():
     add "Gallery/towngallery.jpg"
     imagebutton:
         focus_mask True
@@ -132,7 +132,7 @@ play music "Sounds/wank.mp3"
 hide hammamhandjobfast
 show hammamhandjobslow
 call screen hammamhandjobslowx
-screen hammamhandjobslowx:
+screen hammamhandjobslowx():
     modal True
     imagebutton:
         focus_mask True
@@ -150,7 +150,7 @@ hide hammamhandjobslow
 show hammamhandjobfast
 mc "Yes, faster! AAAHH!"
 call screen hammamhandjobfastx
-screen hammamhandjobfastx:
+screen hammamhandjobfastx():
     modal True
     imagebutton:
         focus_mask True
@@ -272,7 +272,7 @@ play music "Sounds/fucksound.mp3"
 hide hammamfuckfast
 show hammamfuckslow
 call screen hammamfuckslowx
-screen hammamfuckslowx:
+screen hammamfuckslowx():
     modal True
     imagebutton:
         focus_mask True
@@ -289,7 +289,7 @@ label HammamFuckFastx:
 hide hammamfuckslow
 show hammamfuckfast
 call screen hammamfuckfastx
-screen hammamfuckfastx:
+screen hammamfuckfastx():
     modal True
     imagebutton:
         focus_mask True
@@ -347,7 +347,7 @@ label TattooHandJobSlowx:
 hide tattoohandjobfast
 show tattoohandjobslow
 call screen tattoohandjobslowx
-screen tattoohandjobslowx:
+screen tattoohandjobslowx():
     modal True
     imagebutton:
         focus_mask True
@@ -364,7 +364,7 @@ label TattooHandJobFastx:
 hide tattoohandjobslow
 show tattoohandjobfast
 call screen tattoohandjobfastx
-screen tattoohandjobfastx:
+screen tattoohandjobfastx():
     modal True
     imagebutton:
         focus_mask True
@@ -430,7 +430,7 @@ show angiecatch
 
 play sound "Sounds/plop.mp3"
 call screen strippercatch02b
-screen strippercatch02b:
+screen strippercatch02b():
     modal True
     default time_left = 0.6
     
@@ -515,7 +515,7 @@ label StripperFuckSlowx:
 hide stripperfuckfast
 show stripperfuckslow
 call screen stripperfuckslow01x
-screen stripperfuckslow01x:
+screen stripperfuckslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -534,7 +534,7 @@ sy "Ooh, YES! I can see where you got your nickname from!"
 hide stripperfuckslow
 show stripperfuckfast
 call screen stripperfuckfast01x
-screen stripperfuckfast01x:
+screen stripperfuckfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -797,7 +797,7 @@ label LeatherFuckSlowx:
 hide leatherfuckfast
 show leatherfuckslow
 call screen leatherfuckslow01x
-screen leatherfuckslow01x:
+screen leatherfuckslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -817,7 +817,7 @@ he "Ooh, yeah, it's so good DEEP in my pussy like that. Fuck me FASTER, show the
 hide leatherfuckslow
 show leatherfuckfast
 call screen leatherfuckfast01x
-screen leatherfuckfast01x:
+screen leatherfuckfast01x():
     modal True
     imagebutton:
         focus_mask True

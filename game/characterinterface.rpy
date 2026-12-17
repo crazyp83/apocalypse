@@ -9,7 +9,7 @@ if siriclothes == 3:
 label PreviousPage:
 show characterinterface01
 call screen characterinterface03
-screen characterinterface03:
+screen characterinterface03():
     
     imagebutton:
         focus_mask True
@@ -136,7 +136,7 @@ hide screen characterinterface03
 hide characterinterface01
 show characterinterface01b
 call screen characterinterface04
-screen characterinterface04:
+screen characterinterface04():
 
     if metza:
         imagebutton:
@@ -240,7 +240,7 @@ scene interface01
 show screen amystats
 show characterinterface02
 call screen amywalk
-screen amywalk:
+screen amywalk():
     add amywalk xalign 0.37 yalign 0.8
     add "Bedroom/frame01.png" xalign 0.38 yalign 0.0
     add "Icons/exitleftidle.png"
@@ -267,7 +267,7 @@ scene interface01
 show characterinterface02
 show screen angiestats
 call screen angiewalk
-screen angiewalk:
+screen angiewalk():
     add angiewalk xalign 0.37 yalign 0.8
     add "Bedroom/frame01.png" xalign 0.38 yalign 0.0
     add "Icons/exitleftidle.png"
@@ -294,7 +294,7 @@ scene interface01
 show characterinterface02
 show screen bellastats
 call screen bellawalk
-screen bellawalk:
+screen bellawalk():
     add bellawalk xalign 0.37 yalign 0.8
     add "Bedroom/frame01.png" xalign 0.38 yalign 0.0
     add "Icons/exitleftidle.png"
@@ -318,7 +318,7 @@ scene interface01
 show characterinterface02
 show screen cyrlstats
 call screen cyrlwalk
-screen cyrlwalk:
+screen cyrlwalk():
     add cyrlwalk xalign 0.37 yalign 0.8
     add "Bedroom/frame01.png" xalign 0.38 yalign 0.0
     add "Icons/exitleftidle.png"
@@ -341,7 +341,7 @@ scene interface01
 show characterinterface02
 show screen debrastats
 call screen debrawalk
-screen debrawalk:
+screen debrawalk():
     add debrawalk xalign 0.37 yalign 0.8
     add "Bedroom/frame01.png" xalign 0.38 yalign 0.0
     add "Icons/exitleftidle.png"
@@ -365,7 +365,7 @@ scene interface01
 show characterinterface02
 show screen gwenstats
 call screen gwenwalk
-screen gwenwalk:
+screen gwenwalk():
     add gwenwalk xalign 0.37 yalign 0.8
     add "Bedroom/frame01.png" xalign 0.38 yalign 0.0
     add "Icons/exitleftidle.png"
@@ -392,7 +392,7 @@ scene interface01
 show characterinterface02
 show screen barbarastats
 call screen barbarawalk
-screen barbarawalk:
+screen barbarawalk():
     add barbarawalk xalign 0.37 yalign 0.8
     add "Bedroom/frame01.png" xalign 0.38 yalign 0.0
     add "Icons/exitleftidle.png"
@@ -419,7 +419,7 @@ scene interface01
 show characterinterface02
 show screen pennystats
 call screen pennywalk
-screen pennywalk:
+screen pennywalk():
     add pennywalk xalign 0.37 yalign 0.8
     add "Bedroom/frame01.png" xalign 0.38 yalign 0.0
     add "Icons/exitleftidle.png"
@@ -443,7 +443,7 @@ scene interface01
 show characterinterface02
 show screen lenastats
 call screen lenawalk
-screen lenawalk:
+screen lenawalk():
     add lenawalk xalign 0.37 yalign 0.8
     add "Bedroom/frame01.png" xalign 0.38 yalign 0.0
     add "Icons/exitleftidle.png"
@@ -467,7 +467,7 @@ scene interface01
 show characterinterface02
 show screen lauriestats
 call screen lauriewalk
-screen lauriewalk:
+screen lauriewalk():
     add lauriewalk xalign 0.35 yalign 0.8
     add "Bedroom/frame01.png" xalign 0.38 yalign 0.0
     add "Icons/exitleftidle.png"
@@ -494,7 +494,7 @@ scene interface01
 show characterinterface02
 show screen marniestats
 call screen marniewalk
-screen marniewalk:
+screen marniewalk():
     add marniewalk xalign 0.37 yalign 0.8
     add "Bedroom/frame01.png" xalign 0.38 yalign 0.0
     add "Icons/exitleftidle.png"
@@ -518,7 +518,7 @@ scene interface01
 show characterinterface02
 show screen tarastats
 call screen tarawalk
-screen tarawalk:
+screen tarawalk():
     add tarawalk xalign 0.37 yalign 0.8
     add "Bedroom/frame01.png" xalign 0.38 yalign 0.0
     add "Icons/exitleftidle.png"
@@ -540,7 +540,7 @@ scene interface01
 show characterinterface02
 show screen sukistats
 call screen sukiwalk
-screen sukiwalk:
+screen sukiwalk():
     add sukiwalk xalign 0.37 yalign 0.8
     add "Bedroom/frame01.png" xalign 0.38 yalign 0.0
     add "Icons/exitleftidle.png"
@@ -564,7 +564,7 @@ scene interface01
 show characterinterface02
 show screen aylastats
 call screen aylawalk
-screen aylawalk:
+screen aylawalk():
     add aylawalk xalign 0.37 yalign 0.8
     add "Bedroom/frame01.png" xalign 0.38 yalign 0.0
     add "Icons/exitleftidle.png"
@@ -591,7 +591,7 @@ scene interface01
 show characterinterface02
 show screen rachelstats
 call screen rachelwalk
-screen rachelwalk:
+screen rachelwalk():
     add rachelwalk xalign 0.37 yalign 0.8
     add "Bedroom/frame01.png" xalign 0.38 yalign 0.0
     add "Icons/exitleftidle.png"
@@ -612,7 +612,7 @@ scene interface01
 show characterinterface02
 show screen zarastats
 call screen zarawalk
-screen zarawalk:
+screen zarawalk():
     add zarawalk xalign 0.37 yalign 0.8
     add "Bedroom/frame01.png" xalign 0.38 yalign 0.0
     add "Icons/exitleftidle.png"
@@ -638,7 +638,7 @@ scene interface01
 show characterinterface02
 show screen clarastats
 call screen clarawalk
-screen clarawalk:
+screen clarawalk():
     add clarawalk xalign 0.37 yalign 0.8
     add "Bedroom/frame01.png" xalign 0.38 yalign 0.0
     add "Icons/exitleftidle.png"
@@ -662,7 +662,7 @@ scene interface01
 show characterinterface02
 show screen rubystats
 call screen rubywalk
-screen rubywalk:
+screen rubywalk():
     add rubywalk xalign 0.37 yalign 0.8
     add "Bedroom/frame01.png" xalign 0.38 yalign 0.0
     add "Icons/exitleftidle.png"
@@ -686,7 +686,7 @@ scene interface01
 show characterinterface02
 show screen michikostats
 call screen michikowalk
-screen michikowalk:
+screen michikowalk():
     add michikowalk xalign 0.37 yalign 0.8
     add "Bedroom/frame01.png" xalign 0.38 yalign 0.0
     add "Icons/exitleftidle.png"
@@ -713,7 +713,7 @@ scene interface01
 show characterinterface02
 show screen widowstats
 call screen widowwalk
-screen widowwalk:
+screen widowwalk():
     add widowwalk xalign 0.37 yalign 0.8
     add "Bedroom/frame01.png" xalign 0.38 yalign 0.0
     add "Icons/exitleftidle.png"
@@ -734,7 +734,7 @@ scene interface01
 show characterinterface02
 show screen nancystats
 call screen nancywalk
-screen nancywalk:
+screen nancywalk():
     add nancywalk xalign 0.37 yalign 0.8
     add "Bedroom/frame01.png" xalign 0.38 yalign 0.0
     add "Icons/exitleftidle.png"
@@ -760,7 +760,7 @@ scene interface01
 show characterinterface02
 show screen ivankastats
 call screen ivankawalk
-screen ivankawalk:
+screen ivankawalk():
     add ivankawalk xalign 0.37 yalign 0.8
     add "Bedroom/frame01.png" xalign 0.38 yalign 0.0
     add "Icons/exitleftidle.png"
@@ -782,7 +782,7 @@ scene interface01
 show characterinterface02
 show screen melaniastats
 call screen melaniawalk01
-screen melaniawalk01:
+screen melaniawalk01():
     add melaniawalk xalign 0.37 yalign 0.8
     add "Bedroom/frame01.png" xalign 0.38 yalign 0.0
     add "Icons/exitleftidle.png"
@@ -805,7 +805,7 @@ scene interface01
 show characterinterface02
 show screen taylorstats
 call screen taylorwalk01
-screen taylorwalk01:
+screen taylorwalk01():
     add taylorwalk xalign 0.37 yalign 0.8
     add "Bedroom/frame01.png" xalign 0.38 yalign 0.0
     add "Icons/exitleftidle.png"
@@ -829,7 +829,7 @@ scene interface01
 show characterinterface02
 show screen wendystats
 call screen wendywalk01
-screen wendywalk01:
+screen wendywalk01():
     add wendywalk xalign 0.37 yalign 0.8
     add "Bedroom/frame01.png" xalign 0.38 yalign 0.0
     add "Icons/exitleftidle.png"
@@ -850,7 +850,7 @@ scene interface01
 show characterinterface02
 show screen kimberlystats
 call screen kimberlywalk01
-screen kimberlywalk01:
+screen kimberlywalk01():
     add kimberlywalk xalign 0.37 yalign 0.8
     add "Bedroom/frame01.png" xalign 0.38 yalign 0.0
     add "Icons/exitleftidle.png"
@@ -872,7 +872,7 @@ scene interface01
 show characterinterface02
 show screen hulkstats
 call screen hulkwalk01
-screen hulkwalk01:
+screen hulkwalk01():
     add hulkwalk xalign 0.37 yalign 0.8
     add "Bedroom/frame01.png" xalign 0.38 yalign 0.0
     add "Icons/exitleftidle.png"
@@ -893,7 +893,7 @@ scene interface01
 show characterinterface02
 show screen sukyustats
 call screen sukyuwalk01
-screen sukyuwalk01:
+screen sukyuwalk01():
     add sukyuwalk xalign 0.37 yalign 0.8
     add "Bedroom/frame01.png" xalign 0.38 yalign 0.0
     add "Icons/exitleftidle.png"
@@ -915,7 +915,7 @@ scene interface01
 show characterinterface02
 show screen heatherstats
 call screen heatherwalk01
-screen heatherwalk01:
+screen heatherwalk01():
     add heatherwalk xalign 0.37 yalign 0.8
     add "Bedroom/frame01.png" xalign 0.38 yalign 0.0
     add "Icons/exitleftidle.png"
@@ -937,7 +937,7 @@ scene interface01
 show characterinterface02
 show screen kristastats
 call screen kristawalk01
-screen kristawalk01:
+screen kristawalk01():
     add kristawalk xalign 0.37 yalign 0.8
     add "Bedroom/frame01.png" xalign 0.38 yalign 0.0
     add "Icons/exitleftidle.png"
@@ -959,7 +959,7 @@ scene interface01
 show characterinterface02
 show screen paulettestats
 call screen paulettewalk01
-screen paulettewalk01:
+screen paulettewalk01():
     add paulettewalk xalign 0.37 yalign 0.8
     add "Bedroom/frame01.png" xalign 0.38 yalign 0.0
     add "Icons/exitleftidle.png"
@@ -996,7 +996,7 @@ if mcwarrior <= 4 and mcdeep <= 4 and mcchurch <= 4 and mcsierra <= 4 and mctrum
 show frame01 at centerright
 show mcinterface at left with moveinleft
 call screen mcinterface
-screen mcinterface:
+screen mcinterface():
     add "Icons/exitidle.png"
     add "Icons/luststats.png"
     if mcchildren >= 1:
@@ -1071,7 +1071,7 @@ show frame01 at centerright
 show lustinterface at left with moveinleft
 show nextpagelust
 call screen lustinterface
-screen lustinterface:
+screen lustinterface():
     add "Icons/exitidle.png"
     add "Icons/mcstats01.png"
     if babyamy:
@@ -1189,7 +1189,7 @@ hide lustinterface
 show lustinterface02
 show nextpagelust
 call screen lustinterface02
-screen lustinterface02:
+screen lustinterface02():
     add "Icons/exitidle.png"
     add "Icons/mcstats01.png"
     if metza:

@@ -1,6 +1,6 @@
 label ZaraGallery:
 call screen galleryzara
-screen galleryzara:
+screen galleryzara():
     add "Gallery/zaragallery.jpg"
     imagebutton:
         focus_mask True
@@ -95,7 +95,7 @@ play music "Sounds/bellydance.mp3"
 scene bedroom02 blurred
 show zaradance01
 call screen zaradance01x
-screen zaradance01x:
+screen zaradance01x():
     modal True
     imagebutton:
         focus_mask True
@@ -109,7 +109,7 @@ za "Of course [name]!"
 hide zaradance01
 show zaradance02
 call screen zaradance02x
-screen zaradance02x:
+screen zaradance02x():
     modal True
     imagebutton:
         focus_mask True
@@ -125,7 +125,7 @@ mc "Oh YEAH!"
 hide zaradance02
 show zarabutt
 call screen zarabutt01x
-screen zarabutt01x:
+screen zarabutt01x():
     modal True
     imagebutton:
         focus_mask True
@@ -193,7 +193,7 @@ label ZaraFistingSlowx:
 hide zarafistfast
 show zarafistslow
 call screen zarafistingslowx
-screen zarafistingslowx:
+screen zarafistingslowx():
     modal True
     imagebutton:
         focus_mask True
@@ -211,7 +211,7 @@ hide zarafistslow
 show zarafistfast
 za "Yes, you're stretching me so wide with your fist!"
 call screen zarafistingfastx
-screen zarafistingfastx:
+screen zarafistingfastx():
     modal True
     imagebutton:
         focus_mask True
@@ -240,7 +240,7 @@ za "Of course Mast... I mean [name]."
 scene bedroom06 blurred with dissolve
 play music "Sounds/zarahandjob.mp3"
 call screen zarahandjob01x
-screen zarahandjob01x:
+screen zarahandjob01x():
     modal True
     add zarahandjob
     imagebutton:
@@ -279,7 +279,7 @@ play music "Sounds/zarabounce.mp3"
 hide zarabouncefast
 show zarabounceslow
 call screen zarabounceslowx
-screen zarabounceslowx:
+screen zarabounceslowx():
     modal True
     imagebutton:
         focus_mask True
@@ -297,7 +297,7 @@ hide zarabounceslow
 show zarabouncefast
 za "My tits are bouncing all over the place, this is sssooo good!"
 call screen zarabouncefastx
-screen zarabouncefastx:
+screen zarabouncefastx():
     modal True
     imagebutton:
         focus_mask True
@@ -350,7 +350,7 @@ scene bedroom03 blurred
 play music "Sounds/fucksound.mp3"
 show zararideslow
 call screen zaratopslowx
-screen zaratopslowx:
+screen zaratopslowx():
     modal True
     imagebutton:
         focus_mask True
@@ -368,7 +368,7 @@ scene bedroom03 blurred
 show zararidefast
 za "Oh God, you're pounding me so HARD [name]!"
 call screen zaratopfastx
-screen zaratopfastx:
+screen zaratopfastx():
     modal True
     imagebutton:
         focus_mask True
@@ -417,7 +417,7 @@ label ZaraPrePregSlowx:
 hide zaratitsfast
 show zaratitsslow
 call screen zaratitsslow01x
-screen zaratitsslow01x:
+screen zaratitsslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -435,7 +435,7 @@ za "Your cock is REALLY rock-hard! Keep fucking my breasts faster, please [name]
 hide zaratitsslow
 show zaratitsfast
 call screen zaratitsfast01x
-screen zaratitsfast01x:
+screen zaratitsfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -469,7 +469,7 @@ label ZaraPregSlowx:
 hide zarapregfast
 show zarapregslow
 call screen zarapregslow01x
-screen zarapregslow01x:
+screen zarapregslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -487,7 +487,7 @@ za "That's it, keep going, FASTER MASTER!"
 hide zarapregslow
 show zarapregfast
 call screen zarapregfast01x
-screen zarapregfast01x:
+screen zarapregfast01x():
     modal True
     imagebutton:
         focus_mask True

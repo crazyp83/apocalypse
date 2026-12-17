@@ -143,7 +143,7 @@ label DebraHandSlow:
 hide debrahandfast
 show debrahandslow
 call screen debrahandslow01
-screen debrahandslow01:
+screen debrahandslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -161,7 +161,7 @@ de "Your cock seems to like that. A LOT. So let's do it FASTER!"
 hide debrahandslow
 show debrahandfast
 call screen debrahandfast01
-screen debrahandfast01:
+screen debrahandfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -250,7 +250,7 @@ label DebraRideSlow:
 scene debrarideslow
 with fastdissolve
 call screen debrarideslow01
-screen debrarideslow01:
+screen debrarideslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -267,7 +267,7 @@ label DebraRideFast:
 scene debraridefast
 with fastdissolve
 call screen debraridefast01
-screen debraridefast01:
+screen debraridefast01():
     modal True
     imagebutton:
         focus_mask True
@@ -325,7 +325,7 @@ label DebraRideAssSlow:
 scene debrarideassslow
 with fastdissolve
 call screen debrarideassslow01
-screen debrarideassslow01:
+screen debrarideassslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -342,7 +342,7 @@ label DebraRideAssFast:
 scene debrarideassfast
 with fastdissolve
 call screen debrarideassfast01
-screen debrarideassfast01:
+screen debrarideassfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -421,7 +421,7 @@ label DebraSuckSlow:
 scene debrasuckslow
 with fastdissolve
 call screen debrasuckslow01
-screen debrasuckslow01:
+screen debrasuckslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -438,7 +438,7 @@ label DebraSuckFast:
 scene debrasuckfast
 with fastdissolve
 call screen debrasuckfast01
-screen debrasuckfast01:
+screen debrasuckfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -457,7 +457,7 @@ label DebraSuck02Slow:
 scene debrasuck02slow
 with fastdissolve
 call screen debrasuck02slow01
-screen debrasuck02slow01:
+screen debrasuck02slow01():
     modal True
     imagebutton:
         focus_mask True
@@ -474,7 +474,7 @@ label DebraSuck02Fast:
 scene debrasuck02fast
 with fastdissolve
 call screen debrasuck02fast01
-screen debrasuck02fast01:
+screen debrasuck02fast01():
     modal True
     imagebutton:
         focus_mask True
@@ -516,7 +516,7 @@ label DebraSexSlow:
 scene debradoggyslow
 with fastdissolve
 call screen debradoggyslow01
-screen debradoggyslow01:
+screen debradoggyslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -533,7 +533,7 @@ label DebraSexFast:
 scene debradoggyfast
 with fastdissolve
 call screen debradoggyfast01
-screen debradoggyfast01:
+screen debradoggyfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -701,7 +701,7 @@ play music "Sounds/fucksound.mp3"
 label DebraHugeSlow:
 scene debrahugeanimslow
 call screen debrahugeslow01
-screen debrahugeslow01:
+screen debrahugeslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -724,7 +724,7 @@ mc "You want it even faster, Debra?"
 de "Yes, POUND ME HARDER TOO!"
 scene debrahugeanimfast
 call screen debrahugefast01
-screen debrahugefast01:
+screen debrahugefast01():
     modal True
     imagebutton:
         focus_mask True
@@ -745,7 +745,7 @@ screen debrahugefast01:
 label POVDebraHugeSlow:
 scene debrahugepovanimslow
 call screen povdebrahugeslow01
-screen povdebrahugeslow01:
+screen povdebrahugeslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -767,7 +767,7 @@ label POVDebraHugeFast:
 mc "And now, even FASTER FUCKING!"
 scene debrahugepovanimfast
 call screen povdebrahugefast01
-screen povdebrahugefast01:
+screen povdebrahugefast01():
     modal True
     imagebutton:
         focus_mask True

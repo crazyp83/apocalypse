@@ -1,6 +1,6 @@
 label ClaraGallery:
 call screen galleryclara
-screen galleryclara:
+screen galleryclara():
     add "Gallery/claragallery.jpg"
     imagebutton:
         focus_mask True
@@ -174,7 +174,7 @@ label ClaraHandjobSlowx:
 show clarahandjobslow
 hide clarahandjobfast
 call screen clarahandjobslowx
-screen clarahandjobslowx:
+screen clarahandjobslowx():
     modal True
     imagebutton:
         focus_mask True
@@ -193,7 +193,7 @@ window hide
 hide clarahandjobslow
 show clarahandjobfast
 call screen clarahandjobfastx
-screen clarahandjobfastx:
+screen clarahandjobfastx():
     modal True
     imagebutton:
         focus_mask True
@@ -517,7 +517,7 @@ hide claratitfuckpovslow
 hide claratitfuckpovfast
 show claratitfuckslow
 call screen claratitfuckslow01x
-screen claratitfuckslow01x:
+screen claratitfuckslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -541,7 +541,7 @@ hide claratitfuckfast
 hide claratitfuckpovfast
 show claratitfuckpovslow
 call screen claratitfuckpovslow01x
-screen claratitfuckpovslow01x:
+screen claratitfuckpovslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -568,7 +568,7 @@ hide claratitfuckpovslow
 hide claratitfuckpovfast
 show claratitfuckfast
 call screen claratitfuckfast01x
-screen claratitfuckfast01x:
+screen claratitfuckfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -595,7 +595,7 @@ hide claratitfuckfast
 hide claratitfuckpovslow
 show claratitfuckpovfast
 call screen claratitfuckpovfast01x
-screen claratitfuckpovfast01x:
+screen claratitfuckpovfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -632,7 +632,7 @@ label ClaraBlowSlowx:
 hide clarablowfast
 show clarablowslow
 call screen clarablowslow01x
-screen clarablowslow01x:
+screen clarablowslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -650,7 +650,7 @@ mc "Oh God, that mouth! So fucking warm and your throat is so deep! Gotta throat
 hide clarablowslow
 show clarablowfast
 call screen clarablowfast01x
-screen clarablowfast01x:
+screen clarablowfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -710,7 +710,7 @@ label ClaraMissionarySlowx:
 hide claramissionaryfast
 show claramissionaryslow
 call screen claramissionaryslow01x
-screen claramissionaryslow01x:
+screen claramissionaryslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -729,7 +729,7 @@ cl "Then POUND IT FASTER, it's all yours [name]!"
 hide claramissionaryslow
 show claramissionaryfast
 call screen claramissionaryfast01x
-screen claramissionaryfast01x:
+screen claramissionaryfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -761,7 +761,7 @@ hide clarafuckfast
 scene clarafuckbackground
 show clarafuckslow
 call screen clarafuckslow01x
-screen clarafuckslow01x:
+screen clarafuckslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -782,7 +782,7 @@ screen clarafuckslow01x:
 label ClarafuckTopSlowx:
 show clarafucktopslow
 call screen clarafucktopslow01x
-screen clarafucktopslow01x:
+screen clarafucktopslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -805,7 +805,7 @@ hide clarafuckslow
 scene clarafuckbackground
 show clarafuckfast
 call screen clarafuckfast01x
-screen clarafuckfast01x:
+screen clarafuckfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -826,7 +826,7 @@ screen clarafuckfast01x:
 label ClarafuckTopFastx:
 show clarafucktopfast
 call screen clarafucktopfast01x
-screen clarafucktopfast01x:
+screen clarafucktopfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -884,7 +884,7 @@ play music "Sounds/wank.mp3"
 scene bedroom37 blurred
 show clarahugewank
 call screen clarahugewank01x
-screen clarahugewank01x:
+screen clarahugewank01x():
     modal True
     imagebutton:
         focus_mask True
@@ -930,7 +930,7 @@ label ClaraHugeSlowx:
 hide clarahugefast
 show clarahugeslow
 call screen clarahugeslow01x
-screen clarahugeslow01x:
+screen clarahugeslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -949,7 +949,7 @@ mc "AAAH, sssooo goood...."
 hide clarahugeslow
 show clarahugefast
 call screen clarahugefast01x
-screen clarahugefast01x:
+screen clarahugefast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1028,7 +1028,7 @@ label ClaraAnalSlowx:
 hide claraanalfast
 show claraanalslow
 call screen claraanalslow01x
-screen claraanalslow01x:
+screen claraanalslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1046,7 +1046,7 @@ cl "That's good, I'm getting used to the size... You can POUND ME FASTER NOW!"
 hide claraanalslow
 show claraanalfast
 call screen claraanalfast01x
-screen claraanalfast01x:
+screen claraanalfast01x():
     modal True
     imagebutton:
         focus_mask True

@@ -25,7 +25,7 @@ label Gym01b:
 scene gym01 with fade
 label GymMenu01:
 call screen gym01
-screen gym01:
+screen gym01():
     modal True    
     if lauriegym:
         imagebutton:
@@ -137,7 +137,7 @@ if mcstrength >= 10 and posingpouch:
     play music "Sounds/mcworkout.mp3"
     show mcgym01b
     call screen mcgymb
-    screen mcgymb:
+    screen mcgymb():
         modal True
         button:
             imagebutton:
@@ -149,7 +149,7 @@ if mcstrength >= 10 and posingpouch:
 play music "Sounds/mcworkout.mp3"
 show mcgym01
 call screen mcgym
-screen mcgym:
+screen mcgym():
     modal True
     button:
         imagebutton:
@@ -537,7 +537,7 @@ if marniegym and marniemax and gymma >= 5:
     mc "Now watch this training exercise..."
     hide mcflexmaxmarnie06
     call screen marnieflex
-    screen marnieflex:
+    screen marnieflex():
         add flexmarnie at center
         modal True
         button:
@@ -635,7 +635,7 @@ if momgym and mommax and gymmo >= 5:
     mc "And I can train it to get even STRONGER. Like that..."
     hide mcflexmaxnancy06
     call screen nancyflex
-    screen nancyflex:
+    screen nancyflex():
         add flexnancy at center
         modal True
         button:
@@ -790,7 +790,7 @@ if lenagym and lenamax and gymle >= 5:
     mc "Don't worry Lena, I know, I saw his tiny pindick in the shower... I bet he can't do that either. Watch."
     hide mcflexmaxlena06
     call screen lenaflex
-    screen lenaflex:
+    screen lenaflex():
         add flexlena at center
         modal True
         button:
@@ -866,7 +866,7 @@ if rubygym and rubymax and gymru >= 5:
     mc "Now watch this training exercise..."
     hide mcflexmaxruby06
     call screen rubyflex
-    screen rubyflex:
+    screen rubyflex():
         add flexruby at center
         modal True
         button:
@@ -1063,7 +1063,7 @@ if aylagym and aylamax and gymay >= 5:
     ay "More, MORE! Just flex it like I'm a ragdoll!"
     hide mcflexmaxayla06
     call screen aylaflex
-    screen aylaflex:
+    screen aylaflex():
         add flexayla at center
         modal True
         button:
@@ -1219,7 +1219,7 @@ mc "(You bet I will...)"
 hide marnietrain01
 show marniegym
 call screen marniegym
-screen marniegym:
+screen marniegym():
     add "Icons/nextidle.png"
     modal True
     button:
@@ -1256,7 +1256,7 @@ mc "There's Nancy doing some crunches..."
 hide nancytrain01
 show nancygym
 call screen nancygym
-screen nancygym:
+screen nancygym():
     add "Icons/nextidle.png"
     modal True
     button:
@@ -1323,7 +1323,7 @@ le "Hi [name], I was about to do some pull-ups... Wanna watch?"
 mc "Sure chief..."
 scene gym02
 call screen lenagym
-screen lenagym:
+screen lenagym():
     add "lenagym"
     add "Icons/nextidle.png"
     modal True
@@ -1376,7 +1376,7 @@ scene aylagymstart with dissolve
 mc sidemc "Ayla is using the treadmill."
 scene aylagymbackground
 call screen aylagymjog01
-screen aylagymjog01:
+screen aylagymjog01():
     add aylagymjog01
     add "Icons/nextidle.png"
     modal True
@@ -1403,7 +1403,7 @@ scene aylagymstart with dissolve
 mc sidemc "Ayla is using the treadmill. I'd better not ogle her big tits this time..."
 scene aylagymbackground
 call screen aylagymjog02
-screen aylagymjog02:
+screen aylagymjog02():
     add aylagymjog01
     add "Icons/nextidle.png"
     modal True
@@ -1499,10 +1499,7 @@ menu:
     "Maybe my cum covering your tits will alleviate the pain...":
         la "This option has not been implemented yet. Choose the other one."
         mc "Right. I choose the other one then..."
-        jump LaurieGymSquirt        
-        la "What? That sounds dumb.. But I'm desperate so I'll agree..."
-        mc "Trust me, I received a heavy dose of alpha-radiations, so my cum is special."
-        jump LaurieGymCum
+        jump LaurieGymSquirt
 
 label LaurieGymSquirt:
 scene gym04 with dissolve
@@ -1566,11 +1563,9 @@ jump GymOut
 
 label LaurieGymCum:
 scene lauriegymcum with dissolve
-show mclauriecum01
 mc "OK, I'll jerk off while you hold your titties to receive my dose, the best way is for it to splash all over them and cover as much surface as possible.."
 la "This had better work [name], because it's vile and disgusting!"
 mc "What's vile about receiving my virile load? Get ready, I'm about to blow!"
-hide mclauriecum01
 
 show lauriegymcum01
 la "I don't feel a thing..."
@@ -1608,10 +1603,6 @@ $ seengym = True
 $ seenrubygym = True
 if gymru >= 1:
         jump GymRuby01
-if gymru == 2:
-        jump GymRuby02
-if gymru == 3:
-        jump GymRuby03
 
 label GymRuby01:
 scene gym03
@@ -1623,7 +1614,7 @@ scene gym03
 show nextidle
 play music "Sounds/womangroan.mp3"
 call screen rubygymbell
-screen rubygymbell:
+screen rubygymbell():
     add rubygymbell at center
     modal True
     button:
@@ -1667,7 +1658,7 @@ if week >= 2:
 if jakelocker == False:
     mc "Great, there's no one around. Then again, there aren't many guys around in the compound. Or in the whole world."
 call screen menchanging
-screen menchanging:
+screen menchanging():
     modal True    
     imagebutton:
         focus_mask True
@@ -1877,7 +1868,7 @@ if marniegym:
     ma "Great, then I can suck on the tip, while you PUMMEL my breasts!"
     mc "I'll fuck them so hard and fast they will heat up like an iron bar in furnace!"
     call screen marniegymdream01
-    screen marniegymdream01:
+    screen marniegymdream01():
         add dreammarniegym01 at center
         modal True
         button:
@@ -1901,7 +1892,7 @@ if marniegym:
     scene lockermarniefuck02 with dissolve 
     mc "...It will fit without any problem."
     call screen marniegymdream02
-    screen marniegymdream02:
+    screen marniegymdream02():
         add dreammarniegym02 at center
         modal True
         button:
@@ -1968,7 +1959,7 @@ if momgym:
     scene lockernancyfuck02 with dissolve 
     mo "Oh my God, your dick is like a tree trunk inside of my tender pussy! Fuck me HARD! FUCK YOUR LANDLADY!"
     call screen nancygymdream
-    screen nancygymdream:
+    screen nancygymdream():
         add dreamnancygym at center
         modal True
         button:
@@ -2033,7 +2024,7 @@ if lenagym:
     le "AAAH! Your giant love muscle is pulsating inside me and making me cum like crazy!"
     mc "Take it Chief Lena, take ALL of it! RHHAAA!"
     call screen lenagymdream
-    screen lenagymdream:
+    screen lenagymdream():
         add dreamlenagym at center
         modal True
         button:
@@ -2167,7 +2158,7 @@ if rubygym:
     scene lockerrubyfuck01a with dissolve
     mc "I like women who can take it like you, I'll fucking DESTROY your pussy and make it mine forever!"
     call screen rubygymdream02
-    screen rubygymdream02:
+    screen rubygymdream02():
         add dreamrubygym02 at center
         modal True
         button:
@@ -2181,7 +2172,7 @@ if rubygym:
     mc "You want more huh? You want more of that monster teen cock hey?"
     ru "YES, SMASH my pussy! FASTER!"
     call screen rubygymdream
-    screen rubygymdream:
+    screen rubygymdream():
         add dreamrubygym at center
         modal True
         button:
@@ -2252,7 +2243,7 @@ if aylagym:
     ay "Don't hold back! I might be small, but I can take your giant pussy-pleaser, all EIGHTEEN INCHES OF IT!"
     mc "You want all of my monster cock Ayla? I'll give it to you then!"
     call screen aylagymdream
-    screen aylagymdream:
+    screen aylagymdream():
         add dreamaylagym at center
         modal True
         button:
@@ -2294,13 +2285,13 @@ jump Main01
 #FOR WHEN MACHINE 02 IS IMPLEMENTED
 label GymWorkout02:
 $ seengym = True
-scene machine02 with dissolve
+scene machine01 with dissolve
 mc "Let's pump iron! I want my guns to get even bigger and stronger!"
 
 label GymWorkout02b:
 play music "Sounds/mcworkout.mp3"
 call screen mcgym02
-screen mcgym02:
+screen mcgym02():
     add mcgym02 at center
     modal True
     button:
@@ -2312,7 +2303,7 @@ screen mcgym02:
 
 label GymWorkoutEnd02:
 stop music
-scene machine02 with dissolve
+scene machine01 with dissolve
 mc "Damn, that was a good workout! I need to POSE and FLEX those muscles!"
 $ d3rollgymworkout = renpy.random.randint(1, 3)
 if d3rollgymworkout == 1:

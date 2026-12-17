@@ -1,6 +1,6 @@
 label IvankaGallery:
 call screen galleryivanka
-screen galleryivanka:
+screen galleryivanka():
     add "Gallery/ivankagallery.jpg"
     imagebutton:
         focus_mask True
@@ -145,7 +145,7 @@ screen galleryivanka:
 
 label IvankaGalleryb:
 call screen galleryivankab
-screen galleryivankab:
+screen galleryivankab():
     add "Gallery/ivankagallery.jpg"
     imagebutton:
         focus_mask True
@@ -487,7 +487,7 @@ hide ivankaanalfast
 show ivankaanalslow
 with fastdissolve
 call screen ivankaanalslow01x
-screen ivankaanalslow01x:
+screen ivankaanalslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -505,7 +505,7 @@ iv "I'm going to IMPALE myself on your GIANT shaft even FASTER!"
 hide ivankaanalslow
 show ivankaanalfast
 call screen ivankaanalfast01x
-screen ivankaanalfast01x:
+screen ivankaanalfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -560,7 +560,7 @@ hide ivankadeskfast
 show ivankadeskslow
 with fastdissolve
 call screen ivankadeskslow01x
-screen ivankadeskslow01x:
+screen ivankadeskslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -578,7 +578,7 @@ iv "Oh, God, you're fucking me so good, my tits are bouncing all over the place!
 hide ivankadeskslow
 show ivankadeskfast
 call screen ivankadeskfast01x
-screen ivankadeskfast01x:
+screen ivankadeskfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -892,7 +892,7 @@ label MelaniaHouseSlowxc:
 hide melaniawhdoggyfast
 show melaniawhdoggyslow
 call screen melaniawhfuckslow01xc
-screen melaniawhfuckslow01xc:
+screen melaniawhfuckslow01xc():
     modal True
     imagebutton:
         focus_mask True
@@ -920,7 +920,7 @@ if melaniadeepx == False:
 hide melaniawhdoggyslow
 show melaniawhdoggyfast
 call screen melaniawhfuckfast01xc
-screen melaniawhfuckfast01xc:
+screen melaniawhfuckfast01xc():
     modal True
     imagebutton:
         focus_mask True
@@ -1002,7 +1002,7 @@ label IvankaHouseSlowxc:
 scene whdoggyivankabackground blurred
 show ivankawhfuckslow
 call screen ivankawhfuckslow01xc
-screen ivankawhfuckslow01xc:
+screen ivankawhfuckslow01xc():
     modal True
     imagebutton:
         focus_mask True
@@ -1035,7 +1035,7 @@ if ivankadeepx == False:
 scene whdoggyivankabackground
 show ivankawhfuckfast
 call screen ivankawhfuckfast01xc
-screen ivankawhfuckfast01xc:
+screen ivankawhfuckfast01xc():
     modal True
     imagebutton:
         focus_mask True
@@ -1062,7 +1062,7 @@ label IvankaHouseTopSlowxc:
 scene whdoggyivankatopbackground
 show ivankatopwhfuckslow
 call screen ivankawhfucktopslow01xc
-screen ivankawhfucktopslow01xc:
+screen ivankawhfucktopslow01xc():
     modal True
     imagebutton:
         focus_mask True
@@ -1095,7 +1095,7 @@ if ivankadeepx == False:
 scene whdoggyivankatopbackground
 show ivankatopwhfuckfast
 call screen ivankawhfucktopfast01xc
-screen ivankawhfucktopfast01xc:
+screen ivankawhfucktopfast01xc():
     modal True
     imagebutton:
         focus_mask True
@@ -1192,7 +1192,7 @@ show mcwin03
 with fastdissolve
 mc "So just click right THERE!..."
 call screen endcredits
-screen endcredits:
+screen endcredits():
     modal True
     imagebutton idle "v10/epiclustpatreon.png" hover "v10/epiclustpatreon.png" xpos 1500 ypos 300 focus_mask True action OpenURL("https://www.patreon.com/epiclust")
     imagebutton idle "v10/epiclustpatreonnext.png" hover "v10/epiclustpatreonnext.png" xpos 1500 ypos 900 focus_mask True action Return
@@ -1214,7 +1214,7 @@ label MelaniaIvankaBlowSlowxc:
 hide melaniaivankablowfast
 show melaniaivankablowslow
 call screen melaniaivankablowslow01xc
-screen melaniaivankablowslow01xc:
+screen melaniaivankablowslow01xc():
     modal True
     imagebutton:
         focus_mask True
@@ -1233,7 +1233,7 @@ show melaniaivankablowfast
 mc "You're getting my juices going, girls..."
 me "We'll make them go FASTER then!"
 call screen melaniaivankablowfast01xc
-screen melaniaivankablowfast01xc:
+screen melaniaivankablowfast01xc():
     modal True
     imagebutton:
         focus_mask True

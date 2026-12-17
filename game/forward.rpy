@@ -526,7 +526,7 @@ $ infiltratewin = True
 scene forward03 with dissolve
 mc "Mmmmh. Where should I go?"
 call screen basechoice
-screen basechoice:
+screen basechoice():
     modal True
     imagebutton:
         focus_mask True
@@ -868,7 +868,7 @@ hide ivankaanalfast
 show ivankaanalslow
 with fastdissolve
 call screen ivankaanalslow01
-screen ivankaanalslow01:
+screen ivankaanalslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -886,7 +886,7 @@ iv "I'm going to IMPALE myself on your GIANT shaft even FASTER!"
 hide ivankaanalslow
 show ivankaanalfast
 call screen ivankaanalfast01
-screen ivankaanalfast01:
+screen ivankaanalfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -944,7 +944,7 @@ hide ivankadeskfast
 show ivankadeskslow
 with fastdissolve
 call screen ivankadeskslow01
-screen ivankadeskslow01:
+screen ivankadeskslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -962,7 +962,7 @@ iv "Oh, God, you're fucking me so good, my tits are bouncing all over the place!
 hide ivankadeskslow
 show ivankadeskfast
 call screen ivankadeskfast01
-screen ivankadeskfast01:
+screen ivankadeskfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -1033,7 +1033,7 @@ $ seenarmory = True
 scene armory01 with dissolve
 mc "Nice! Plenty of weapons to grab, but I should be quick before a guard comes along, probably best to only steal one thing at a time..."
 call screen armory
-screen armory:
+screen armory():
     modal True
     imagebutton:
         focus_mask True

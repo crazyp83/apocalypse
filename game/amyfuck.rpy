@@ -248,7 +248,7 @@ label AmyLiftSlow:
 hide amyliftfast
 show amyliftslow
 call screen amyliftslow01
-screen amyliftslow01:
+screen amyliftslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -266,7 +266,7 @@ mc "Prepare to have my fat cock shoved down your throat even FASTER, Amy!"
 hide amyliftslow
 show amyliftfast
 call screen amyliftfast01
-screen amyliftfast01:
+screen amyliftfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -325,7 +325,7 @@ label AmyMissionarySlow:
 scene bedroom17 blurred
 show amymissionaryslow
 call screen amypoundslow01
-screen amypoundslow01:
+screen amypoundslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -347,7 +347,7 @@ label AmyCockSlow:
 scene bedroom03b blurred
 show amycockslow
 call screen amycockslow01
-screen amycockslow01:
+screen amycockslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -369,7 +369,7 @@ label AmyMissionaryFast:
 scene bedroom17 blurred
 show amymissionaryfast
 call screen amypoundfast01
-screen amypoundfast01:
+screen amypoundfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -391,7 +391,7 @@ label AmyCockFast:
 scene bedroom03b blurred
 show amycockfast
 call screen amycockfast01
-screen amycockfast01:
+screen amycockfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -446,7 +446,7 @@ label AmySideSlow:
 hide amysidefast
 show amysideslow
 call screen amysideslow01
-screen amysideslow01:
+screen amysideslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -465,7 +465,7 @@ am "AAAh, you're such a fucking BEAST, [name]! Do it, fuck me harder and faster!
 hide amysideslow
 show amysidefast
 call screen amysidefast01
-screen amysidefast01:
+screen amysidefast01():
     modal True
     imagebutton:
         focus_mask True
@@ -520,7 +520,7 @@ label AmyHandSlow:
 hide amyhandfast
 show amyhandslow
 call screen amyhandslow01
-screen amyhandslow01:
+screen amyhandslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -539,7 +539,7 @@ mc "AAAH, sssooo goood...."
 hide amyhandslow
 show amyhandfast
 call screen amyhandfast01
-screen amyhandfast01:
+screen amyhandfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -592,7 +592,7 @@ label AmyAnalSlow:
 hide amyanalfast
 show amyanalslow
 call screen amyanalslow01
-screen amyanalslow01:
+screen amyanalslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -610,7 +610,7 @@ am "Go on, get on the OTHER side of that black hole! Backstab FASTER!"
 hide amyanalslow
 show amyanalfast
 call screen amyanalfast01
-screen amyanalfast01:
+screen amyanalfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -705,7 +705,7 @@ hide amypregnantscenefast
 scene bedroom17 blurred
 show amypregnantslow
 call screen amypregnantslow01
-screen amypregnantslow01:
+screen amypregnantslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -730,7 +730,7 @@ hide amypregnantscenefast
 scene bedroom06 blurred
 show amypregnantsceneslow
 call screen amypregnantsceneslow01
-screen amypregnantsceneslow01:
+screen amypregnantsceneslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -755,7 +755,7 @@ hide amypregnantscenefast
 scene bedroom17 blurred
 show amypregnantfast
 call screen amypregnantfast01
-screen amypregnantfast01:
+screen amypregnantfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -780,7 +780,7 @@ hide amypregnantsceneslow
 scene bedroom06 blurred
 show amypregnantscenefast
 call screen amypregnantscenefast01
-screen amypregnantscenefast01:
+screen amypregnantscenefast01():
     modal True
     imagebutton:
         focus_mask True

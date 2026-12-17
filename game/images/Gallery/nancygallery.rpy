@@ -1,6 +1,6 @@
 label NancyGallery:
 call screen gallerynancy
-screen gallerynancy:
+screen gallerynancy():
     add "Gallery/nancygallery.jpg"
     imagebutton:
         focus_mask True
@@ -274,7 +274,7 @@ mc "There's Nancy doing some crunches..."
 hide nancytrain01
 show nancygym
 call screen nancygymx
-screen nancygymx:
+screen nancygymx():
     add "Icons/nextidle.png"
     modal True
     button:
@@ -297,7 +297,7 @@ mo "What? THAT MUCH? I want to see that..."
 hide nancygym02
 play music "Sounds/mcworkout.mp3"
 call screen mcgym01m
-screen mcgym01m:
+screen mcgym01m():
     add mcgym01 at center
     modal True
     button:
@@ -365,7 +365,7 @@ mc "Fuck, that's so dirty! And I'm a DIRTY BOY!"
 scene lockernancyfuck02 with dissolve 
 mo "Oh my God, your dick is like a tree trunk inside of my tender pussy, [name]! Fuck me HARD! FUCK YOUR LANDLADY!"
 call screen nancygymdreamx
-screen nancygymdreamx:
+screen nancygymdreamx():
     add dreamnancygym at center
     modal True
     button:
@@ -517,7 +517,7 @@ label NancyFuckSlowx:
 hide nancyfuckfast
 show nancyfuckslow
 call screen nancyfuckslow01x
-screen nancyfuckslow01x:
+screen nancyfuckslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -536,7 +536,7 @@ mc "I will, while I play with those massive titties of yours!"
 hide nancyfuckslow
 show nancyfuckfast
 call screen nancyfuckfast01x
-screen nancyfuckfast01x:
+screen nancyfuckfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -585,7 +585,7 @@ label NancyLiftSlowx:
 hide nancyliftfast
 show nancyliftslow
 call screen nancyliftslow01x
-screen nancyliftslow01x:
+screen nancyliftslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -603,7 +603,7 @@ hide nancyliftslow
 show nancyliftfast
 mo "Ooh, you lift me up so easily! You're so STRONG [name]... And you have such a MASSIVE cock for your landlady!"
 call screen nancyliftfast01x
-screen nancyliftfast01x:
+screen nancyliftfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -647,7 +647,7 @@ label NancyTitSlowx:
 hide nancytitfast
 show nancytitslow
 call screen nancytitslow01x
-screen nancytitslow01x:
+screen nancytitslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -665,7 +665,7 @@ mo "Mmh, look at that MONSTER shaft pummeling my cleavage! I'm gonna pump it HAR
 hide nancytitslow
 show nancytitfast
 call screen nancytitfast01x
-screen nancytitfast01x:
+screen nancytitfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -711,7 +711,7 @@ label NancyArseSlowx:
 hide nancyarsefast
 show nancyarseslow
 call screen nancyarseslow01x
-screen nancyarseslow01x:
+screen nancyarseslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -729,7 +729,7 @@ mo "Yes, fuck your landlady's ass HARDER, [name]!"
 hide nancyarseslow
 show nancyarsefast
 call screen nancyarsefast01x
-screen nancyarsefast01x:
+screen nancyarsefast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -783,7 +783,7 @@ label NancyPrePregSlowx:
 hide nancyprepregfast
 show nancyprepregslow
 call screen nancyprepregslow01x
-screen nancyprepregslow01x:
+screen nancyprepregslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -801,7 +801,7 @@ mo "Your cock is getting sssooo stiff, sweetie! But I'll make it even STIFFER!"
 hide nancyprepregslow
 show nancyprepregfast
 call screen nancyprepregfast01x
-screen nancyprepregfast01x:
+screen nancyprepregfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -829,7 +829,7 @@ label NancyPregSlowx:
 hide nancypregfast
 show nancypregslow
 call screen nancypregslow01x
-screen nancypregslow01x:
+screen nancypregslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -847,7 +847,7 @@ mo "Go on [name], fuck me and BLAST your virile sperm inside me!"
 hide nancypregslow
 show nancypregfast
 call screen nancypregfast01x
-screen nancypregfast01x:
+screen nancypregfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1046,7 +1046,7 @@ label WidownancyHJSlowy:
 hide widownancyhjfast
 show widownancyhjslow
 call screen widownancyhjslow01y
-screen widownancyhjslow01y:
+screen widownancyhjslow01y():
     modal True
     imagebutton:
         focus_mask True
@@ -1064,7 +1064,7 @@ hide widownancyhjslow
 show widownancyhjfast
 mc "Yes, FASTER!"
 call screen widownancyhjfast01y
-screen widownancyhjfast01y:
+screen widownancyhjfast01y():
     modal True
     imagebutton:
         focus_mask True
@@ -1207,7 +1207,7 @@ hide widownancyfuckcslow
 hide widownancyfuckdslow
 show widownancyfuckaslow
 call screen widownancyfuckaslow01y
-screen widownancyfuckaslow01y:
+screen widownancyfuckaslow01y():
     modal True
     imagebutton:
         focus_mask True
@@ -1239,7 +1239,7 @@ hide widownancyfuckcslow
 hide widownancyfuckdslow
 show widownancyfuckafast
 call screen widownancyfuckafast01y
-screen widownancyfuckafast01y:
+screen widownancyfuckafast01y():
     modal True
     imagebutton:
         focus_mask True
@@ -1272,7 +1272,7 @@ show widownancyfuckcslow
 hide widownancyfuckdslow
 hide widownancyfuckafast
 call screen widownancyfuckcslow01y
-screen widownancyfuckcslow01y:
+screen widownancyfuckcslow01y():
     modal True
     imagebutton:
         focus_mask True
@@ -1304,7 +1304,7 @@ hide widownancyfuckcslow
 hide widownancyfuckdslow
 hide widownancyfuckafast
 call screen widownancyfuckcfast01y
-screen widownancyfuckcfast01y:
+screen widownancyfuckcfast01y():
     modal True
     imagebutton:
         focus_mask True
@@ -1337,7 +1337,7 @@ hide widownancyfuckdslow
 hide widownancyfuckafast
 show widownancyfuckbslow
 call screen widownancyfuckbslow01y
-screen widownancyfuckbslow01y:
+screen widownancyfuckbslow01y():
     modal True
     imagebutton:
         focus_mask True
@@ -1369,7 +1369,7 @@ hide widownancyfuckafast
 hide widownancyfuckbslow
 show widownancyfuckbfast
 call screen widownancyfuckbfast01y
-screen widownancyfuckbfast01y:
+screen widownancyfuckbfast01y():
     modal True
     imagebutton:
         focus_mask True
@@ -1401,7 +1401,7 @@ hide widownancyfuckafast
 hide widownancyfuckbfast
 show widownancyfuckdslow
 call screen widownancyfuckdslow01y
-screen widownancyfuckdslow01y:
+screen widownancyfuckdslow01y():
     modal True
     imagebutton:
         focus_mask True
@@ -1433,7 +1433,7 @@ hide widownancyfuckafast
 hide widownancyfuckbslow
 show widownancyfuckdfast
 call screen widownancyfuckdfast01y
-screen widownancyfuckdfast01y:
+screen widownancyfuckdfast01y():
     modal True
     imagebutton:
         focus_mask True
@@ -1650,7 +1650,7 @@ label NancyPoolSlowx:
 hide nancypoolfast
 show nancypoolslow
 call screen nancypoolslow01x
-screen nancypoolslow01x:
+screen nancypoolslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -1670,7 +1670,7 @@ play music "Sounds/womansex02.mp3"
 hide nancypoolslow
 show nancypoolfast
 call screen nancypoolfast01x
-screen nancypoolfast01x:
+screen nancypoolfast01x():
     modal True
     imagebutton:
         focus_mask True

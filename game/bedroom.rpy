@@ -340,7 +340,7 @@ if period == 1 and whitehousecall >= 9 and seenmaragogo02 and seenivankakim01 an
         show melaniasofiafuck
         play music "Sounds/barbarasex.mp3"
         call screen melaniasofiafuck01
-        screen melaniasofiafuck01:
+        screen melaniasofiafuck01():
             modal True
             imagebutton:
                 focus_mask True
@@ -731,7 +731,7 @@ if period == 1 and debradateon and debradatedone == False:
 
 if period == 2 and explored == False and (not (day == 6 or day == 7)):
     call screen mustexploreb
-    screen mustexploreb:
+    screen mustexploreb():
         modal True
         imagebutton:
             focus_mask True
@@ -742,7 +742,7 @@ if period == 2 and explored == False and (not (day == 6 or day == 7)):
 if period == 1 and day == 4 and weekschool == 0:
     mc "Oh, oh, looks like I've been skipping school this week, I need to go there pronto..."
     call screen mustclassc
-    screen mustclassc:
+    screen mustclassc():
         modal True
         imagebutton:
             focus_mask True
@@ -752,7 +752,7 @@ if period == 1 and day == 4 and weekschool == 0:
 if period == 1 and day == 5 and weekschool <= 1:
     mc "Oh, oh, looks like I've been skipping school this week, I need to go there pronto..."
     call screen mustclassd
-    screen mustclassd:
+    screen mustclassd():
         modal True
         imagebutton:
             focus_mask True
@@ -893,7 +893,7 @@ if period == 4:
 
 label Bedroom02:
 call screen mcbedroom
-screen mcbedroom:
+screen mcbedroom():
     modal True
     imagebutton:
         focus_mask True
@@ -1261,7 +1261,7 @@ menu:
                 si "They are all here on the right. When there are surrounded by a blue circle, it means you can go there."
                 si "Just hover above any of them to choose where you want to go. Try it, click on the gym icon for example..."
                 call screen gyminterface
-                screen gyminterface:
+                screen gyminterface():
                     modal True    
                     imagebutton:
                         focus_mask True

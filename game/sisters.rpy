@@ -440,7 +440,7 @@ label AnnaMouthSlow:
 hide annamouthfast
 show annamouthslow
 call screen annamouthslow01
-screen annamouthslow01:
+screen annamouthslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -458,7 +458,7 @@ label AnnaMouthFast:
 hide annamouthslow
 show annamouthfast
 call screen annamouthfast01
-screen annamouthfast01:
+screen annamouthfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -657,7 +657,7 @@ hide theresafuckpovfast
 scene cloister23
 show theresafuckslow
 call screen theresafuckslow01
-screen theresafuckslow01:
+screen theresafuckslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -682,7 +682,7 @@ hide theresafuckpovfast
 scene cloister22 blurred
 show theresafuckpovslow
 call screen theresafuckpovslow01
-screen theresafuckpovslow01:
+screen theresafuckpovslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -708,7 +708,7 @@ hide theresafuckpovfast
 scene cloister23
 show theresafuckfast
 call screen theresafuckfast01
-screen theresafuckfast01:
+screen theresafuckfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -733,7 +733,7 @@ hide theresafuckpovslow
 scene cloister22 blurred
 show theresafuckpovfast
 call screen theresafuckpovfast01
-screen theresafuckpovfast01:
+screen theresafuckpovfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -793,7 +793,7 @@ hide maryfuckpovfast
 scene cloister20
 show maryfuckslow
 call screen maryfuckslow01
-screen maryfuckslow01:
+screen maryfuckslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -818,7 +818,7 @@ hide maryfuckpovfast
 scene cloister08 blurred
 show maryfuckpovslow
 call screen maryfuckpovslow01
-screen maryfuckpovslow01:
+screen maryfuckpovslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -845,7 +845,7 @@ hide maryfuckpovfast
 scene cloister20
 show maryfuckfast
 call screen maryfuckfast01
-screen maryfuckfast01:
+screen maryfuckfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -870,7 +870,7 @@ hide maryfuckpovslow
 scene cloister08 blurred
 show maryfuckpovfast
 call screen maryfuckpovfast01
-screen maryfuckpovfast01:
+screen maryfuckpovfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -940,7 +940,7 @@ label AnnaSlow:
 hide annafuckfast
 show annafuckslow
 call screen annafuckslow01
-screen annafuckslow01:
+screen annafuckslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -959,7 +959,7 @@ sa "Oh yes, my ass has been so NAUGHTY!"
 hide annafuckslow
 show annafuckfast
 call screen annafuckfast01
-screen annafuckfast01:
+screen annafuckfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -983,7 +983,7 @@ hide annafucktopfast
 scene cloister28 blurred
 show annafuckpussyslow
 call screen annafuckpussyslow01
-screen annafuckpussyslow01:
+screen annafuckpussyslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -1016,7 +1016,7 @@ hide annafucktopfast
 scene cloister28 blurred
 show annafuckpussyfast
 call screen annafuckpussyfast01
-screen annafuckpussyfast01:
+screen annafuckpussyfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -1041,7 +1041,7 @@ hide annafucktopfast
 scene cloister08 blurred
 show annafucktopslow
 call screen annafuckpovslow01
-screen annafuckpovslow01:
+screen annafuckpovslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -1066,7 +1066,7 @@ hide annafucktopslow
 scene cloister08 blurred
 show annafucktopfast
 call screen annafuckpovfast01
-screen annafuckpovfast01:
+screen annafuckpovfast01():
     modal True
     imagebutton:
         focus_mask True

@@ -1,6 +1,6 @@
 label TaraGallery:
 call screen gallerytara
-screen gallerytara:
+screen gallerytara():
     add "Gallery/taragallery.jpg"
     imagebutton:
         focus_mask True
@@ -98,7 +98,7 @@ ra "Ooh, it hurts but I deserve it, I've been so naughty doctor Tara!"
 hide tarapanties03c
 show nextidle
 call screen rachelslapy
-screen rachelslapy:
+screen rachelslapy():
     add rachelslap at center
     modal True
     button:

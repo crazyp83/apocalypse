@@ -13,7 +13,7 @@ if persistent.tipson and missionge and stonepiece02 == False:
     pause
     hide hexfoodtip
 call screen food01
-screen food01:
+screen food01():
     modal True
     imagebutton:
         focus_mask True

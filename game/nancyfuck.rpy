@@ -551,7 +551,7 @@ scene bedroom01
 show nancywiggle
 with dissolve
 call screen nancywig
-screen nancywig:
+screen nancywig():
     modal True
     imagebutton:
         focus_mask True
@@ -631,7 +631,7 @@ label NancyFuckSlow:
 hide nancyfuckfast
 show nancyfuckslow
 call screen nancyfuckslow01
-screen nancyfuckslow01:
+screen nancyfuckslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -650,7 +650,7 @@ mc "I will, while I play with those massive titties of yours!"
 hide nancyfuckslow
 show nancyfuckfast
 call screen nancyfuckfast01
-screen nancyfuckfast01:
+screen nancyfuckfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -701,7 +701,7 @@ label NancyLiftSlow:
 hide nancyliftfast
 show nancyliftslow
 call screen nancyliftslow01
-screen nancyliftslow01:
+screen nancyliftslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -719,7 +719,7 @@ hide nancyliftslow
 show nancyliftfast
 mo "Ooh, you lift me up so easily! You're so STRONG [name]... And you have such a MASSIVE cock for your landlady!"
 call screen nancyliftfast01
-screen nancyliftfast01:
+screen nancyliftfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -764,7 +764,7 @@ label NancyTitSlow:
 hide nancytitfast
 show nancytitslow
 call screen nancytitslow01
-screen nancytitslow01:
+screen nancytitslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -782,7 +782,7 @@ mo "Mmh, look at that MONSTER shaft pummeling my cleavage! I'm gonna pump it HAR
 hide nancytitslow
 show nancytitfast
 call screen nancytitfast01
-screen nancytitfast01:
+screen nancytitfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -831,7 +831,7 @@ label NancyArseSlow:
 hide nancyarsefast
 show nancyarseslow
 call screen nancyarseslow01
-screen nancyarseslow01:
+screen nancyarseslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -849,7 +849,7 @@ mo "Yes, fuck your landlady's ass HARDER, [name]!"
 hide nancyarseslow
 show nancyarsefast
 call screen nancyarsefast01
-screen nancyarsefast01:
+screen nancyarsefast01():
     modal True
     imagebutton:
         focus_mask True
@@ -905,7 +905,7 @@ label NancyPrePregSlow:
 hide nancyprepregfast
 show nancyprepregslow
 call screen nancyprepregslow01
-screen nancyprepregslow01:
+screen nancyprepregslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -923,7 +923,7 @@ mo "Your cock is getting sssooo stiff, sweetie! But I'll make it even STIFFER!"
 hide nancyprepregslow
 show nancyprepregfast
 call screen nancyprepregfast01
-screen nancyprepregfast01:
+screen nancyprepregfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -951,7 +951,7 @@ label NancyPregSlow:
 hide nancypregfast
 show nancypregslow
 call screen nancypregslow01
-screen nancypregslow01:
+screen nancypregslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -969,7 +969,7 @@ mo "Go on [name], fuck your landlady and BLAST your virile sperm inside her!"
 hide nancypregslow
 show nancypregfast
 call screen nancypregfast01
-screen nancypregfast01:
+screen nancypregfast01():
     modal True
     imagebutton:
         focus_mask True

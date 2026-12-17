@@ -1,6 +1,6 @@
 label AngieGallery:
 call screen galleryangie
-screen galleryangie:
+screen galleryangie():
     add "Gallery/angiegallery.jpg"
     imagebutton:
         focus_mask True
@@ -425,7 +425,7 @@ show angiespread
 window hide
 pause
 call screen angiecatch01x
-screen angiecatch01x:
+screen angiecatch01x():
     modal True
     default time_left = 0.6
 
@@ -467,7 +467,7 @@ label AngieTugSlowx:
 hide angietugfast
 show angietugslow
 call screen angietugslow01x
-screen angietugslow01x:
+screen angietugslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -485,7 +485,7 @@ hide angietugslow
 show angietugfast
 mc "Oooh, your hands are so good on my shaft, I might give you your creamy reward real SOOON!"
 call screen angietugfast01x
-screen angietugfast01x:
+screen angietugfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -531,7 +531,7 @@ label AngieAnalSlowx:
 hide angieanalfast
 show angieanalslow
 call screen angieanalslow01x
-screen angieanalslow01x:
+screen angieanalslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -549,7 +549,7 @@ hide angieanalslow
 show angieanalfast
 an "This is so good, you're fucking me so hard!!!"
 call screen angieanalfast01x
-screen angieanalfast01x:
+screen angieanalfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -593,7 +593,7 @@ label AngieFuckSlowx:
 hide angiefuckfast
 show angiefuckslow
 call screen angiefuckslow01x
-screen angiefuckslow01x:
+screen angiefuckslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -612,7 +612,7 @@ show angiefuckfast
 an "I'm still holding on, make the game harder [name]!"
 mc "Sure, bounce on that saddle cock FASTER and I'll make it HARDER for you Angie!"
 call screen angiefuckfast01x
-screen angiefuckfast01x:
+screen angiefuckfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -665,7 +665,7 @@ hide angiepregnantpussyfast
 scene bedroom16
 show angiepregnantslow
 call screen angiepregnantslow01x
-screen angiepregnantslow01x:
+screen angiepregnantslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -690,7 +690,7 @@ hide angiepregnantpussyfast
 scene bedroom37 blurred
 show angiepregnantpussyslow
 call screen angiepregnantpussyslow01x
-screen angiepregnantpussyslow01x:
+screen angiepregnantpussyslow01x():
     modal True
     imagebutton:
         focus_mask True
@@ -715,7 +715,7 @@ hide angiepregnantpussyfast
 scene bedroom16
 show angiepregnantfast
 call screen angiepregnantfast01x
-screen angiepregnantfast01x:
+screen angiepregnantfast01x():
     modal True
     imagebutton:
         focus_mask True
@@ -740,7 +740,7 @@ hide angiepregnantpussyslow
 scene bedroom37 blurred
 show angiepregnantpussyfast
 call screen angiepregnantpussyfast01x
-screen angiepregnantpussyfast01x:
+screen angiepregnantpussyfast01x():
     modal True
     imagebutton:
         focus_mask True

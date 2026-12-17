@@ -156,7 +156,7 @@ label RubyBlowSlow:
 hide rubyblowfast
 show rubyblowslow
 call screen rubyblowslow01
-screen rubyblowslow01:
+screen rubyblowslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -174,7 +174,7 @@ mc "Damn! You're a real pro Ruby! But work those throat muscles FASTER!"
 hide rubyblowslow
 show rubyblowfast
 call screen rubyblowfast01
-screen rubyblowfast01:
+screen rubyblowfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -246,7 +246,7 @@ label RubyPinSlow:
 hide rubypinfast
 show rubypinslow
 call screen rubypinslow01
-screen rubypinslow01:
+screen rubypinslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -264,7 +264,7 @@ ru "Fuck, FUCK FUCK FUCK! I'm cumming HARD on that MONSTERCOCK! Fuck me even HAR
 hide rubypinslow
 show rubypinfast
 call screen rubypinfast01
-screen rubypinfast01:
+screen rubypinfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -312,7 +312,7 @@ label RubyPoundSlow:
 hide rubypussyfast
 show rubypussyslow
 call screen rubypoundslow01
-screen rubypoundslow01:
+screen rubypoundslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -330,7 +330,7 @@ ru "Give me MORE big boy!"
 hide rubypussyslow
 show rubypussyfast
 call screen rubypoundfast01
-screen rubypoundfast01:
+screen rubypoundfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -389,7 +389,7 @@ label RubyArseSlow:
 scene bedroom26 blurred
 show rubyarseslow
 call screen rubyarseslow01
-screen rubyarseslow01:
+screen rubyarseslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -413,7 +413,7 @@ label RubyArseFastb:
 scene bedroom26 blurred
 show rubyarsefast
 call screen rubyarsefast01
-screen rubyarsefast01:
+screen rubyarsefast01():
     modal True
     imagebutton:
         focus_mask True
@@ -435,7 +435,7 @@ label RubyArsePOVSlow:
 scene bedroom08 blurred
 show rubyarsepovslow
 call screen rubyarsepovslow01
-screen rubyarsepovslow01:
+screen rubyarsepovslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -459,7 +459,7 @@ label RubyArsePOVFastb:
 scene bedroom08 blurred
 show rubyarsepovfast
 call screen rubyarsepovfast01
-screen rubyarsepovfast01:
+screen rubyarsepovfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -549,7 +549,7 @@ label RubyImpaleSlow:
 hide rubyimpalefast
 show rubyimpaleslow
 call screen rubyimpaleslow01
-screen rubyimpaleslow01:
+screen rubyimpaleslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -567,7 +567,7 @@ ru "SMASH that pussy! Really give it all you've got, STUD!"
 hide rubyimpaleslow
 show rubyimpalefast
 call screen rubyimpalefast01
-screen rubyimpalefast01:
+screen rubyimpalefast01():
     modal True
     imagebutton:
         focus_mask True

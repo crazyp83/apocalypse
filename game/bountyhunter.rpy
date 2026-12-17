@@ -668,7 +668,7 @@ label MelaniaHandSlow:
 hide melaniahandfast
 show melaniahandslow
 call screen melaniahandslow01
-screen melaniahandslow01:
+screen melaniahandslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -686,7 +686,7 @@ me "Not there yet? Maybe if I go a little bit faster..."
 hide melaniahandslow
 show melaniahandfast
 call screen melaniahandfast01
-screen melaniahandfast01:
+screen melaniahandfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -779,7 +779,7 @@ hide bountythreesomefast
 scene maragogo04b
 show bountythreesomeslow
 call screen bountythreesomeslow01
-screen bountythreesomeslow01:
+screen bountythreesomeslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -804,7 +804,7 @@ hide melaniabouncefast
 scene maragogo06 blurred
 show melaniabounceslow
 call screen melaniabounceslow01
-screen melaniabounceslow01:
+screen melaniabounceslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -830,7 +830,7 @@ scene maragogo06 blurred
 show melaniabouncefast
 me "You didn't think I could take ALL of your donkey-dick inside me did you? Now watch me ride you EVEN FASTER!"
 call screen melaniabouncefast01
-screen melaniabouncefast01:
+screen melaniabouncefast01():
     modal True
     imagebutton:
         focus_mask True
@@ -856,7 +856,7 @@ scene maragogo04b
 show bountythreesomefast
 me "Oh, this dick is so LONG and FAT, my tits are bouncing all over the place while I'm riding this STUD!"
 call screen bountythreesomefast01
-screen bountythreesomefast01:
+screen bountythreesomefast01():
     modal True
     imagebutton:
         focus_mask True
@@ -919,7 +919,7 @@ label BountyAnaSlow:
 hide bountyfast
 show bountyslow
 call screen bountyanalslow01
-screen bountyanalslow01:
+screen bountyanalslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -938,7 +938,7 @@ mc "I'll fuck you faster to really SHOW you!"
 hide bountyslow
 show bountyfast
 call screen bountyanalfast01
-screen bountyanalfast01:
+screen bountyanalfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -1066,7 +1066,7 @@ label MelaniaHandSlowb:
 hide melaniahandfast
 show melaniahandslow
 call screen melaniahandslow01b
-screen melaniahandslow01b:
+screen melaniahandslow01b():
     modal True
     imagebutton:
         focus_mask True
@@ -1084,7 +1084,7 @@ me "Not there yet? Maybe if I go a little bit faster..."
 hide melaniahandslow
 show melaniahandfast
 call screen melaniahandfast01b
-screen melaniahandfast01b:
+screen melaniahandfast01b():
     modal True
     imagebutton:
         focus_mask True
@@ -1177,7 +1177,7 @@ hide bountythreesomefast
 scene maragogo04b
 show bountythreesomeslow
 call screen bountythreesomeslow01b
-screen bountythreesomeslow01b:
+screen bountythreesomeslow01b():
     modal True
     imagebutton:
         focus_mask True
@@ -1202,7 +1202,7 @@ hide melaniabouncefast
 scene maragogo06 blurred
 show melaniabounceslow
 call screen melaniabounceslow01b
-screen melaniabounceslow01b:
+screen melaniabounceslow01b():
     modal True
     imagebutton:
         focus_mask True
@@ -1228,7 +1228,7 @@ scene maragogo06 blurred
 show melaniabouncefast
 me "You didn't think I could take ALL of your donkey-dick inside me did you? Now watch me ride you EVEN FASTER!"
 call screen melaniabouncefast01b
-screen melaniabouncefast01b:
+screen melaniabouncefast01b():
     modal True
     imagebutton:
         focus_mask True
@@ -1254,7 +1254,7 @@ scene maragogo04b
 show bountythreesomefast
 me "Oh, this dick is so LONG and FAT, my tits are bouncing all over the place while I'm riding this STUD!"
 call screen bountythreesomefast01b
-screen bountythreesomefast01b:
+screen bountythreesomefast01b():
     modal True
     imagebutton:
         focus_mask True
@@ -1319,7 +1319,7 @@ label BountyBlowSlow:
 hide bountybjfast
 show bountybjslow
 call screen bountyblowslow01
-screen bountyblowslow01:
+screen bountyblowslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -1338,7 +1338,7 @@ me "Go on, deepthroat him even FASTER so he blow his load, Kelly!"
 hide bountybjslow
 show bountybjfast
 call screen bountyblowfast01
-screen bountyblowfast01:
+screen bountyblowfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -1386,7 +1386,7 @@ label BountyAnaSlowb:
 hide bountyfast
 show bountyslow
 call screen bountyanalslow01b
-screen bountyanalslow01b:
+screen bountyanalslow01b():
     modal True
     imagebutton:
         focus_mask True
@@ -1405,7 +1405,7 @@ mc "I'll fuck you faster to really SHOW you!"
 hide bountyslow
 show bountyfast
 call screen bountyanalfast01b
-screen bountyanalfast01b:
+screen bountyanalfast01b():
     modal True
     imagebutton:
         focus_mask True

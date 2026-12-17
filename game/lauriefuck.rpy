@@ -298,7 +298,7 @@ label LaurieTitFuckSlow:
 hide laurietitfuckfast
 show laurietitfuckslow
 call screen laurietitfuckslow01
-screen laurietitfuckslow01:
+screen laurietitfuckslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -317,7 +317,7 @@ mc "Oh God, of course they do, they're the BEST!"
 hide laurietitfuckslow
 show laurietitfuckfast
 call screen laurietitfuckfast01
-screen laurietitfuckfast01:
+screen laurietitfuckfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -371,7 +371,7 @@ label LaurieFuckSlow:
 hide lauriefuckfast
 show lauriefuckslow
 call screen lauriefuckslow01
-screen lauriefuckslow01:
+screen lauriefuckslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -389,7 +389,7 @@ mc "Those MONSTER tits of yours... Just make me want to pound that tight warm pu
 hide lauriefuckslow
 show lauriefuckfast
 call screen lauriefuckfast01
-screen lauriefuckfast01:
+screen lauriefuckfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -434,7 +434,7 @@ label LaurieMegaSlow:
 hide lauriemegafast
 show lauriemegaslow
 call screen lauriemegaslow01
-screen lauriemegaslow01:
+screen lauriemegaslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -453,7 +453,7 @@ la "Your cock is just so big, my enhanced breast are jiggling everywhere!"
 hide lauriemegaslow
 show lauriemegafast
 call screen lauriemegafast01
-screen lauriemegafast01:
+screen lauriemegafast01():
     modal True
     imagebutton:
         focus_mask True
@@ -505,7 +505,7 @@ label LaurieRideSlow:
 hide laurieridefast
 show laurierideslow
 call screen laurierideslow01
-screen laurierideslow01:
+screen laurierideslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -524,7 +524,7 @@ mc "That's a good sign, it means you can take all 18 inches!"
 hide laurierideslow
 show laurieridefast
 call screen laurieridefast01
-screen laurieridefast01:
+screen laurieridefast01():
     modal True
     imagebutton:
         focus_mask True
@@ -613,7 +613,7 @@ label LaurieUpSlow:
 hide lauriehugeupfast
 show lauriehugeupslow
 call screen laurieupslow01
-screen laurieupslow01:
+screen laurieupslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -632,7 +632,7 @@ la "Yes, THRUST your horsecock FASTER, please [name]!"
 hide lauriehugeupslow
 show lauriehugeupfast
 call screen laurieupfast01
-screen laurieupfast01:
+screen laurieupfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -661,7 +661,7 @@ label LauriBallsSlow:
 hide laurieballsfast
 show laurieballsslow
 call screen laurieballsslow01
-screen laurieballsslow01:
+screen laurieballsslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -679,7 +679,7 @@ la "Your balls are going to be churning so much cum for me..."
 hide laurieballsslow
 show laurieballsfast
 call screen laurieballsfast01
-screen laurieballsfast01:
+screen laurieballsfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -740,7 +740,7 @@ hide laurieanalfast
 scene bedroom17 blurred
 show laurieanalslow
 call screen laurieanalslow01
-screen laurieanalslow01:
+screen laurieanalslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -761,7 +761,7 @@ screen laurieanalslow01:
 label LaurieAnalAssSlow:
 show lauriehugeanalslow
 call screen laurieanaltopslow01
-screen laurieanaltopslow01:
+screen laurieanaltopslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -789,7 +789,7 @@ hide laurieanalslow
 scene bedroom17 blurred
 show laurieanalfast
 call screen laurieanalfast01
-screen laurieanalfast01:
+screen laurieanalfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -815,7 +815,7 @@ if laurieanaltold == False:
     $ laurieanaltold = True
 show lauriehugeanalfast
 call screen laurieanaltopfast01
-screen laurieanaltopfast01:
+screen laurieanaltopfast01():
     modal True
     imagebutton:
         focus_mask True
@@ -870,7 +870,7 @@ label LaurieSexHugeSlow:
 hide lauriesexhugefast
 show lauriesexhugeslow
 call screen lauriesexhugeslow01
-screen lauriesexhugeslow01:
+screen lauriesexhugeslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -889,7 +889,7 @@ la "Andd your monster pole feels so damn HUGE inside my poor little pussy!"
 hide lauriesexhugeslow
 show lauriesexhugefast
 call screen lauriesexhugefast01
-screen lauriesexhugefast01:
+screen lauriesexhugefast01():
     modal True
     imagebutton:
         focus_mask True
@@ -924,7 +924,7 @@ label LaurieMisHugeSlow:
 hide lauriemishugefast
 show lauriemishugeslow
 call screen lauriemishugeslow01
-screen lauriemishugeslow01:
+screen lauriemishugeslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -943,7 +943,7 @@ la "It's... incredible.. *puff* and your cock is so fucking BIG! AAAH! FUCK ME L
 hide lauriemishugeslow
 show lauriemishugefast
 call screen lauriemishugefast01
-screen lauriemishugefast01:
+screen lauriemishugefast01():
     modal True
     imagebutton:
         focus_mask True
@@ -1036,7 +1036,7 @@ hide lauriepregfast
 scene bedroom03 blurred
 show lauriepregslow
 call screen lauriepregnantsceneslow01
-screen lauriepregnantsceneslow01:
+screen lauriepregnantsceneslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -1061,7 +1061,7 @@ hide lauriepregslow
 scene bedroom03 blurred
 show lauriepregfast
 call screen lauriepregnantscenefast01
-screen lauriepregnantscenefast01:
+screen lauriepregnantscenefast01():
     modal True
     imagebutton:
         focus_mask True
@@ -1086,7 +1086,7 @@ hide lauriepregfast
 scene bedroom48 blurred
 show lauriepregnantslow
 call screen lauriepregnantslow01
-screen lauriepregnantslow01:
+screen lauriepregnantslow01():
     modal True
     imagebutton:
         focus_mask True
@@ -1111,7 +1111,7 @@ hide lauriepregfast
 scene bedroom48 blurred
 show lauriepregnantfast
 call screen lauriepregnantfast01
-screen lauriepregnantfast01:
+screen lauriepregnantfast01():
     modal True
     imagebutton:
         focus_mask True

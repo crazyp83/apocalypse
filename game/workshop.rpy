@@ -16,7 +16,7 @@ if period == 3:
 if period == 1 or period == 2:
     scene workshop01 with dissolve
     call screen workshop
-screen workshop:
+screen workshop():
     modal True    
     imagebutton:
         focus_mask True
@@ -46,7 +46,7 @@ screen workshop:
         hover "Workshop/righover.png"
         action Jump ("WorkshopRig")
   
-screen workshopevening:
+screen workshopevening():
     modal True    
     imagebutton:
         focus_mask True
@@ -741,7 +741,7 @@ label HippyFuckaSlow:
 show hippyfuck01slow
 hide hippyfuck01fast
 call screen hippyfuckaslow
-screen hippyfuckaslow:
+screen hippyfuckaslow():
     modal True
     imagebutton:
         focus_mask True
@@ -759,7 +759,7 @@ st "Oooh, fuck me faster, cos right now, everything feels ssooo slow..."
 show hippyfuck01fast
 hide hippyfuck01slow
 call screen hippyfuckafast
-screen hippyfuckafast:
+screen hippyfuckafast():
     modal True
     imagebutton:
         focus_mask True
@@ -811,7 +811,7 @@ label HippyFuckbSlow:
 show hippyfuck02slow
 hide hippyfuck02fast
 call screen hippyfuckbslow
-screen hippyfuckbslow:
+screen hippyfuckbslow():
     modal True
     imagebutton:
         focus_mask True
@@ -829,7 +829,7 @@ li "I LOVE bouncing up and down your fat boymeat!"
 show hippyfuck02fast
 hide hippyfuck02slow
 call screen hippyfuckbfast
-screen hippyfuckbfast:
+screen hippyfuckbfast():
     modal True
     imagebutton:
         focus_mask True

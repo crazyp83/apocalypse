@@ -1176,7 +1176,6 @@ define alf = Character('Alien Female', what_style="say_dialogue1", image="sideal
 define za = Character('Zara', what_style="say_dialogue1", image="sideza")
 define op = Character('Opala', what_style="say_dialogue1", image="sideop")
 define no = Character('Nomad', what_style="say_dialogue2", image="sideno")
-define ge = Character('Genie', what_style="say_dialogue2", image="sidege")
 define wi = Character('Black Widow', what_style="say_dialogue1", image="sidewi")
 define wi01 = Character('Black Widow', what_style="say_dialogue1")
 
